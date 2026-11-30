@@ -1,0 +1,34 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "ops-build-20261130",
+  "role": "zoo24-ops-build",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "summary": "Backlog V4: poz. 3 (LocalBusiness/meta profili, 369ab92), poz. 4 (pomiar zdarzeń, b253fd2) i poz. 6 (perf-check, 01fbb38) były już wdrożone; poz. 1 czeka na CRON_SECRET, poz. 5 to zadanie SEO. Do domknięcia zostało jedynie „sprawdzenie /api/out bez dubli” z poz. 4 — dodano test (bez zmiany zachowania produkcji). To zmiana wyłącznie testowa, więc nie ma w niej zmiany widocznej w HTML.",
+  "artifacts": [
+    { "type": "commit", "ref": "e937c4d", "branch": "main", "path": "tests/analytics/out-route.test.ts", "note": "[ops-build] Test /api/out: prefetch/boty nie zawyżają licznika, 404 dla http/szkicu/braku numeru" }
+  ],
+  "checks": [
+    { "name": "npm run check (typecheck+vitest+scan:secrets)", "result": "pass", "detail": "39 plików, 390 testów, skan sekretów PASS" },
+    { "name": "next build", "result": "pass" },
+    { "name": "lokalny next start", "result": "pass", "detail": "/ 200, /robots.txt 200, /api/out?b=nie-ma 404; scripts/smoke-http.mjs nie uruchomiono (wymaga trybu demo dev)" },
+    { "name": "preview Vercel", "result": "not_verified", "detail": "NIE zweryfikowano preview Vercel (brak dostępu do statusu przez connector/gh GitHub w tym przebiegu)" },
+    { "name": "produkcja https://zoo24.pl/", "http": 200 },
+    { "name": "produkcja /sitemap.xml", "http": 200 },
+    { "name": "produkcja /robots.txt", "http": 200 },
+    { "name": "produkcja /api/out?b=nie-ma", "http": 404, "detail": "oczekiwane" }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": { "value": null, "currency": null, "status": "unknown" },
+  "next_tasks": [
+    "Poz. 1: publikacja 4 wzorców i domknięcie 24 READBACK_PENDING po ustawieniu CRON_SECRET (D-10)",
+    "Poz. 5: odtworzenia treści pod dawnymi adresami — zadanie SEO/content",
+    "Poz. 6: kolejny pomiar perf-check na produkcji i ewentualnie PSI po odblokowaniu limitu API"
+  ],
+  "human_decisions_required": [
+    "D-10: ustawić CRON_SECRET w Vercel (blokuje poz. 1 backlogu)"
+  ],
+  "incidents": []
+}
