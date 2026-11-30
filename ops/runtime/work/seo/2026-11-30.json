@@ -1,0 +1,25 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "seo-live-2026-11-30",
+  "role": "zoo24-ops-seo",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "skipped",
+  "reason": "weekly_cap_exhausted: caps.seo_changed_urls_per_week=5, wykorzystane 5 (c5762a6, 2026-11-27, huby /zwierzeta/{grupa}); cooldown 28 dni na te URL",
+  "artifacts": [],
+  "checks": [
+    {"name": "activation_gate", "result": "pass", "detail": "status LIVE_SCOPED_OPS_V4, mode live_scoped, enabled true, apply_low_risk_seo_patch true"},
+    {"name": "weekly_url_cap", "result": "exhausted", "detail": "5/5 URL w oknie 7 dni (commit c5762a6)"},
+    {"name": "daily_deploy_cap", "result": "pass", "detail": "0/2 wdrożeń [ops-build]/[ops-seo] dzisiaj"},
+    {"name": "http_/", "result": "pass", "detail": "200"},
+    {"name": "http_/sitemap.xml", "result": "pass", "detail": "200, 48 wpisów <loc>"},
+    {"name": "http_/robots.txt", "result": "pass", "detail": "200; Allow /, Disallow /admin i /api/, wskazuje sitemap"}
+  ],
+  "external_actions": [],
+  "metrics": [
+    {"name": "organic_sessions", "value": null, "unit": "sessions", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC/GA4 niepodłączone"}
+  ],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": ["Po 2026-12-04 (okno 7 dni od c5762a6) wykonać pełny audyt (seo-meta-check, smoke-http, preflight:live) i jedną małą poprawkę", "Nie ruszać URL hubów /zwierzeta/{grupa} do 2026-12-25 (cooldown 28 dni)"],
+  "human_decisions_required": []
+}
