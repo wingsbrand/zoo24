@@ -1,0 +1,31 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "social",
+ "mode": "shadow",
+ "policy_version": "activation.json LIVE_SCOPED_OPS_V4 (zadanie w trybie SHADOW; zero zapisów zewnętrznych)",
+ "status": "no_change",
+ "reason": "Od 29.11 brak zmian w docs/social, ops/config i docs/audits na origin/main; macierz bramek z 26.11 nadal aktualna, więc nie powtarzam pracy. Wszystkie 12 pozycji paczka-01 nadal status draft.",
+ "artifacts": [],
+ "checks": [
+  {"name": "copy_unchanged", "status": "pass", "detail": "git diff 2192dcd..origin/main: brak zmian w docs/social, ops/config"},
+  {"name": "target_live_200", "status": "N/A", "detail": "brak sieci w runtime; nie zweryfikowano"},
+  {"name": "asset_rights", "status": "fail", "detail": "asset-register: licenseType=unknown, licenseProof=null, demo=true"},
+  {"name": "meta_access", "status": "blocked", "detail": "facebook_page_id/instagram_account_id=null, can_publish=false, pause.global=true"},
+  {"name": "first_post_deadline", "status": "warn", "detail": "p01-01 wg paczka01 na 2026-12-01 18:00 (jutro) — start niemożliwy bez ID Meta, grafik z licencją i zdjęcia pauzy"}
+ ],
+ "external_actions": [],
+ "metrics": [
+  {"name": "fb_ig_followers_engagement", "value": null, "unit": null, "source": null, "data_status": "unavailable", "note": "N/A; brak dostępu Meta"}
+ ],
+ "cost": {"value": null, "currency": null, "status": "unknown"},
+ "next_tasks": [
+  "Grafiki typograficzne (logo v2) + wpis do asset-register z licencją",
+  "Content: publikacja poradników docelowych przed odpowiadającymi postami",
+  "Przed publikacją: odczyt HTTP 200 stron docelowych"
+ ],
+ "human_decisions_required": [
+  "ID strony FB i konta IG + uprawnienia Meta (D-03/D-11) — bez tego start 1.12 niemożliwy",
+  "Zatwierdzenie paczka01; potwierdzenie praw do logo/grafik; decyzja o zdjęciu pauzy globalnej lub przesunięciu terminu startu"
+ ]
+}
