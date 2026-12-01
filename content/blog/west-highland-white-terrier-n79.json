@@ -11,7 +11,7 @@
     "## Wygląd: wzrost i szata według standardu",
     "Standard opisuje westie jako psa mocno zbudowanego, z głęboką klatką piersiową, prostym grzbietem i silnym zadem na umięśnionych kończynach, łączącego w wyraźnym stopniu siłę i aktywność. Głowa jest obficie owłosiona, oczy możliwie ciemne, osadzone pod gęstymi brwiami, co daje bystry, przenikliwy wyraz. Uszy są małe, stojące i zakończone ostro; standard zaznacza, że krótkiego, aksamitnego włosa na uszach nie należy obcinać.",
     "Wysokość w kłębie według standardu wynosi około 28 cm. Standard FCI nie podaje masy ciała.",
-    "Ogon ma 13–15 cm długości, pokryty jest szorstkim włosem, bez frędzli, możliwie prosty i noszony zawadiacko, ale nie nad grzbietem. Standard stwierdza jednoznacznie, że ogonów w żadnym wypadku nie należy kopiować.",
+    "Ogon ma 13–15 cm długości, pokryty jest szorstkim włosem, bez frędzli, możliwie prosty i noszony zawadiacko, ale nie nad grzbietem. Standard stwierdza jednoznacznie, że ogonów w żadnym wypadku nie należy kupirować.",
     "Szata jest podwójna: włos okrywowy szorstki, około 5 cm długości, bez skrętu, a podszerstek — przypominający futro — krótki, miękki i gęsty. Jedynym dopuszczalnym umaszczeniem jest białe.",
     "## Charakter według standardu FCI",
     "Standard opisuje westie jako psa małego, aktywnego, zadziornego i wytrzymałego, o niemałym poczuciu własnej wartości i „łobuzerskim” wyglądzie typowym dla teriera. Ma być czujny, wesoły, odważny, samodzielny, ale przyjazny. Agresja i nadmierna lękliwość są w standardzie wadami dyskwalifikującymi. To opis wzorca rasy — zachowanie konkretnego psa zależy także od rodziców, socjalizacji i wychowania.",
@@ -100,7 +100,7 @@
       "accessedAt": "2026-11-22"
     },
     {
-      "text": "Ogon 13–15 cm; ogonów w żadnym wypadku nie należy kopiować.",
+      "text": "Ogon 13–15 cm; ogonów w żadnym wypadku nie należy kupirować.",
       "sourceIndex": 0,
       "evidence": "Tail: 13–15 cm long, harsh hair; on no account should tails be docked.",
       "appliesTo": "west highland white terrier",
@@ -146,7 +146,7 @@
   "status": "needs_review",
   "demo": false,
   "publishedAt": null,
-  "updatedAt": "2026-11-22T19:53:42.343Z",
+  "updatedAt": "2026-11-30T15:23:38.696Z",
   "relatedServicePaths": [
     "/uslugi/groomer"
   ],
@@ -174,7 +174,7 @@
     "required": "editor",
     "by": "claude-ai-editor",
     "byKind": "ai",
-    "at": "2026-11-22T19:53:42.343Z",
+    "at": "2026-11-30T15:23:38.696Z",
     "note": "Recenzja redaktora-AI: twierdzenia sprawdzone ze źródłami 22.11.2026 (ponowny odczyt stron i PDF). Usunięto niepoparte wskazówki pielęgnacyjne (czesanie do skóry, kąpiele) i listę objawów skórnych (treść zdrowotna); zostaje odesłanie do hodowcy/groomera i lekarza weterynarii — klasa standard. Trymowanie ujęte jako pytanie do hodowcy/groomera, bez twierdzenia o praktyce rasy (brak źródła). Zakaz kopiowania ogona i nieprzycinania włosa na uszach — zgodnie ze standardem FCI 85.",
     "waitingReason": null
   },
@@ -183,8 +183,8 @@
     "decision": "approved",
     "by": "claude-ai-editor",
     "byKind": "ai",
-    "at": "2026-11-22T19:53:42.343Z",
-    "contentHash": "f23b8bab519039c4f68bdf2a072e3e8093081b49beb8484314080822a009780e",
+    "at": "2026-11-30T15:23:38.696Z",
+    "contentHash": "5719050d7201c3ee87fd57d4a7ab8e30953ef6787403ff0be979264e2dd66d3b",
     "evidenceRef": "claims[] w pliku + weryfikacja źródeł 22.11.2026 (FCI/FIFe/CFA/RSPCA/The Cat Group)",
     "excludedCategoriesChecked": [
       "health",
@@ -202,7 +202,8 @@
     "notes": [
       "Usunięto niepoparte wskazówki pielęgnacyjne (czesanie do skóry, kąpiele) i listę objawów skórnych (treść zdrowotna); zostaje odesłanie do hodowcy/groomera i lekarza weterynarii — klasa standard.",
       "Trymowanie ujęte jako pytanie do hodowcy/groomera, bez twierdzenia o praktyce rasy (brak źródła).",
-      "Zakaz kopiowania ogona i nieprzycinania włosa na uszach — zgodnie ze standardem FCI 85."
+      "Zakaz kopiowania ogona i nieprzycinania włosa na uszach — zgodnie ze standardem FCI 85.",
+      "2026-11-30: poprawka literówki (kopiować → kupirować) w treści i w twierdzeniu źródłowym; bez zmiany znaczenia ani źródeł (standard FCI 85 zakazuje kupirowania ogonów)."
     ],
     "publishAfter": "serwis live na https://zoo24.pl; publikacja przez gateway (cms.publish_approved_version)"
   }
