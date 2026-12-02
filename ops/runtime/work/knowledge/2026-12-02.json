@@ -1,0 +1,30 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": null,
+  "role": "knowledge",
+  "mode": "shadow",
+  "policy_version": "unsigned (shadow)",
+  "status": "blocked",
+  "reason": "sieć sesji nadal blokuje cfa.org, rspca.org.uk, pdsa.org.uk, wcf.de (curl 000)",
+  "artifacts": [],
+  "checks": [
+    {"name": "sources_fetched", "status": "blocked", "detail": "0 nowych źródeł; 4 hosty curl 000"},
+    {"name": "source_limit", "status": "pass", "detail": "<= 10"},
+    {"name": "articles_changed_since_last_run", "status": "pass", "detail": "brak zmian w content/blog na main od 2026-12-01; karty FCI/FIFe bez zmian"},
+    {"name": "no_external_writes", "status": "pass", "detail": "tylko próby odczytu"}
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "findings": [
+    "Twierdzenia CFA/Kitten Checklist oraz welfare/szkolenie (RSPCA/PDSA) nadal niezweryfikowane; welfare = tylko człowiek.",
+    "Karty valid_until najwcześniej 2027-02-26 — żadna jeszcze nie stale."
+  ],
+  "next_tasks": [
+    "Po zezwoleniu sieci: cfa.org, rspca.org.uk, pdsa.org.uk, wcf.de (odczyt).",
+    "Odświeżyć karty przed 2027-02-26."
+  ],
+  "human_decisions_required": [
+    "Zezwolić sieci sesji na cfa.org, rspca.org.uk, pdsa.org.uk, wcf.de (tylko odczyt)."
+  ]
+}
