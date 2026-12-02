@@ -1,0 +1,41 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "content-live-2026-12-02",
+  "role": "zoo24-ops-content",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "artykuł wypchnięty na main; publikacja czeka na cron /api/ops/publish",
+  "artifacts": [
+    {
+      "type": "article",
+      "path": "content/blog/bokser-n75.json",
+      "url": "https://zoo24.pl/blog/bokser-n75",
+      "commit": "0e69c88e145445e6d876e60cf2612688104fe522",
+      "contentHash": "f1d910e16b8d1103a2fbdaa2bad240d2abc8e723dd8b17217e37dde0b7eb4ac7",
+      "risk": "standard",
+      "status": "needs_review (publikuje gateway)"
+    }
+  ],
+  "checks": [
+    {"name": "limit tygodniowy nowych artykułów", "result": "ok", "note": "0 nowych w ostatnich 7 dniach, cap 4"},
+    {"name": "independent_ai_review", "result": "passed_after_fixes", "note": "subagent odczytał FCI 144 (PDF), RKC, RSPCA x3, FCI PL; 12 uwag PARTIAL/UNSUPPORTED naniesionych"},
+    {"name": "tsc --noEmit", "result": "passed"},
+    {"name": "vitest run", "result": "passed", "note": "39 plików, 390 testów"},
+    {"name": "http_check_prod", "result": "not_run", "note": "sprawdzenie po ~30 min nie wykonane w tym przebiegu; oczekuje na cron"}
+  ],
+  "external_actions": [
+    {"type": "git_push", "target": "origin/main", "commit": "0e69c88", "note": "uruchamia wdrożenie produkcyjne"}
+  ],
+  "metrics": [],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Sprawdzić HTTP 200 na https://zoo24.pl/blog/bokser-n75 po przebiegu crona /api/ops/publish",
+    "Kolejne rasy z kolejki: buldog-francuski-n64, cavalier-king-charles-spaniel-n113 (uwaga: temat silnie powiązany ze zdrowiem — tylko wzorzec/charakter), kot-perski-n68, kot-szkocki-n125, samojed-n111"
+  ],
+  "human_decisions_required": [],
+  "notes": [
+    "Dodano też jedną linię w lib/content/topics.ts (bokser-n75 -> rasy-psow): wymagana przez test tests/content/topics.test.ts; poza zakresem „tylko plik artykułu”, ale bez zmian w zabronionych ścieżkach.",
+    "Strona PDSA o bokserze zwróciła 404 — nie użyto; wymagania wg Royal Kennel Club i RSPCA (źródła brytyjskie)."
+  ]
+}
