@@ -1,0 +1,30 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "ops-build-20261203",
+  "role": "zoo24-ops-build",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed_no_change",
+  "summary": "Brak pozycji do wdrożenia: poz. 3 (369ab92), poz. 4 (b253fd2, e937c4d) i poz. 6 (01fbb38) są na origin/main. Poz. 1 czeka na CRON_SECRET (D-10), poz. 5 to zadanie SEO/D-05. Niczego nie wdrożono; limit 2 wdrożeń/dzień niewykorzystany. Od 30.11 na main tylko commity [ops-content] (ostatni 0e69c88).",
+  "artifacts": [],
+  "checks": [
+    { "name": "bramka activation.json (LIVE_SCOPED_OPS_V4, live_scoped, enabled, auto_deploy_low_risk_code)", "result": "pass" },
+    { "name": "limit wdrożeń dziś ([ops-build]/[ops-seo])", "result": "pass", "detail": "0 z 2" },
+    { "name": "produkcja https://zoo24.pl/", "http": 200 },
+    { "name": "produkcja /sitemap.xml", "http": 200 },
+    { "name": "produkcja /robots.txt", "http": 200 },
+    { "name": "preview Vercel / next build / npm run check", "result": "not_applicable", "detail": "brak zmiany kodu w tym przebiegu" }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": { "value": null, "currency": null, "status": "unknown" },
+  "next_tasks": [
+    "docs/BACKLOG_V4.md: oznaczyć poz. 3, 4, 6 jako wykonane (zmiana dokumentacyjna)",
+    "Poz. 6: PSI/CrUX po odblokowaniu limitu API"
+  ],
+  "human_decisions_required": [
+    "D-10: ustawić CRON_SECRET w Vercel (blokuje poz. 1 backlogu)",
+    "Backlog V4 nie ma kolejnych pozycji kodu małego ryzyka — wskazać następne (od 01.12 bez zmian)"
+  ],
+  "incidents": []
+}
