@@ -52,6 +52,7 @@ export const ARTICLE_TOPICS: Readonly<Record<string, TopicSlug>> = {
   "border-collie-n61": "rasy-psow",
   "doberman-n60": "rasy-psow",
   "basenji-n78": "rasy-psow",
+  "bokser-n75": "rasy-psow",
   "west-highland-white-terrier-n79": "rasy-psow",
   "corgi-n107": "rasy-psow",
   "jamnik-n112": "rasy-psow",
