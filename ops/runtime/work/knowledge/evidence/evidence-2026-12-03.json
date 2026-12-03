@@ -1,0 +1,265 @@
+{
+ "schema_version": "zoo24.ops.evidence-bundle.v1",
+ "mode": "shadow",
+ "generated": "2026-12-03",
+ "cards": [
+  {
+   "evidence_id": "ev-box-001",
+   "article": "bokser-n75",
+   "claim_index_in_article": 0,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/144g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 144 Deutscher Boxer (EN, 09.07.2008)",
+   "source_date": "2008-07-09",
+   "retrieved_at_utc": "2026-12-03T06:00:00Z",
+   "source_hash": "sha256:08182e2c4c6a581765d3b2852ab20736187938e86ee7da4ca8e16db8881d81d8",
+   "claim_text": "Standard FCI nr 144; pochodzenie Niemcy; oficjalna publikacja 01.04.2008.",
+   "scope": "bokser, FCI 144",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "PDF: ORIGIN Germany; DATE OF PUBLICATION 01.04.2008; wersja EN 09.07.2008.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-02",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "bokser-n75@2026-12-02T18:30:00.000Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-box-002",
+   "article": "bokser-n75",
+   "claim_index_in_article": 1,
+   "source_url": "https://www.fci.be/en/nomenclature/BOXER-144.html",
+   "publisher": "FCI",
+   "title": "FCI — nomenklatura: Deutscher Boxer (144)",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-03T06:00:00Z",
+   "source_hash": "N/A (WebFetch: streszczenie)",
+   "claim_text": "Przeznaczenie: towarzyszący, stróżujący, pracujący; grupa 2, sekcja 2.1 molosowate typu dogowatego, z próbami pracy.",
+   "scope": "bokser, FCI 144",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "PDF: UTILIZATION/CLASSIFICATION zgodne; strona nomenklatury FCI potwierdza numer 144, Niemcy, grupa 2, working trial.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-02",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "bokser-n75@2026-12-02T18:30:00.000Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-box-003",
+   "article": "bokser-n75",
+   "claim_index_in_article": 2,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/144g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 144 Deutscher Boxer (EN, 09.07.2008)",
+   "source_date": "2008-07-09",
+   "retrieved_at_utc": "2026-12-03T06:00:00Z",
+   "source_hash": "sha256:08182e2c4c6a581765d3b2852ab20736187938e86ee7da4ca8e16db8881d81d8",
+   "claim_text": "Przodek: mały brabancki bullenbeisser, hodowany przez myśliwych do chwytania i przytrzymywania zwierzyny do przybycia myśliwego.",
+   "scope": "bokser, FCI 144",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "PDF: BRIEF HISTORICAL SUMMARY zgodne.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-02",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "bokser-n75@2026-12-02T18:30:00.000Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-box-004",
+   "article": "bokser-n75",
+   "claim_index_in_article": 3,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/144g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 144 Deutscher Boxer (EN, 09.07.2008)",
+   "source_date": "2008-07-09",
+   "retrieved_at_utc": "2026-12-03T06:00:00Z",
+   "source_hash": "sha256:08182e2c4c6a581765d3b2852ab20736187938e86ee7da4ca8e16db8881d81d8",
+   "claim_text": "Ogólny wygląd: średniej wielkości, krótkowłosy, mocny, zwarta kwadratowa budowa; nie ociężały ani lekki.",
+   "scope": "bokser, FCI 144",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "PDF: GENERAL APPEARANCE zgodne.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-02",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "bokser-n75@2026-12-02T18:30:00.000Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-box-005",
+   "article": "bokser-n75",
+   "claim_index_in_article": 4,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/144g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 144 Deutscher Boxer (EN, 09.07.2008)",
+   "source_date": "2008-07-09",
+   "retrieved_at_utc": "2026-12-03T06:00:00Z",
+   "source_hash": "sha256:08182e2c4c6a581765d3b2852ab20736187938e86ee7da4ca8e16db8881d81d8",
+   "claim_text": "Temperament: nieustraszony, pewny siebie, spokojny, zrównoważony; oddany rodzinie, nieufny wobec obcych, łatwy w szkoleniu (chęć posłuszeństwa, węch).",
+   "scope": "bokser, FCI 144",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "PDF: BEHAVIOUR/TEMPERAMENT zgodne.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-02",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "bokser-n75@2026-12-02T18:30:00.000Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-box-006",
+   "article": "bokser-n75",
+   "claim_index_in_article": 5,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/144g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 144 Deutscher Boxer (EN, 09.07.2008)",
+   "source_date": "2008-07-09",
+   "retrieved_at_utc": "2026-12-03T06:00:00Z",
+   "source_hash": "sha256:08182e2c4c6a581765d3b2852ab20736187938e86ee7da4ca8e16db8881d81d8",
+   "claim_text": "Wysokość: psy 57–63 cm, suki 53–59 cm; masa psów >30 kg przy ok. 60 cm, suk ok. 25 kg przy ok. 56 cm.",
+   "scope": "bokser, FCI 144",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "PDF: SIZE AND WEIGHT zgodne.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-02",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "bokser-n75@2026-12-02T18:30:00.000Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-box-007",
+   "article": "bokser-n75",
+   "claim_index_in_article": 6,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/144g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 144 Deutscher Boxer (EN, 09.07.2008)",
+   "source_date": "2008-07-09",
+   "retrieved_at_utc": "2026-12-03T06:00:00Z",
+   "source_hash": "sha256:08182e2c4c6a581765d3b2852ab20736187938e86ee7da4ca8e16db8881d81d8",
+   "claim_text": "Szata krótka, twarda, błyszcząca, przylegająca; umaszczenie płowe lub pręgowane z czarną maską; białe znaczenia nie muszą być odrzucane.",
+   "scope": "bokser, FCI 144",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "PDF: COAT zgodne (white markings should not be discarded).",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-02",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "bokser-n75@2026-12-02T18:30:00.000Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-box-008",
+   "article": "bokser-n75",
+   "claim_index_in_article": 7,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/144g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 144 Deutscher Boxer (EN, 09.07.2008)",
+   "source_date": "2008-07-09",
+   "retrieved_at_utc": "2026-12-03T06:00:00Z",
+   "source_hash": "sha256:08182e2c4c6a581765d3b2852ab20736187938e86ee7da4ca8e16db8881d81d8",
+   "claim_text": "Ruch żywy, silny, ze szlachetną postawą.",
+   "scope": "bokser, FCI 144",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "PDF: GENERAL APPEARANCE (movement lively, powerful with noble bearing) zgodne.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-02",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "bokser-n75@2026-12-02T18:30:00.000Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-box-009",
+   "article": "bokser-n75",
+   "claim_index_in_article": 14,
+   "source_url": "https://www.fci.be/en/members/members.aspx?iso=PL",
+   "publisher": "FCI",
+   "title": "FCI — członkowie: Polska",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-03T06:00:00Z",
+   "source_hash": "N/A",
+   "claim_text": "ZKwP pełnoprawnym członkiem FCI.",
+   "scope": "członkostwo krajowe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed_by_reuse",
+   "verification_note": "Reuse karty ev-fci-members-pl-001 (odczyt 2026-11-28); nie pobierano ponownie.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-02-26",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "bokser-n75@2026-12-02T18:30:00.000Z"
+   ]
+  }
+ ],
+ "gaps": [
+  "Claims 9–10 (Royal Kennel Club: ruch >2 h, duży dom/ogród, pielęgnacja, życie >10 lat, badania rodziców; pochodzenie): www.royalkennelclub.com nieosiągalne (ENOTFOUND) — NIEZWERYFIKOWANE przez ten przebieg.",
+  "Claims 11–13 (RSPCA: szkolenie, socjalizacja 3–14 tyg., max 4 h samotności): www.rspca.org.uk nieosiągalne — NIEZWERYFIKOWANE.",
+  "Artykuł zawiera zdania o samotności psa (max 4 h), odchowie szczeniąt i wieku oddania (8 tyg.) — to obszar welfare (kategoria wyłączona z akceptacji AI, activation.json). editorialDecision w pliku to akceptacja AI bez przeglądu człowieka, a źródła RSPCA/RKC nie zostały tu potwierdzone — rekomendacja: przegląd człowieka tych fragmentów przed publikacją.",
+  "Wzmianka 'niezależny subagent sprawdził RKC, RSPCA' w review.note — nie do potwierdzenia z tej sesji.",
+  "Licencja cytowania FCI: unknown; tylko własne streszczenia. Brak sprzeczności między FCI PDF a nomenklaturą.",
+  "Pozostałe artykuły needs_review (20) bez zmian od poprzednich przebiegów; karty CFA/RSPCA/PDSA/WCF nadal zablokowane siecią."
+ ],
+ "sources_used": [
+  {
+   "url": "https://www.fci.be/Nomenclature/Standards/144g02-en.pdf"
+  },
+  {
+   "url": "https://www.fci.be/en/nomenclature/BOXER-144.html"
+  },
+  {
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/boxer/",
+   "result": "ENOTFOUND"
+  },
+  {
+   "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/alone",
+   "result": "ENOTFOUND"
+  }
+ ]
+}

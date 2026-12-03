@@ -1,0 +1,53 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": null,
+  "role": "knowledge",
+  "mode": "shadow",
+  "policy_version": "unsigned (shadow)",
+  "status": "partial",
+  "reason": "bokser-n75: 8 twierdzeń FCI potwierdzonych (PDF + nomenklatura); RKC i RSPCA nieosiągalne w sieci sesji",
+  "artifacts": [
+    "ops/runtime/work/knowledge/evidence/evidence-2026-12-03.json"
+  ],
+  "checks": [
+    {
+      "name": "sources_fetched",
+      "status": "partial",
+      "detail": "3 odczyty FCI OK (PDF, nomenklatura); 2 hosty ENOTFOUND (RKC, RSPCA)"
+    },
+    {
+      "name": "source_limit",
+      "status": "pass",
+      "detail": "<=10"
+    },
+    {
+      "name": "articles_changed_since_last_run",
+      "status": "pass",
+      "detail": "nowy: bokser-n75 (commit 0e69c88, 2026-12-02)"
+    },
+    {
+      "name": "no_external_writes",
+      "status": "pass",
+      "detail": "tylko odczyt"
+    }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {
+    "value": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "findings": [
+    "bokser-n75: dane FCI (pochodzenie, klasyfikacja, wymiary, szata, temperament) zgodne ze standardem 144.",
+    "Fragmenty RKC/RSPCA niezweryfikowane; fragmenty o samotności psa/odchowie szczeniąt = welfare → wymagają człowieka, a plik ma akceptację tylko AI."
+  ],
+  "next_tasks": [
+    "Po zezwoleniu sieci: royalkennelclub.com, rspca.org.uk (+cfa.org, pdsa.org.uk, wcf.de) — odczyt.",
+    "Odświeżyć karty ev-fci-members-pl-001 przed 2027-02-26."
+  ],
+  "human_decisions_required": [
+    "Zezwolić sieci sesji na royalkennelclub.com i rspca.org.uk (tylko odczyt).",
+    "Przegląd człowieka fragmentów welfare w bokser-n75 przed publikacją."
+  ]
+}
