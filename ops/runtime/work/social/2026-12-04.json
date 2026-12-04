@@ -1,0 +1,31 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "social",
+ "mode": "shadow",
+ "policy_version": "activation.json LIVE_SCOPED_OPS_V4 (zadanie w trybie SHADOW; zero zapisów zewnętrznych)",
+ "status": "no_change",
+ "reason": "Brak zmian w docs/social, ops/config i content/guides na origin/main od przebiegu z 03.12 (ostatni commit dotykający tych ścieżek: bokser-n75, już uwzględniony). Macierz bramek z 26.11 i odświeżenia kalendarza z 24-25.11 nadal aktualne, więc nie powtarzam pracy. Wszystkie 12 pozycji paczka-01 nadal status draft. Termin p01-03 (04.12, 18:00) to dziś i nie zostanie dotrzymany: p01-01, p01-02, p01-03 przeterminowane bez publikacji.",
+ "artifacts": [],
+ "checks": [
+  {"name": "copy_unchanged", "status": "pass", "detail": "git log origin/main od 2026-12-03 dla docs/social, ops/config, content/guides: brak nowych commitów; activation.json identyczny z main"},
+  {"name": "target_live_200", "status": "N/A", "detail": "brak sieci w runtime; nie zweryfikowano"},
+  {"name": "asset_rights", "status": "fail", "detail": "asset-register: licenseType=unknown, licenseProof=null, demo=true"},
+  {"name": "meta_access", "status": "blocked", "detail": "facebook_page_id/instagram_account_id=null, can_publish=false, pause.global=true"},
+  {"name": "schedule_dates", "status": "fail", "detail": "p01-01, p01-02, p01-03 przeterminowane; p01-04 (07.12) zagrożony z tych samych powodów"}
+ ],
+ "external_actions": [],
+ "metrics": [
+  {"name": "fb_ig_followers_engagement", "value": null, "unit": null, "source": null, "data_status": "unavailable", "note": "N/A; brak dostępu Meta"}
+ ],
+ "cost": {"value": null, "currency": null, "status": "unknown"},
+ "next_tasks": [
+  "Po decyzji właściciela o terminie startu: przesunąć daty paczka01 (okno 14 dni od nowej daty) i odświeżyć UTM/bramki",
+  "Grafiki typograficzne (logo v2) + wpis do asset-register z licencją",
+  "Content: publikacja poradników docelowych przed odpowiadającymi postami; odczyt HTTP 200 przed publikacją"
+ ],
+ "human_decisions_required": [
+  "ID strony FB i konta IG + uprawnienia Meta (D-03/D-11)",
+  "Nowa data startu paczka01 (1.12, 2.12 i 4.12 minęły bez publikacji) albo zdjęcie pauzy globalnej; zatwierdzenie paczka01 i praw do logo/grafik"
+ ]
+}
