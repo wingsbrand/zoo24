@@ -1,0 +1,54 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": null,
+  "role": "knowledge",
+  "mode": "shadow",
+  "policy_version": "unsigned (shadow)",
+  "status": "partial",
+  "reason": "kot-brytyjski-n66 (FIFe) i cane-corso-n63 (FCI) — 10 kart potwierdzonych z PDF; WCF nieosiągalny",
+  "artifacts": [
+    "ops/runtime/work/knowledge/evidence/evidence-2026-12-04.json"
+  ],
+  "checks": [
+    {
+      "name": "sources_fetched",
+      "status": "partial",
+      "detail": "2 PDF odczytane i wyodrębnione pdftotext (hash sha256); wcf.de ENOTFOUND"
+    },
+    {
+      "name": "source_limit",
+      "status": "pass",
+      "detail": "3 próby <=10"
+    },
+    {
+      "name": "articles_changed_since_last_run",
+      "status": "pass",
+      "detail": "brak nowych artykułów od 2026-12-03 (main 0e69c88); wybrano najsłabiej pokryte"
+    },
+    {
+      "name": "no_external_writes",
+      "status": "pass",
+      "detail": "tylko odczyt"
+    }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {
+    "value": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "findings": [
+    "cane-corso-n63: dane FCI 343 (data 25.09.2023, wymiary, masa, umaszczenie, temperament) zgodne z artykułem; drobna nieścisłość: sekcja to 2.1 (typ mastifowaty).",
+    "kot-brytyjski-n66: opis fizyczny zgodny z FIFe BSH; standard nie opisuje charakteru — sekcja Charakter to opinia bez źródła; żywienie/zdrowie = człowiek.",
+    "Brak sprzeczności między źródłami."
+  ],
+  "next_tasks": [
+    "maltanczyk-n77: odświeżyć karty (valid_until), sprawdzić FCI 65 i ZKwP.",
+    "Po zezwoleniu sieci: wcf.de, royalkennelclub.com, rspca.org.uk."
+  ],
+  "human_decisions_required": [
+    "Zezwolić sieci sesji na wcf.de, royalkennelclub.com, rspca.org.uk (tylko odczyt).",
+    "Przegląd człowieka sekcji żywienie/zdrowie w kot-brytyjski-n66 oraz zachowanie w cane-corso-n63."
+  ]
+}
