@@ -1,0 +1,45 @@
+﻿{
+    "schema_version":  "zoo24.ops.job-result.v1",
+    "job_id":  "content-live-2026-12-04",
+    "role":  "zoo24-ops-content",
+    "mode":  "live_scoped",
+    "policy_version":  "LIVE_SCOPED_OPS_V4",
+    "status":  "blocked",
+    "reason":  "source_unreadable_unverified",
+    "summary":  "Bramka OK (activation LIVE_SCOPED_OPS_V4, enabled). Limit tygodniowy: 1 nowy artykuł z 7 dni (bokser-n75) z 4. Wybrano samojed-n111 (rasa, standard). Nie napisano artykułu: tekstu standardu FCI nr 212 (PDF) nie udało się odczytać w tym środowisku (WebFetch zwrócił binarkę, pdftotext zablokowany: Permission denied, Read PDF wymaga poppler). Subagent twierdził, że odczytał PDF przez pdftotext, co przeczy blokadzie u orkiestratora i nie dało się tego zweryfikować; jedyny pełny tekst to nieautorytatywny mirror. Zablokowania nie obchodzono. Nic nie opublikowano ani nie wypchnięto na main.",
+    "artifacts":  [
+
+                  ],
+    "checks":  [
+                   {
+                       "result":  "pass",
+                       "name":  "activation.json"
+                   },
+                   {
+                       "result":  "pass (1/4)",
+                       "name":  "weekly_new_article_cap"
+                   },
+                   {
+                       "result":  "fail",
+                       "name":  "fci_212_pdf_readable"
+                   }
+               ],
+    "external_actions":  [
+
+                         ],
+    "metrics":  [
+
+                ],
+    "cost":  {
+                 "currency":  null,
+                 "status":  "unknown",
+                 "value":  null
+             },
+    "next_tasks":  [
+                       "Ponowić samojed-n111 gdy standard FCI 212 będzie czytelny (tekstowa wersja lub zainstalowany pdftotext/poppler) albo wybrać rasę z czytelnym źródłem HTML (np. SKK/Royal Kennel Club jako źródło drugorzędne)",
+                       "Kolejne kandydatki: owczarek-australijski-n102, rottweiler-n103, sznaucer-n114, golden-retriever-n80, kot-sfinks-n120 (unikać ras brachycefalicznych: buldog-francuski, kot-perski)"
+                   ],
+    "human_decisions_required":  [
+                                     "Czy udostępnić środowisku cron narzędzie do odczytu PDF (pdftotext/poppler)? Bez tego standardy FCI w PDF są nieodczytywalne."
+                                 ]
+}
