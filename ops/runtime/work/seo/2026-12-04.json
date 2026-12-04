@@ -1,0 +1,37 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-seo-live-2026-12-04",
+  "role": "zoo24-ops-seo",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "no_change_cap_exhausted",
+  "reason": "caps.seo_changed_urls_per_week=5 nadal wyczerpany: commit c5762a6 [ops-seo] z 2026-11-27T19:23+01:00 (5 URL /zwierzeta/{grupa}) miesci sie w oknie 7 dni do 2026-12-04 19:23 CET. Przebieg o 07:39 CET: tylko kontrola read-only produkcji, bez commitow i deployow.",
+  "artifacts": [
+    {"type": "audit", "ref": "origin/main@0e69c88", "note": "kontrola HTTP produkcji; bez zmian w repo"}
+  ],
+  "checks": [
+    {"name": "gate activation.json", "result": "pass", "detail": "status LIVE_SCOPED_OPS_V4, mode live_scoped, enabled true, apply_low_risk_seo_patch true"},
+    {"name": "limit tygodniowy URL SEO", "result": "exhausted", "detail": "5/5 (c5762a6, 2026-11-27 19:23)"},
+    {"name": "limit wdrozen niskiego ryzyka dzisiaj", "result": "ok", "detail": "0/2"},
+    {"name": "GET https://zoo24.pl/", "http": 200},
+    {"name": "GET https://zoo24.pl/sitemap.xml", "http": 200, "detail": "49 <loc> (bez zmian wzgledem 12-03)"},
+    {"name": "GET https://zoo24.pl/robots.txt", "http": 200, "detail": "Allow /, Disallow /admin i /api/, Sitemap wskazany"},
+    {"name": "GET /zwierzeta/psy, /poradniki", "http": 200},
+    {"name": "GET /blog/bokser-n75", "http": 200, "detail": "nowy artykul z 12-02 live i w sitemap"}
+  ],
+  "findings": [
+    {"url": "(bez zmian wzgledem 2026-12-03)", "issue": "otwarte uwagi niskiej wagi: title blogow rasowych 66-80 znakow (np. bokser-n75 > 60), meta 166-221 znakow, /o-nas title 13 znakow, 11 URL bez lastmod w sitemap, 3 profile /firma/* bez linkow wewnetrznych", "severity": "low"}
+  ],
+  "external_actions": [],
+  "metrics": [
+    {"name": "organic_sessions", "value": null, "unit": "sessions", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC/GA4 niepodlaczone"},
+    {"name": "gsc_positions_impressions_clicks", "value": null, "unit": null, "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; nie zgadujemy"}
+  ],
+  "preview_verification": "nie dotyczy - brak zmiany kodu w tym przebiegu",
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Od 2026-12-04 19:23 CET: skrocic title blogow rasowych do <=60 znakow i meta do 130-155 (max 5 URL; priorytet: maltanczyk-n77, kot-brytyjski-n66, border-collie-n61); sprawdzic czy title pochodzi z frontmattera (wtedy zadanie content).",
+    "Dodac lastmod do URL w sitemap bez lastmod oraz linki wewnetrzne do /firma/*-r02/r04/r10."
+  ],
+  "human_decisions_required": []
+}
