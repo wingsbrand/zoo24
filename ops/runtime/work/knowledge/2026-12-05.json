@@ -1,0 +1,54 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": null,
+  "role": "knowledge",
+  "mode": "shadow",
+  "policy_version": "unsigned (shadow)",
+  "status": "partial",
+  "reason": "maltanczyk-n77 — 5 kart potwierdzonych z FCI 65 (PDF+nomenklatura); ZKwP nieosiągalny (proxy 403)",
+  "artifacts": [
+    "ops/runtime/work/knowledge/evidence/evidence-2026-12-05.json"
+  ],
+  "checks": [
+    {
+      "name": "sources_fetched",
+      "status": "partial",
+      "detail": "fci.be PDF i strona nomenklatury 200 (pdftotext, sha256); zkwp.pl 403 z proxy"
+    },
+    {
+      "name": "source_limit",
+      "status": "pass",
+      "detail": "3 próby <=10"
+    },
+    {
+      "name": "articles_changed_since_last_run",
+      "status": "pass",
+      "detail": "brak zmian w main (0e69c88); kontynuacja kolejki z next_tasks"
+    },
+    {
+      "name": "no_external_writes",
+      "status": "pass",
+      "detail": "tylko odczyt"
+    }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {
+    "value": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "findings": [
+    "maltanczyk-n77: wymiary, masa, maść, sierść, temperament, grupa 9 zgodne z FCI 65 (ważny od 01.01.2016).",
+    "Drobne: „oczy ciemne” vs „dark ochre”; pominięta tolerancja bladopomarańczowych śladów; „basen Morza Śródziemnego” vs „środkowy”.",
+    "Bez źródeł: przebarwienia wokół oczu, częstotliwość pielęgnacji, sekcja wyboru szczenięcia; zdrowie = człowiek.",
+    "Brak sprzeczności między źródłami."
+  ],
+  "next_tasks": [
+    "Kolejny artykuł najsłabiej pokryty (np. border-collie-n61, chihuahua-n99, shih-tzu-n62 — bez kart).",
+    "Po zezwoleniu sieci: zkwp.pl, wcf.de, royalkennelclub.com, rspca.org.uk."
+  ],
+  "human_decisions_required": [
+    "Zezwolić sieci sesji na zkwp.pl, wcf.de, royalkennelclub.com, rspca.org.uk (tylko odczyt)."
+  ]
+}
