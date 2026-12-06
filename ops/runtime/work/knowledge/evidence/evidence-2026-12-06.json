@@ -1,0 +1,120 @@
+{
+ "schema_version": "zoo24.ops.evidence-bundle.v1",
+ "mode": "shadow",
+ "generated": "2026-12-06",
+ "cards": [
+  {
+   "evidence_id": "ev-gsd-007",
+   "article": "owczarek-niemiecki-n96",
+   "source_url": "https://www.fci.be/Nomenclature/Standards/166g01-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 166 German Shepherd Dog (EN, 23.12.2010; publikacja 11.08.2010)",
+   "source_date": "2010-12-23",
+   "retrieved_at_utc": "2026-12-06T06:00:00Z",
+   "source_hash": "sha256:2487733045de6d55b8beb9231f9332dbed8f633fade2522dec819df21b58ae40",
+   "claim_text": "Szata krótkowłosa z podszerstkiem: włos okrywowy możliwie gęsty, wyjątkowo szorstki, przylegający; krótki na głowie i przodzie kończyn, dłuższy na szyi; umiarkowane portki.",
+   "scope": "owczarek niemiecki, FCI 166",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Zgodne z artykułem.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-06",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "owczarek-niemiecki-n96@2026-11-22T20:04:17.544Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-gsd-008",
+   "article": "owczarek-niemiecki-n96",
+   "source_url": "https://www.fci.be/Nomenclature/Standards/166g01-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 166 German Shepherd Dog (EN, 23.12.2010; publikacja 11.08.2010)",
+   "source_date": "2010-12-23",
+   "retrieved_at_utc": "2026-12-06T06:00:00Z",
+   "source_hash": "sha256:2487733045de6d55b8beb9231f9332dbed8f633fade2522dec819df21b58ae40",
+   "claim_text": "Szata długowłosa z podszerstkiem: włos długi, miękki, nieprzylegający; kępki na uszach i kończynach, bujne portki, puszysty ogon, na szyi prawie grzywa.",
+   "scope": "owczarek niemiecki, FCI 166",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Zgodne z artykułem.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-06",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "owczarek-niemiecki-n96@2026-11-22T20:04:17.544Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-gsd-009",
+   "article": "owczarek-niemiecki-n96",
+   "source_url": "https://www.fci.be/Nomenclature/Standards/166g01-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 166 German Shepherd Dog (EN, 23.12.2010; publikacja 11.08.2010)",
+   "source_date": "2010-12-23",
+   "retrieved_at_utc": "2026-12-06T06:00:00Z",
+   "source_hash": "sha256:2487733045de6d55b8beb9231f9332dbed8f633fade2522dec819df21b58ae40",
+   "claim_text": "Umaszczenie: czarne z rudobrązowymi, brązowymi i żółtymi do jasnoszarych znaczeniami; jednolicie czarne; szare z ciemniejszym cieniowaniem, czarne siodło i maska. Kolor biały niedozwolony (dyskwalifikacja).",
+   "scope": "owczarek niemiecki, FCI 166",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "partial",
+   "verification_note": "Zgodne; artykuł pomija, że standard dopuszcza niewielkie białe znaczenia na piersi (niepożądane) i że brak maski/jasne znaczenia to niedobór pigmentu. Drobne uzupełnienie opcjonalne.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-06",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "owczarek-niemiecki-n96@2026-11-22T20:04:17.544Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-gsd-010",
+   "article": "owczarek-niemiecki-n96",
+   "source_url": "https://www.fci.be/Nomenclature/Standards/166g01-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 166 German Shepherd Dog (EN, 23.12.2010; publikacja 11.08.2010)",
+   "source_date": "2010-12-23",
+   "retrieved_at_utc": "2026-12-06T06:00:00Z",
+   "source_hash": "sha256:2487733045de6d55b8beb9231f9332dbed8f633fade2522dec819df21b58ae40",
+   "claim_text": "Dyskwalifikacja: psy o słabym charakterze i słabych nerwach, które gryzą.",
+   "scope": "owczarek niemiecki, FCI 166",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Zgodne z artykułem.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-06",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "owczarek-niemiecki-n96@2026-11-22T20:04:17.544Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-gsd-011",
+   "article": "owczarek-niemiecki-n96",
+   "claim_text": "Twierdzenia RSPCA (ruch min. raz dziennie, szkolenie na nagrodach, socjalizacja 3.–14. tydzień) i ZKwP jako członek FCI",
+   "status": "blocked",
+   "verification_result": "not_verified",
+   "verification_note": "rspca.org.uk i zkwp.pl poza dozwolonymi domenami sesji (ENOTFOUND/403). Bez weryfikacji — N/A.",
+   "source_verified_by_agent": false,
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "owczarek-niemiecki-n96@2026-11-22T20:04:17.544Z"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": null,
+  "role": "knowledge",
+  "mode": "shadow",
+  "policy_version": "unsigned (shadow)",
+  "status": "partial",
+  "reason": "owczarek-niemiecki-n96 — 3 karty potwierdzone + 1 częściowa z FCI 166 (szata, umaszczenie, dyskwalifikacja); RSPCA/ZKwP nieosiągalne",
+  "artifacts": [
+    "ops/runtime/work/knowledge/evidence/evidence-2026-12-06.json"
+  ],
+  "checks": [
+    {
+      "name": "sources_fetched",
+      "status": "partial",
+      "detail": "fci.be PDF 200 (sha256 zgodny z 23.11); rspca.org.uk ENOTFOUND; zkwp.pl wcześniej 403"
+    },
+    {
+      "name": "source_limit",
+      "status": "pass",
+      "detail": "2 próby <=10"
+    },
+    {
+      "name": "no_external_writes",
+      "status": "pass",
+      "detail": "tylko odczyt"
+    }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {
+    "value": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "findings": [
+    "Szata i umaszczenie zgodne z FCI 166.",
+    "Artykuł pomija dopuszczone małe białe znaczenia na piersi (niepożądane) oraz definicję niedoboru pigmentu — drobne.",
+    "Sekcje RSPCA (ruch, szkolenie, socjalizacja 3–14 tyg.) i ZKwP bez weryfikacji; zdrowie = człowiek.",
+    "Uwaga: next_tasks z 05.12 błędnie twierdziły, że border-collie/chihuahua/shih-tzu są bez kart — mają karty (24–25.11)."
+  ],
+  "next_tasks": [
+    "Zweryfikować twierdzenia RSPCA po zezwoleniu sieci — wspólne dla wielu artykułów.",
+    "Uzupełnić luki w artykułach z kartami 'partial' (cane-corso, jamnik, jack-russell)."
+  ],
+  "human_decisions_required": [
+    "Zezwolić sieci sesji na rspca.org.uk, zkwp.pl, wcf.de, royalkennelclub.com (tylko odczyt) — blokuje weryfikację od 05.12."
+  ]
+}
