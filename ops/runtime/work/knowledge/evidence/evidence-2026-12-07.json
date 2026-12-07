@@ -1,0 +1,132 @@
+{
+ "schema_version": "zoo24.ops.evidence-bundle.v1",
+ "mode": "shadow",
+ "generated": "2026-12-07",
+ "cards": [
+  {
+   "evidence_id": "ev-sia-009",
+   "article": "kot-syjamski-n69",
+   "source_url": "https://cfa.org/breed/siamese/",
+   "publisher": "CFA",
+   "title": "CFA — profil rasy Siamese",
+   "source_date": null,
+   "retrieved_at_utc": null,
+   "source_hash": null,
+   "claim_text": "Koty syjamskie opisano w tajskim zbiorze wierszy o kotach z okresu Ajutthai (1350–1767).",
+   "scope": "historia rasy",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": false,
+   "verification_result": "not_verified",
+   "verification_note": "Źródło nieosiągalne z sesji (getaddrinfo ENOTFOUND) — twierdzenie bez weryfikacji; nie zatwierdzać do czasu odczytu.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": null,
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-010",
+   "article": "kot-syjamski-n69",
+   "source_url": "https://cfa.org/breed/siamese/",
+   "publisher": "CFA",
+   "title": "CFA — profil rasy Siamese",
+   "source_date": null,
+   "retrieved_at_utc": null,
+   "source_hash": null,
+   "claim_text": "Pierwszy syjamczyk w USA (Siam) trafił w 1878 r. do prezydenta R. B. Hayesa; CFA uznało rasę przy założeniu w 1906 r.",
+   "scope": "historia rasy",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": false,
+   "verification_result": "not_verified",
+   "verification_note": "Źródło nieosiągalne z sesji (getaddrinfo ENOTFOUND) — twierdzenie bez weryfikacji; nie zatwierdzać do czasu odczytu.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": null,
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-011",
+   "article": "kot-syjamski-n69",
+   "source_url": "https://cfa.org/breed/siamese/",
+   "publisher": "CFA",
+   "title": "CFA — profil rasy Siamese",
+   "source_date": null,
+   "retrieved_at_utc": null,
+   "source_hash": null,
+   "claim_text": "Kolory uznane po seal point: blue (1934), chocolate (1952), lilac (1955).",
+   "scope": "historia rasy",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": false,
+   "verification_result": "not_verified",
+   "verification_note": "Źródło nieosiągalne z sesji (getaddrinfo ENOTFOUND) — twierdzenie bez weryfikacji; nie zatwierdzać do czasu odczytu.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": null,
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-012",
+   "article": "kot-syjamski-n69",
+   "source_url": "https://cfa.org/breed/siamese/",
+   "publisher": "CFA",
+   "title": "CFA — profil rasy Siamese",
+   "source_date": null,
+   "retrieved_at_utc": null,
+   "source_hash": null,
+   "claim_text": "Opis temperamentu rasy w artykule (sekcja 'charakter') pochodzi z profilu CFA.",
+   "scope": "temperament",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": false,
+   "verification_result": "not_verified",
+   "verification_note": "Źródło nieosiągalne z sesji (getaddrinfo ENOTFOUND) — twierdzenie bez weryfikacji; nie zatwierdzać do czasu odczytu.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": null,
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-013",
+   "article": "kot-syjamski-n69",
+   "source_url": "https://pdsa.org.uk/media/7513/the-kitten-checklist.pdf",
+   "publisher": "The Cat Group (PDSA, RSPCA, Cats Protection i in.)",
+   "title": "The Kitten Checklist",
+   "source_date": null,
+   "retrieved_at_utc": null,
+   "source_hash": null,
+   "claim_text": "Zalecenia przed zakupem kociaka (wizyta u matki, wiek odbioru, szczepienia, mikroczip) z listy kontrolnej w artykule.",
+   "scope": "wybór kociaka",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": false,
+   "verification_result": "not_verified",
+   "verification_note": "Źródło nieosiągalne z sesji (getaddrinfo ENOTFOUND) — twierdzenie bez weryfikacji; nie zatwierdzać do czasu odczytu.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": null,
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": null,
+  "role": "knowledge",
+  "mode": "shadow",
+  "policy_version": "unsigned (shadow)",
+  "status": "blocked",
+  "reason": "kot-syjamski-n69 — karty CFA (historia, kolory, temperament) i PDSA Kitten Checklist bez weryfikacji: cfa.org i pdsa.org.uk niedostępne z sesji (ENOTFOUND)",
+  "artifacts": [
+    "ops/runtime/work/knowledge/evidence/evidence-2026-12-07.json"
+  ],
+  "checks": [
+    {
+      "name": "sources_fetched",
+      "status": "fail",
+      "detail": "2 próby (cfa.org, pdsa.org.uk): ENOTFOUND"
+    },
+    {
+      "name": "source_limit",
+      "status": "pass",
+      "detail": "2 próby <=10"
+    },
+    {
+      "name": "no_external_writes",
+      "status": "pass",
+      "detail": "tylko odczyt"
+    }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {
+    "value": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "findings": [
+    "Karty ev-sia-001..008 (FIFe, 26.11) potwierdzone wcześniej; 5 nowych kart (ev-sia-009..013) ma status not_verified — nie nadawać akceptacji.",
+    "Blokada sieci dotyczy też rspca.org.uk, zkwp.pl, wcf.de, royalkennelclub.com (od 05.12)."
+  ],
+  "next_tasks": [
+    "Po zezwoleniu sieci: zweryfikować ev-sia-009..013 oraz twierdzenia RSPCA wspólne dla wielu artykułów.",
+    "Do tego czasu: artykuły z oficjalnymi standardami FIFe/FCI niewykorzystane w kartach (bez blokady domen fifeweb.org/fci.be)."
+  ],
+  "human_decisions_required": [
+    "Zezwolić sieci sesji (tylko odczyt) na cfa.org, pdsa.org.uk, rspca.org.uk, zkwp.pl, wcf.de, royalkennelclub.com — blokuje weryfikację od 05.12."
+  ]
+}
