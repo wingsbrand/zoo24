@@ -1,0 +1,33 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-build-live-2026-12-07",
+  "role": "zoo24-ops-build",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "no_change",
+  "reason": "no_eligible_backlog_item",
+  "artifacts": [
+    {"type": "commit", "ref": "369ab92", "note": "pozycja 3 wdrożona 2026-11-25 (LocalBusiness JSON-LD + opisy meta profili firm)"},
+    {"type": "commit", "ref": "b253fd2", "note": "pozycja 4 wdrożona 2026-11-26 (pomiar narzędzi i wyszukiwań bez wyników)"},
+    {"type": "commit", "ref": "e937c4d", "note": "pozycja 4: test /api/out bez dubli, 2026-11-30"},
+    {"type": "commit", "ref": "01fbb38", "note": "pozycja 6: narzędzie perf-check, 2026-11-27"}
+  ],
+  "checks": [
+    {"name": "activation.json (origin/main)", "result": "LIVE_SCOPED_OPS_V4 / live_scoped / enabled / auto_deploy_low_risk_code=true"},
+    {"name": "limit dzienny [ops-build]/[ops-seo]", "result": "0 z 2 dzisiaj"},
+    {"name": "HTTP https://zoo24.pl/", "http_code": 200},
+    {"name": "HTTP https://zoo24.pl/sitemap.xml", "http_code": 200},
+    {"name": "HTTP https://zoo24.pl/robots.txt", "http_code": 200}
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Zaktualizować docs/BACKLOG_V4.md: pozycje 3, 4, 6 jako wykonane (backlog nadal wymienia 3 i 4 jako następne).",
+    "Kolejne zadanie build wymaga nowych pozycji w backlogu."
+  ],
+  "human_decisions_required": [
+    "D-10: CRON_SECRET w Vercel (pozycja 1 backlogu).",
+    "D-05: kolejne redirecty 301 (pozycja 5, zadanie SEO)."
+  ]
+}
