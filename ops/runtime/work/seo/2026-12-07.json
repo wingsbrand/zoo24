@@ -1,0 +1,49 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-seo-live-2026-12-07",
+  "role": "zoo24-ops-seo",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "Jedna poprawka niskiego ryzyka: skrocone <title> dwoch artykulow (bokser-n75, maltanczyk-n77) przez helper seoTitle; H1, OG i tresc bez zmian.",
+  "artifacts": [
+    {"type": "commit", "ref": "82122df", "note": "[ops-seo] Skrocone <title> artykulow; lib/seo/article-title.ts, components/editorial/queries.ts, tests/seo/article-title.test.ts"},
+    {"type": "url", "ref": "https://zoo24.pl/blog/bokser-n75", "note": "title 96 -> 55 znakow"},
+    {"type": "url", "ref": "https://zoo24.pl/blog/maltanczyk-n77", "note": "title 80 -> 56 znakow"}
+  ],
+  "checks": [
+    {"name": "gate activation.json", "result": "pass", "detail": "LIVE_SCOPED_OPS_V4, live_scoped, enabled, apply_low_risk_seo_patch true"},
+    {"name": "limity", "result": "ok", "detail": "URL SEO 7d: 0/5 przed zmiana (c5762a6 z 11-27 poza oknem), teraz 2/5; wdrozenia dzisiaj 0/2 przed zmiana; cooldown 28d: URL hubow z c5762a6 nie ruszane"},
+    {"name": "npm run check", "result": "pass", "detail": "typecheck + vitest + scan:secrets zielone"},
+    {"name": "next build", "result": "pass"},
+    {"name": "preview Vercel", "result": "not_verified", "detail": "brak preview; lokalny next start nie zwraca artykulow (dane lokalne needs_review -> 404), zmiana zweryfikowana testem jednostkowym i na produkcji po wdrozeniu"},
+    {"name": "GET /blog/bokser-n75", "http": 200, "detail": "<title>Bokser — pies o charakterze towarzysza i stróża | ZOO24</title>, H1 bez zmian"},
+    {"name": "GET /blog/maltanczyk-n77", "http": 200, "detail": "<title>Maltańczyk — mały pies o białej, długiej szacie | ZOO24</title>, H1 bez zmian"},
+    {"name": "GET /sitemap.xml", "http": 200, "detail": "49 <loc>, 38 z lastmod"},
+    {"name": "GET /robots.txt", "http": 200},
+    {"name": "audyt 49 URL sitemap", "result": "pass", "detail": "wszystkie 200, canonical zgodny, brak duplikatow title/meta, JSON-LD poprawny (Organization+WebSite, Article, BreadcrumbList, LocalBusiness), brak noindex"},
+    {"name": "scripts/smoke-http.mjs i seo-meta-check.mjs vs prod", "result": "n/a", "detail": "skrypty zakladaja fixtures DEMO/lokalne (np. /firma/salon-futrzak-d01, Disallow: /); FAIL na produkcji oczekiwane, nie sa regresja"}
+  ],
+  "findings": [
+    {"url": "/blog/*, /poradniki/*", "issue": "meta description 200-221 zn. w kilku artykulach (border-collie-n61, gady-wymagania..., jak-wybrac-opieke..., bokser-n75); description pochodzi z pola summary tresci => zadanie content", "severity": "low"},
+    {"url": "/o-nas", "issue": "title 13 znakow (krotki)", "severity": "low"},
+    {"url": "sitemap.xml", "issue": "11 z 49 URL bez lastmod", "severity": "low"},
+    {"url": "/firma/*-r02, r04, r10", "issue": "3 profile w sitemap bez linkow wewnetrznych ze stron w sitemap", "severity": "low"},
+    {"url": "/blog/kot-brytyjski-n66", "issue": "title 64 zn. + sufiks = 72 (granica, nie zmieniane)", "severity": "info"}
+  ],
+  "external_actions": [
+    {"type": "git_push", "target": "origin/main", "ref": "82122df", "result": "done"}
+  ],
+  "metrics": [
+    {"name": "organic_sessions", "value": null, "unit": "sessions", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC/GA4 niepodlaczone"},
+    {"name": "gsc_positions_impressions_clicks", "value": null, "unit": null, "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; nie zgadujemy"}
+  ],
+  "preview_verification": "nie zweryfikowano preview Vercel; weryfikacja po wdrozeniu na produkcji (HTTP 200, title zmieniony w HTML)",
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Content: skrocic summary/meta description artykulow >200 zn. do 130-160 (poza limitem SEO, wymaga ponownej akceptacji hash).",
+    "SEO (po 2026-12-14 lub gdy limit pozwala): lastmod dla 11 URL w sitemap; linki wewnetrzne do /firma/*-r02/r04/r10; wydluzyc title /o-nas.",
+    "Cooldown 28d: bokser-n75 i maltanczyk-n77 nie ruszac przed 2027-01-04."
+  ],
+  "human_decisions_required": []
+}
