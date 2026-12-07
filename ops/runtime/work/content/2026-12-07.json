@@ -1,0 +1,43 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "content-live-2026-12-07",
+  "role": "zoo24-ops-content",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "article_pushed_awaiting_cron_publish",
+  "artifacts": [
+    {
+      "type": "article",
+      "slug": "samojed-n111",
+      "url": "https://zoo24.pl/blog/samojed-n111",
+      "path": "content/blog/samojed-n111.json",
+      "content_hash": "3902e562ae220276ccaaff9815f46cca10a7c46c1cf92739e26220c5aba0bf1f",
+      "commit": "abca085",
+      "risk": "standard",
+      "published": false,
+      "note": "Wypchnięte na main; publikację wykonuje cron /api/ops/publish. Sprawdzenie URL zaraz po pushu: 404 = oczekuje na cron."
+    }
+  ],
+  "checks": [
+    {"name": "activation_gate", "result": "pass", "note": "LIVE_SCOPED_OPS_V4, live_scoped, enabled"},
+    {"name": "weekly_cap_new_articles", "result": "pass", "note": "1 nowy artykuł w ostatnich 7 dniach (bokser) + 1 = 2 z limitu 4"},
+    {"name": "independent_ai_review", "result": "pass", "note": "Subagent odczytał 7 źródeł; 0 UNSUPPORTED, 11 PARTIAL naniesionych; brak zdrowia/dobrostanu poza odesłaniem do weterynarza"},
+    {"name": "tsc", "result": "pass"},
+    {"name": "vitest", "result": "pass", "note": "394/394 po rebase"}
+  ],
+  "external_actions": [
+    {"action": "git push origin HEAD:main", "result": "ok", "commit": "abca085"}
+  ],
+  "metrics": [],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Zweryfikować HTTP 200 dla /blog/samojed-n111 po przebiegu crona /api/ops/publish",
+    "Kolejna rasa z kolejki odtworzeń (np. owczarek-australijski-n102, golden-retriever-n80)"
+  ],
+  "human_decisions_required": [],
+  "notes": [
+    "Oprócz pliku artykułu dodano 1 linię w lib/content/topics.ts (samojed-n111 -> rasy-psow); wymagane przez test tests/content/topics.test.ts, jak przy poprzednich rasach.",
+    "Recenzja redaktora-AI, nie człowieka."
+  ]
+}
