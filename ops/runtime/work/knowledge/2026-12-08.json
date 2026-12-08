@@ -1,0 +1,49 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": null,
+  "role": "knowledge",
+  "mode": "shadow",
+  "policy_version": "unsigned (shadow)",
+  "status": "partial",
+  "reason": "samojed-n111: 11 kart FCI 212 potwierdzonych (1 częściowa); RKC i RSPCA (10 twierdzeń) nieosiągalne — proxy 403",
+  "artifacts": [
+    "ops/runtime/work/knowledge/evidence/evidence-2026-12-08.json"
+  ],
+  "checks": [
+    {
+      "name": "sources_fetched",
+      "status": "pass",
+      "detail": "FCI PDF 212 (sha256 e630d6f4…), nomenklatura 212; reuse karty ZKwP; cfa/pdsa/rspca/zkwp/rkc/icatcare: proxy 403"
+    },
+    {
+      "name": "source_limit",
+      "status": "pass",
+      "detail": "2 pobrania + 1 reuse <=10"
+    },
+    {
+      "name": "no_external_writes",
+      "status": "pass",
+      "detail": "tylko odczyt"
+    }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {
+    "value": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "findings": [
+    "ev-sam-001..011 potwierdzone z oficjalnego standardu FCI 212 (07.10.2019); status pozostaje candidate, brak human review.",
+    "ev-sam-004 częściowa: 'badaczy polarnych' nie ma w standardzie (tylko 'explorers'); 'pod koniec XIX w.' to wniosek redakcji.",
+    "Recenzja AI z 07.12 powołuje się na odczyt RKC/RSPCA, ale brak kart dowodowych i źródła są dziś nieosiągalne — twierdzenia RKC/RSPCA i welfare wymagają human review i dowodów.",
+    "Brak sprzeczności między źródłami."
+  ],
+  "next_tasks": [
+    "Po odblokowaniu sieci: zweryfikować RKC/RSPCA dla samojeda oraz ev-sia-009..013 (CFA/PDSA).",
+    "Karty FCI/FIFe dla pozostałych artykułów, jeśli powstaną nowe wersje needs_review."
+  ],
+  "human_decisions_required": [
+    "Zezwolić sieci sesji (tylko odczyt) na cfa.org, pdsa.org.uk, rspca.org.uk, zkwp.pl, wcf.de, royalkennelclub.com, icatcare.org — blokada trwa od 05.12 (HTTP 403 proxy)."
+  ]
+}
