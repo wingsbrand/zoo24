@@ -1,0 +1,28 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-build-live-2026-12-08",
+  "role": "zoo24-ops-build",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "no_change",
+  "reason": "backlog_items_3_4_6_already_done",
+  "artifacts": [],
+  "checks": [
+    {"name": "gate_activation", "result": "ok", "note": "status LIVE_SCOPED_OPS_V4, mode live_scoped, enabled true, auto_deploy_low_risk_code true"},
+    {"name": "daily_cap", "result": "ok", "note": "0 commits [ops-build]/[ops-seo] dzisiaj na origin/main (limit 2)"},
+    {"name": "backlog_review", "result": "ok", "note": "poz. 3 -> 369ab92, poz. 4 -> b253fd2 + e937c4d, poz. 6 -> 01fbb38 (narzedzie perf-check); wszystkie na origin/main"},
+    {"name": "http_prod_read_only", "result": "ok", "note": "https://zoo24.pl/ 200, /sitemap.xml 200, /robots.txt 200"},
+    {"name": "perf_check_prod", "result": "ok", "note": "/ 200 240 ms total, HTML 159760 B; /poradniki 200 157 ms; /uslugi 200 136 ms; /narzedzia/kalkulator-akwarium 200 92 ms. Tylko HTTP/HTML (lab), bez PSI/CrUX - nie deklarujemy wyniku Lighthouse."}
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Brak pozycji backlogu dla build do wziecia (3,4,6 zrobione; 1 i 5 czekaja na wlasciciela).",
+    "Mozliwy kolejny krok: pomiar PSI/CrUX po odnowieniu limitu API."
+  ],
+  "human_decisions_required": [
+    "D-10: CRON_SECRET w Vercel (pozycja 1 backlogu).",
+    "Czy dodac nowe pozycje do docs/BACKLOG_V4.md dla zoo24-ops-build."
+  ]
+}
