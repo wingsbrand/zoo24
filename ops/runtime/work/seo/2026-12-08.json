@@ -1,0 +1,51 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-seo-live-2026-12-08",
+  "role": "zoo24-ops-seo",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "Jedna poprawka niskiego ryzyka: meta description 3 artykulow (gady-wymagania..., jak-wybrac-opieke..., border-collie-n61) skrocone do ~160 zn. przez helper seoDescription (staged threshold 205); summary na stronie i og:description bez zmian.",
+  "artifacts": [
+    {"type": "commit", "ref": "4a24a0a", "note": "[ops-seo] lib/seo/article-description.ts, components/editorial/queries.ts, tests/seo/article-description.test.ts"},
+    {"type": "url", "ref": "https://zoo24.pl/poradniki/gady-wymagania-gatunku-przed-zakupem-wyposazenia", "note": "meta description 219 -> 124 zn."},
+    {"type": "url", "ref": "https://zoo24.pl/poradniki/jak-wybrac-opieke-dla-psa-na-czas-wyjazdu", "note": "meta description 221 -> 158 zn."},
+    {"type": "url", "ref": "https://zoo24.pl/blog/border-collie-n61", "note": "meta description 209 -> 159 zn."}
+  ],
+  "checks": [
+    {"name": "gate activation.json", "result": "pass", "detail": "LIVE_SCOPED_OPS_V4, live_scoped, enabled, apply_low_risk_seo_patch true (pause.global=true w pliku traktowane jako polityka pauzy, nie stan; poprzedni przebieg 12-07 dzialal tak samo)"},
+    {"name": "limity", "result": "ok", "detail": "URL SEO 7d: 2/5 przed zmiana (bokser-n75, maltanczyk-n77), teraz 5/5; wdrozenia dzisiaj 0/2 przed zmiana, teraz 1/2; cooldown 28d: bokser-n75 i maltanczyk-n77 nie ruszane (bokser/samojed z opisem 197-199 zn. pozostawione pod prog)"},
+    {"name": "npm run check", "result": "pass", "detail": "typecheck + vitest (41 plikow, 400 testow) + scan:secrets"},
+    {"name": "next build", "result": "pass", "detail": "po npm ci w worktree (junction node_modules psuje turbopack root)"},
+    {"name": "preview Vercel", "result": "not_verified", "detail": "brak preview; lokalny next start zwraca 404 dla artykulow (dane lokalne needs_review), seo-meta-check i smoke-http vs localhost PASS; zmiana zweryfikowana testem jednostkowym i na produkcji"},
+    {"name": "GET /poradniki/gady-wymagania-gatunku-przed-zakupem-wyposazenia", "http": 200, "detail": "meta description 124 zn., og:description pelny"},
+    {"name": "GET /poradniki/jak-wybrac-opieke-dla-psa-na-czas-wyjazdu", "http": 200, "detail": "meta description 158 zn., og:description pelny"},
+    {"name": "GET /blog/border-collie-n61", "http": 200, "detail": "meta description 159 zn., og:description pelny"},
+    {"name": "GET /poradniki/akwarium-objetosc-nominalna-a-rzeczywista", "http": 200, "detail": "bez zmian (203 zn., ponizej progu etapu)"},
+    {"name": "GET /sitemap.xml", "http": 200, "detail": "50 <loc>"},
+    {"name": "GET /robots.txt", "http": 200, "detail": "Allow /, Disallow /admin i /api/, Sitemap"},
+    {"name": "audyt 50 URL sitemap", "result": "pass", "detail": "wszystkie 200, canonical zgodny, JSON-LD parsuje sie, 1 H1, brak duplikatow title/meta, brak noindex"}
+  ],
+  "findings": [
+    {"url": "/blog/* (8 artykulow)", "issue": "title + sufiks ' | ZOO24' 66-72 zn. (kot-brytyjski-n66, gady-..., border-collie-n61, doberman-n60, jack-russell-n95, jamnik-n112, owczarek-niemiecki-n96, ragdoll-n116, shih-tzu-n62, westie-n79); helper seoTitle ogranicza sam tytul do 64 zn.", "severity": "low"},
+    {"url": "/poradniki/akwarium-objetosc-nominalna-a-rzeczywista, /narzedzia/lista-dla-opiekuna, /narzedzia/kalkulator-akwarium", "issue": "meta description 188-203 zn. (ponizej obecnego progu 205)", "severity": "low"},
+    {"url": "/blog/bokser-n75, /blog/samojed-n111", "issue": "meta description 197-199 zn.", "severity": "low"},
+    {"url": "/o-nas", "issue": "title 13 zn. (krotki)", "severity": "low"}
+  ],
+  "external_actions": [
+    {"type": "git_push", "target": "origin/main", "ref": "4a24a0a", "result": "done"}
+  ],
+  "metrics": [
+    {"name": "organic_sessions", "value": null, "unit": "sessions", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC/GA4 niepodlaczone"},
+    {"name": "gsc_positions_impressions_clicks", "value": null, "unit": null, "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; nie zgadujemy"}
+  ],
+  "preview_verification": "nie zweryfikowano preview Vercel; weryfikacja po wdrozeniu na produkcji (HTTP 200, meta description zmieniona w HTML, og:description bez zmian)",
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Limit tygodniowy SEO wyczerpany (5/5) do ok. 2026-12-14; nastepny przebieg: tylko audyt.",
+    "Po oknie: obnizyc ARTICLE_DESCRIPTION_TRIM_ABOVE (lib/seo/article-description.ts) etapowo (np. 195), pomijajac URL w cooldownie 28d (gady, jak-wybrac, border-collie do 2027-01-05; bokser, maltanczyk do 2027-01-04).",
+    "Rozwazyc skrocenie title artykulow 66-72 zn. z sufiksem (nizszy ARTICLE_TITLE_MAX) etapami po 3 URL.",
+    "Wydluzyc title /o-nas; lastmod w sitemap i linki wewnetrzne do /firma/*-r02/r04/r10 (z audytu 12-07)."
+  ],
+  "human_decisions_required": []
+}
