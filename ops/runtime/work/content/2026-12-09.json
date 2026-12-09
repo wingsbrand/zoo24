@@ -1,0 +1,28 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "content-live-2026-12-09",
+  "role": "zoo24-ops-content",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "artykul_zatwierdzony_oczekuje_na_cron_publikacji",
+  "artifacts": [
+    { "type": "article", "url": "https://zoo24.pl/blog/borzoj-n82", "path": "content/blog/borzoj-n82.json", "commit": "1af7a2a", "content_hash": "67e54a5d5a4871605694f8e82e640ced795de44e065ed448f1616934bcd7710c", "state": "needs_review + editorialDecision approved (AI), publikacja przez cron /api/ops/publish" }
+  ],
+  "checks": [
+    { "name": "limit_new_articles_per_week", "result": "ok", "note": "2 w ostatnich 7 dniach + 1 = 3 z 4" },
+    { "name": "independent_ai_review", "result": "ok_after_fixes", "note": "FCI nr 193 SUPPORTED; poprawiono tłumaczenia (długość życia, profilaktyka przeciwpasożytnicza), usunięto porady o wysiłku i wątek rejestracji hodowli jako kryterium jakości, dodano 2 claimy RSPCA" },
+    { "name": "tsc", "result": "pass" },
+    { "name": "vitest", "result": "pass", "note": "400/400" }
+  ],
+  "external_actions": [
+    { "action": "git push origin HEAD:main", "result": "done", "note": "wdrożenie produkcyjne; dodatkowo 1 linia w lib/content/topics.ts (wymagana testem, jak przy samojed/bokser)" }
+  ],
+  "metrics": [],
+  "cost": { "value": null, "currency": null, "status": "unknown" },
+  "next_tasks": [
+    "Sprawdzić https://zoo24.pl/blog/borzoj-n82 po przebiegu crona (oczekiwane 200)",
+    "Kolejne rasy bez zdrowotnych wątków: beagle-n104, bichon-frise-n115, bulterier-n108, bernardyn-n110 (do oceny)"
+  ],
+  "human_decisions_required": []
+}
