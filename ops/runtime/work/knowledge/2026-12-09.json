@@ -1,0 +1,48 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": null,
+  "role": "knowledge",
+  "mode": "shadow",
+  "policy_version": "unsigned (shadow)",
+  "status": "partial",
+  "reason": "dalmatynczyk-n76: 3 luki twierdzeń (3,4,7) + dyskwalifikacja głuchoty potwierdzone z FCI 153 (4 karty); RSPCA i ZKwP nadal niedostępne",
+  "artifacts": [
+    "ops/runtime/work/knowledge/evidence/evidence-2026-12-09.json"
+  ],
+  "checks": [
+    {
+      "name": "sources_fetched",
+      "status": "pass",
+      "detail": "FCI PDF 153 pobrany, sha256 5e03a04b… zgodny z kartami z 23.11 (źródło bez zmian)"
+    },
+    {
+      "name": "source_limit",
+      "status": "pass",
+      "detail": "1 pobranie <=10"
+    },
+    {
+      "name": "no_external_writes",
+      "status": "pass",
+      "detail": "tylko odczyt"
+    }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {
+    "value": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "findings": [
+    "Dalmatyńczyk: pokryte 8/12 twierdzeń z FCI (pozostałe 3 RSPCA + 1 ZKwP niezweryfikowane).",
+    "Najsłabsze pokrycie kart po przebiegu: samojed-n111 (RSPCA/RKC), doberman-n60 6/12, border-collie-n61 6/11, kot-syberyjski-n67 6/13, ragdoll-n116 6/11 — luki FCI/FIFe do uzupełnienia.",
+    "Sieć: fci.be i fifeweb.org dostępne; cfa.org i rspca.org.uk nadal nieosiągalne."
+  ],
+  "next_tasks": [
+    "doberman-n60: uzupełnić 6 luk z FCI 143.",
+    "border-collie-n61 (FCI 297) i kot-syberyjski-n67 (FIFe SIB-NEM)."
+  ],
+  "human_decisions_required": [
+    "Zezwolić sieci sesji (tylko odczyt) na rspca.org.uk, cfa.org, pdsa.org.uk, zkwp.pl, wcf.de, royalkennelclub.com — blokuje weryfikację od 05.12."
+  ]
+}
