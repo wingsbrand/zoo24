@@ -1,0 +1,34 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-seo-live-2026-12-10",
+  "role": "zoo24-ops-seo",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "Tylko audyt: limit caps.seo_changed_urls_per_week wyczerpany (5/5: bokser-n75, maltanczyk-n77 z 12-07; gady, jak-wybrac-opieke, border-collie-n61 z 12-08). Brak zmian w kodzie i produkcji.",
+  "artifacts": [],
+  "checks": [
+    {"name": "gate activation.json (origin/main)", "result": "pass", "detail": "LIVE_SCOPED_OPS_V4, live_scoped, enabled, apply_low_risk_seo_patch true; pause.global=true w pliku traktowane jak w poprzednich przebiegach (12-07..12-09)"},
+    {"name": "limity", "result": "exhausted", "detail": "URL SEO 7d: 5/5 (okno do ok. 2026-12-14); wdrozenia [ops-build]+[ops-seo] dzisiaj: 0/2; cooldown 28d aktywny dla 5 URL"},
+    {"name": "GET /", "http": 200},
+    {"name": "GET /sitemap.xml", "http": 200, "detail": "51 <loc>, 40 <lastmod> (11 pozycji bez lastmod); nowy wpis blog/borzoj-n82"},
+    {"name": "GET /robots.txt", "http": 200, "detail": "Allow /, Disallow /admin i /api/, Sitemap"},
+    {"name": "GET /blog/borzoj-n82", "http": 200},
+    {"name": "preview Vercel / npm run check / next build", "result": "not_run", "detail": "brak zmian kodu"}
+  ],
+  "findings": [
+    {"url": "/sitemap.xml", "issue": "11 z 51 pozycji bez <lastmod>", "severity": "low"},
+    {"url": "/blog/* (ok. 10 artykulow)", "issue": "title z sufiksem ' | ZOO24' 66-72 zn.", "severity": "low"}
+  ],
+  "external_actions": [],
+  "metrics": [
+    {"name": "organic_sessions", "value": null, "unit": "sessions", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC/GA4 niepodlaczone"},
+    {"name": "gsc_positions_impressions_clicks", "value": null, "unit": null, "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; nie zgadujemy"}
+  ],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Po 2026-12-14: jedna poprawka - lastmod dla 11 pozycji sitemap albo skrocenie title 66-72 zn. po 3 URL (pomijac URL w cooldownie 28d do 2027-01-04/05).",
+    "Zadanie build: tryb produkcyjny w seo-meta-check/smoke-http, zeby audyt produkcji nie dawal falszywych FAIL."
+  ],
+  "human_decisions_required": []
+}
