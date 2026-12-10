@@ -1,0 +1,130 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "growth-shadow-2026-12-10",
+  "role": "growth",
+  "mode": "shadow",
+  "policy_version": "21a407a9c7c64d97e39b5e1d1c9400ad90a8567dfac4e19fe8bf24abb3aec969",
+  "status": "produced",
+  "reason": "analiza lejka na danych z repo; bez zmian wejsc pomiarowych od 2026-12-08 (eksporty GA4/Meta z 2026-11-22, brak GSC); ocena 3 eksperymentow = n/a",
+  "artifacts": [
+    "ops/runtime/work/growth/2026-12-10.json"
+  ],
+  "checks": [
+    {
+      "name": "vercel.json zawiera ops/** false",
+      "result": "PASS"
+    },
+    {
+      "name": "merge origin/main bez konfliktow",
+      "result": "PASS"
+    },
+    {
+      "name": "zewnetrzne zapisy",
+      "result": "brak (tryb shadow)"
+    }
+  ],
+  "external_actions": [],
+  "metrics": [
+    {
+      "name": "ga4_organic_sessions_28d",
+      "value": 0,
+      "unit": "sessions",
+      "source": "data/exports/ga4-28d.json",
+      "period_start": "2026-10-23",
+      "period_end": "2026-11-19",
+      "data_status": "export_manual",
+      "note": "ten sam eksport co 2026-12-01/08 (sprzed startu serwisu 2026-11-23); nie jest baseline po starcie"
+    },
+    {
+      "name": "facebook_followers_total",
+      "value": 43515,
+      "unit": "followers",
+      "source": "data/exports/meta_fb-28d.json",
+      "period_start": "2026-10-23",
+      "period_end": "2026-11-19",
+      "data_status": "export_manual",
+      "note": "followers != zasieg; interakcje 0"
+    },
+    {
+      "name": "gsc_clicks_28d",
+      "value": null,
+      "unit": "clicks",
+      "source": null,
+      "period_start": null,
+      "period_end": null,
+      "data_status": "unavailable",
+      "note": "N/A: brak property GSC"
+    },
+    {
+      "name": "article_to_directory_events",
+      "value": null,
+      "unit": "events",
+      "source": null,
+      "period_start": null,
+      "period_end": null,
+      "data_status": "unavailable",
+      "note": "N/A: brak odczytu zdarzen z produkcji"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "S1_nowa_formula",
+      "hypothesis": "Dawni odbiorcy FB nadal chca praktycznej wiedzy",
+      "metric": "sesje z Meta (UTM), interakcje wartosciowe, przejscia do poradnikow; nie followers",
+      "baseline": "N/A",
+      "evaluation_condition": "pelne okno 28 dni po pierwszym poscie; wymaga ID strony i uprawnien Meta (can_publish=false)",
+      "cost_pln": 0,
+      "status": "blocked",
+      "result": "n/a"
+    },
+    {
+      "id": "S2_checklista_katalog",
+      "hypothesis": "Uzytkownik po poradniku szuka uslugi",
+      "metric": "article_to_directory / wyswietlenia artykulu; business_site_outbound",
+      "baseline": "N/A (brak odczytu zdarzen i mianownika)",
+      "evaluation_condition": "2 porownywalne okna 28 dni; sens przy >=3 realnych firmach w miescie x kategorii",
+      "cost_pln": 0,
+      "status": "implemented_not_measurable",
+      "result": "n/a"
+    },
+    {
+      "id": "S3_to_twoja_firma",
+      "hypothesis": "Realny uslugodawca chce uzupelnic wlasne dane",
+      "metric": "zweryfikowane zgloszenia, kompletnosc danych, zainteresowanie premium",
+      "baseline": "N/A",
+      "evaluation_condition": "min. 10 rozmow/zgloszen => >=2 deklaracje; mniejsza proba = inconclusive",
+      "cost_pln": 0,
+      "status": "implemented_not_measurable",
+      "result": "n/a",
+      "note": "Tylko inbound; e-mail/DM wylaczone."
+    }
+  ],
+  "constraint_identified": "Brak pomiaru po starcie (brak GSC, brak odczytu GA4/zdarzen po 2026-11-23) oraz podaz katalogu (1 firma/miasto). Ocena 3 eksperymentow = n/a.",
+  "recommended_next_experiment": {
+    "id": "S2_checklista_katalog",
+    "reason": "koszt 0 zl, wlasny serwis, bez zgod zewnetrznych; warunek >=3 realne firmy w 1 miescie x kategoria",
+    "artifact_requests": [
+      "build: raport agregatow article_to_directory/directory_search + wyswietlen artykulow z produkcji",
+      "knowledge: weryfikacja firm pilotazu B"
+    ]
+  },
+  "cost": {
+    "value": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "next_tasks": [
+    "Po 2026-12-21 zapisac baseline GA4/GSC (pierwsze pelne okno 28 dni od startu)",
+    "Build: zdarzenie provider_claim_submit (nazwa do zatwierdzenia) i raport agregatow article_to_directory",
+    "Knowledge: weryfikacja firm w pilocie B (>=3 firmy w miescie x kategorii)"
+  ],
+  "human_decisions_required": [
+    "Zalozyc property GSC dla zoo24.pl",
+    "Potwierdzic Facebook Page ID i uprawnienia publikacji Meta (odblokowuje S1)"
+  ],
+  "delta_since_2026-12-08": [
+    "Brak zmian w data/exports (ostatnia zmiana 2026-11-22).",
+    "Main: nowy artykul borzoj-n82 (ops-content, 2026-12-09); nie zmienia danych wejsciowych eksperymentow, ale zwieksza liczbe tekstow kandydujacych dla S2.",
+    "Pierwsze pelne 28 dni od startu (2026-11-23) konczy sie 2026-12-21 — do tego czasu baseline N/A."
+  ]
+}
