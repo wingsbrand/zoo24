@@ -1,0 +1,34 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "social",
+ "mode": "shadow",
+ "policy_version": "activation.json LIVE_SCOPED_OPS_V4 (zadanie w trybie SHADOW; zero zapisów zewnętrznych)",
+ "status": "done_shadow",
+ "reason": "Okno 14 dni (11–24.12) odświeżone: p01-01..05 przeterminowane, na main pojawił się nowy artykuł borzoj-n82 (content). Przygotowano 8 szkiców (6 z paczka01 + 2 nowe warianty FB/IG o borzoju), osobne copy FB/IG, UTM organic_social, status draft.",
+ "artifacts": [
+  "ops/runtime/work/social/drafts/calendar-14d-refresh-2026-12-10.json"
+ ],
+ "checks": [
+  {"name": "utm_valid", "status": "pass", "detail": "8/8: utm_source=facebook|instagram, utm_medium=organic_social, content=id pozycji"},
+  {"name": "ig_cta_link_in_bio", "status": "pass", "detail": "warianty IG używają 'Link w bio'"},
+  {"name": "no_health_advice_no_legacy_shop", "status": "pass", "detail": "nowe warianty bez porad zdrowotnych i bez wzmianek o dawnym sklepie; zastrzeżenie 'to opis rasy'"},
+  {"name": "target_live_200", "status": "N/A", "detail": "brak sieci; borzoj-n82 w repo ma status needs_review, publishedAt=null — post czeka na publiczny 200"},
+  {"name": "asset_rights", "status": "fail", "detail": "asset-register: licenseType=unknown, licenseProof=null, demo=true; asset_id=null dla wszystkich"},
+  {"name": "meta_access", "status": "blocked", "detail": "facebook_page_id/instagram_account_id=null, pause.global=true"}
+ ],
+ "external_actions": [],
+ "metrics": [
+  {"name": "fb_ig_followers_engagement", "value": null, "unit": null, "source": null, "data_status": "unavailable", "note": "N/A; brak dostępu Meta"}
+ ],
+ "cost": {"value": null, "currency": null, "status": "unknown"},
+ "next_tasks": [
+  "Po decyzji o starcie: ponownie datować okno 14 dni; p01-01..05 do przeplanowania lub wycofania",
+  "Grafiki typograficzne + wpis praw w asset-register (A3)",
+  "Odczyt HTTP 200 poradników docelowych (w tym /blog/borzoj-n82) przed jakąkolwiek publikacją"
+ ],
+ "human_decisions_required": [
+  "ID strony FB i konta IG + uprawnienia Meta (D-03/D-11)",
+  "Data startu paczka01 / zdjęcie pauzy globalnej; zatwierdzenie copy i praw do logo/grafik"
+ ]
+}
