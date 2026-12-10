@@ -1,0 +1,48 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": null,
+  "role": "knowledge",
+  "mode": "shadow",
+  "policy_version": "unsigned (shadow)",
+  "status": "partial",
+  "reason": "doberman-n60: FCI 143 pokrywa claims 1–5,7 (+ nowe karty: uszy/ogon rozdzielone, wady dyskwalifikujące, rys policyjny); RSPCA (8–10) i ZKwP (12) nadal niedostępne w sieci sesji",
+  "artifacts": [
+    "ops/runtime/work/knowledge/evidence/evidence-2026-12-10.json"
+  ],
+  "checks": [
+    {
+      "name": "sources_fetched",
+      "status": "pass",
+      "detail": "FCI PDF 143 pobrany, sha256 9b302b8f… zgodny z 23.11 (bez zmian)"
+    },
+    {
+      "name": "source_limit",
+      "status": "pass",
+      "detail": "2 odczyty FCI <=10 (PDF + lista członków PL); rspca.org.uk i zkwp.pl: ENOTFOUND"
+    },
+    {
+      "name": "no_external_writes",
+      "status": "pass",
+      "detail": "tylko odczyt"
+    }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": {
+    "value": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "findings": [
+    "Doberman: 7/12 twierdzeń z FCI/FCI-members potwierdzone (1–7, 11); brak sprzeczności z PDF. Niepotwierdzone: 8,9,10 (RSPCA), 12 (ZKwP PL).",
+    "Dwa zdania z treści artykułu nie mają wpisu w claims[] (wady dyskwalifikujące — agresja/lękliwość; rola policyjna) — dodane karty ev-143-008/009, sugestia uzupełnienia claims przez redakcję.",
+    "Poprzednia nota z 09.12 „doberman 6 luk z FCI 143” była nieprecyzyjna: luki dotyczą głównie RSPCA/ZKwP, nie FCI."
+  ],
+  "next_tasks": [
+    "border-collie-n61 (FCI 297): uzupełnić luki.",
+    "kot-syberyjski-n67 (FIFe SIB-NEM)."
+  ],
+  "human_decisions_required": [
+    "Zezwolić sieci sesji (tylko odczyt) na rspca.org.uk, zkwp.pl, cfa.org, pdsa.org.uk, wcf.de, royalkennelclub.com — blokuje weryfikację od 05.12."
+  ]
+}

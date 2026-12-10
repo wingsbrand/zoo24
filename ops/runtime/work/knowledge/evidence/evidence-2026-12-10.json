@@ -1,0 +1,104 @@
+{
+ "schema_version": "zoo24.ops.evidence-bundle.v1",
+ "mode": "shadow",
+ "generated": "2026-12-10",
+ "cards": [
+  {
+   "evidence_id": "ev-143-007",
+   "article": "doberman-n60",
+   "claim_index_in_article": 5,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/143g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 143, Dobermann (EN, 17.12.2015; oficjalna publikacja 13.11.2015)",
+   "source_date": "2015-12-17",
+   "retrieved_at_utc": "2026-12-10T06:10:00Z",
+   "source_hash": "9b302b8f7f5f1b7e48c5c39cd632785c8119d98c3524c45e023dfd465408c166",
+   "claim_text": "Uszy pozostawione naturalne, odpowiedniej wielkości, osadzone po obu stronach najwyższego punktu czaszki, najlepiej przylegające do policzków; ogon pozostawiony naturalny, najlepiej noszony wysoko w lekkim łuku.",
+   "scope": "doberman",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Zgodne z PDF; karta rozdziela twierdzenie nr 6 (ev-143-005 łączyło je z sierścią).",
+   "source_quote_en": "EARS: The ears, are left natural and of an appropriate size; they are set on either side at the highest point of the skull and are ideally lying close to the cheeks. … TAIL: The tail is left natural and is ideally carried high in a slight curve.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-04-10",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "doberman-n60@2026-11-22"
+   ]
+  },
+  {
+   "evidence_id": "ev-143-008",
+   "article": "doberman-n60",
+   "claim_index_in_article": null,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/143g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 143, Dobermann (EN, 17.12.2015; oficjalna publikacja 13.11.2015)",
+   "source_date": "2015-12-17",
+   "retrieved_at_utc": "2026-12-10T06:10:00Z",
+   "source_hash": "9b302b8f7f5f1b7e48c5c39cd632785c8119d98c3524c45e023dfd465408c166",
+   "claim_text": "Wady dyskwalifikujące obejmują psy agresywne lub nadmiernie lękliwe (a także m.in. żółte oczy, wady zgryzu, białe znaczenia, widoczny podszerstek).",
+   "scope": "doberman",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Zdanie z treści artykułu („agresję i nadmierną lękliwość … wady dyskwalifikujące”) — brak wpisu w claims[] artykułu; sugestia dodania. „Overly shy” = „nadmiernie lękliwe/płochliwe”.",
+   "source_quote_en": "DISQUALIFYING FAULTS: • Aggressive or overly shy dogs. … • Yellow eyes … • White spots. Visible undercoat.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-04-10",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "doberman-n60@2026-11-22"
+   ]
+  },
+  {
+   "evidence_id": "ev-143-009",
+   "article": "doberman-n60",
+   "claim_index_in_article": null,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/143g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 143, Dobermann (EN, 17.12.2015; oficjalna publikacja 13.11.2015)",
+   "source_date": "2015-12-17",
+   "retrieved_at_utc": "2026-12-10T06:10:00Z",
+   "source_hash": "9b302b8f7f5f1b7e48c5c39cd632785c8119d98c3524c45e023dfd465408c166",
+   "claim_text": "Dawne zastosowanie: psy stróżujące i policyjne; intensywne użycie w policji dało przydomek „Gendarme dog”; na początku XX w. rasa oficjalnie uznana za psy policyjne.",
+   "scope": "doberman",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Zdanie z treści artykułu (rys historyczny); brak w claims[] — sugestia dodania do claim 3.",
+   "source_quote_en": "They were often used as guard and police dogs. Their extensive use in police work led to the nickname “Gendarme dog”. … recognized officially as a Police Dog by the beginning of the 20th century.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-04-10",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "doberman-n60@2026-11-22"
+   ]
+  }
+ ],
+ "gaps": [
+  "doberman-n60 claims 8,9,10 (RSPCA training/puppies/behaviour): www.rspca.org.uk — ENOTFOUND (domena poza siecią sesji); niezweryfikowane; to treści welfare/szkolenie → i tak tylko człowiek.",
+  "doberman-n60 claim 12 (ZKwP Systematyka ras, polskie nazwy grup): www.zkwp.pl — ENOTFOUND; niezweryfikowane. Angielskie nazwy grupy/sekcji potwierdzone w FCI 143 (Group 2 / Section 1), polskie tłumaczenie bez źródła.",
+  "doberman-n60 claim 11 (ZKwP pełnoprawny członek FCI): pokryte kartą ev-fci-members-pl-001 z 28.11; ponowny odczyt 10.12 potwierdza „POLAND (Full member) — Zwiazek Kynologiczny w Polsce” (bez nowej karty; treść niezmieniona).",
+  "Licencja cytowania FCI: unknown; tylko własne streszczenia."
+ ],
+ "sources_used": [
+  {
+   "url": "https://www.fci.be/Nomenclature/Standards/143g02-en.pdf",
+   "sha256": "9b302b8f7f5f1b7e48c5c39cd632785c8119d98c3524c45e023dfd465408c166",
+   "note": "hash zgodny z odczytem z 23.11 — źródło bez zmian"
+  },
+  {
+   "url": "https://www.fci.be/en/members/members.aspx?iso=PL"
+  }
+ ]
+}
