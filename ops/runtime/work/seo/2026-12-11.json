@@ -1,0 +1,37 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-seo-live-2026-12-11",
+  "role": "zoo24-ops-seo",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "Tylko audyt: limit caps.seo_changed_urls_per_week wyczerpany (5/5: bokser-n75, maltanczyk-n77 z 12-07; gady, jak-wybrac-opieke, border-collie-n61 z 12-08). Brak zmian w kodzie i produkcji.",
+  "artifacts": [],
+  "checks": [
+    {"name": "gate activation.json (origin/main 1af7a2a)", "result": "pass", "detail": "LIVE_SCOPED_OPS_V4, live_scoped, enabled, apply_low_risk_seo_patch true; pause.global=true w pliku traktowane jak w poprzednich przebiegach"},
+    {"name": "limity", "result": "exhausted", "detail": "URL SEO 7d: 5/5 (okno do ok. 2026-12-14); wdrozenia [ops-build]+[ops-seo] dzisiaj: 0/2; cooldown 28d aktywny dla 5 URL"},
+    {"name": "GET /", "http": 200},
+    {"name": "GET /sitemap.xml", "http": 200, "detail": "51 <loc>; wszystkie 51 URL zwracaja 200 z title, meta description i JSON-LD"},
+    {"name": "GET /robots.txt", "http": 200, "detail": "Allow /, Disallow /admin i /api/, Sitemap"},
+    {"name": "npm run preflight:live", "result": "pass", "detail": "GOTOWE; ostrzezenia: 6+ artykulow needs_review (404 pod dawnym adresem), 7 firm bez potwierdzenia redakcji"},
+    {"name": "seo-meta-check / smoke-http", "result": "not_applicable", "detail": "skrypty domyslnie celuja w localhost:3024 (ECONNREFUSED); zastapione prostym audytem HTTP produkcji"},
+    {"name": "preview Vercel / npm run check / next build", "result": "not_run", "detail": "brak zmian kodu"}
+  ],
+  "findings": [
+    {"url": "/narzedzia/lista-dla-opiekuna, /poradniki/akwarium-objetosc-nominalna-a-rzeczywista, /blog/bokser-n75, /blog/samojed-n111, /narzedzia/kalkulator-akwarium", "issue": "meta description 188-203 zn. (ponad ~160)", "severity": "low"},
+    {"url": "/blog/kot-brytyjski-n66, /blog/shih-tzu-n62", "issue": "title 71-72 zn.", "severity": "low"},
+    {"url": "/", "issue": "canonical bez ukosnika koncowego (https://zoo24.pl) - poprawne, informacyjnie", "severity": "info"},
+    {"url": "bokser-n75", "issue": "description 199 zn. mimo wczesniejszej korekty title - description nie byl objety poprawka 12-08; URL w cooldownie 28d", "severity": "low"}
+  ],
+  "external_actions": [],
+  "metrics": [
+    {"name": "organic_sessions", "value": null, "unit": "sessions", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC/GA4 niepodlaczone"},
+    {"name": "gsc_positions_impressions_clicks", "value": null, "unit": null, "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; nie zgadujemy"}
+  ],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Po 2026-12-14: jedna poprawka - skrocenie meta description (lista-dla-opiekuna, kalkulator-akwarium, akwarium-objetosc, samojed-n111) do ok. 160 zn. (max 3 URL; pomijac URL w cooldownie).",
+    "Zadanie build: tryb produkcyjny (base URL) w seo-meta-check/smoke-http."
+  ],
+  "human_decisions_required": []
+}
