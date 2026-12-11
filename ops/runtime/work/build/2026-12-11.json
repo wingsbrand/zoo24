@@ -1,0 +1,28 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "ops-build-20261211",
+  "role": "zoo24-ops-build",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "summary": "Bramka OK (LIVE_SCOPED_OPS_V4, live_scoped, enabled, auto_deploy_low_risk_code=true; 0 wdrozen [ops-build]/[ops-seo] dzisiaj). Pozycje 3, 4 i 6 backlogu sa juz na origin/main (369ab92, b253fd2, e937c4d, 01fbb38 - zweryfikowane git merge-base --is-ancestor), poz. 1 czeka na CRON_SECRET (D-10), poz. 5 to zadanie SEO/redirecty D-05. Brak pozycji do wdrozenia - kod nie zmieniany, brak commitow na main. activation.json nadal ma pause.global=true (jak w poprzednich przebiegach) - potraktowane jako opis mozliwosci pauzy, nie aktywna pauza; do potwierdzenia przez wlasciciela.",
+  "artifacts": [],
+  "checks": [
+    { "name": "produkcja https://zoo24.pl/", "http": 200 },
+    { "name": "produkcja /sitemap.xml", "http": 200 },
+    { "name": "produkcja /robots.txt", "http": 200 }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": { "value": null, "currency": null, "status": "unknown" },
+  "next_tasks": [
+    "Poz. 1: publikacja 4 wzorcow i domkniecie 24 READBACK_PENDING po ustawieniu CRON_SECRET (D-10)",
+    "Zaktualizowac docs/BACKLOG_V4.md (poz. 3, 4, 6 wykonane) i dodac nowe pozycje build"
+  ],
+  "human_decisions_required": [
+    "D-10: ustawic CRON_SECRET w Vercel (blokuje poz. 1 backlogu)",
+    "Backlog V4 dla zadania build jest wyczerpany - wskazac kolejne pozycje (kandydaci: PSI/CrUX po udostepnieniu klucza, dostepnosc/a11y, testy E2E)",
+    "Potwierdzic, ze pause.global=true w ops/config/activation.json nie oznacza aktywnej pauzy"
+  ],
+  "incidents": []
+}
