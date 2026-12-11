@@ -1,0 +1,47 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "border-collie-n61: FCI 297 odczytany ponownie (treść zgodna z kartami z 24.11), potwierdzono członkostwo ZKwP w FCI i dodano karty uzupełniające; RSPCA/ZKwP/PDSA/RKC nadal zablokowane (proxy 403)",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-11.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "FCI PDF 297, FCI members PL, FCI nomenclature 297 (3 odczyty)"
+  },
+  {
+   "name": "source_limit",
+   "status": "pass",
+   "detail": "3 odczyty <=10; rspca.org.uk, zkwp.pl, pdsa.org.uk, royalkennelclub.com: 403 proxy"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Border collie: twierdzenia 0–5 i 9 potwierdzone z FCI; brak sprzeczności. Niepotwierdzone: 6–8 (RSPCA), 10 (ZKwP) oraz główne zobowiązania z PDSA/RKC/RSPCA (2 h ruchu, samotność ≤4 h, dzieci, długość życia).",
+  "Dodane karty: klasyfikacja FCI (EN) i wady dyskwalifikujące (nie ma ich w claims[] artykułu)."
+ ],
+ "next_tasks": [
+  "kot-syberyjski-n67 (FIFe SIB-NEM).",
+  "cane-corso-n63 lub kot-brytyjski-n66: uzupełnić luki z FCI/FIFe."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (tylko odczyt) na rspca.org.uk, zkwp.pl, pdsa.org.uk, royalkennelclub.com, cfa.org, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}

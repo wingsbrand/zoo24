@@ -1,0 +1,117 @@
+{
+ "schema_version": "zoo24.ops.evidence.v1",
+ "mode": "shadow",
+ "generated": "2026-12-11T06:10:00Z",
+ "cards": [
+  {
+   "publisher": "FCI",
+   "retrieved_at_utc": "2026-12-11T06:10:00Z",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-11",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "border-collie-n61@2026-11-22"
+   ],
+   "evidence_id": "ev-297-014",
+   "article": "border-collie-n61",
+   "claim_index_in_article": 9,
+   "source_url": "https://www.fci.be/en/members/members.aspx?iso=PL",
+   "title": "FCI — członkowie: Polska",
+   "source_date": null,
+   "source_hash": "30a4029949e1cbe3ebd3631deb138290bc018afdf69316c45aaf0b0f6963f906",
+   "claim_text": "Związek Kynologiczny w Polsce jest pełnoprawnym członkiem FCI.",
+   "scope": "Polska",
+   "verification_result": "confirmed",
+   "verification_note": "Strona zawiera wpis „Full member — Zwiazek Kynologiczny w Polsce”."
+  },
+  {
+   "publisher": "FCI",
+   "retrieved_at_utc": "2026-12-11T06:10:00Z",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-11",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "border-collie-n61@2026-11-22"
+   ],
+   "evidence_id": "ev-297-015",
+   "article": "border-collie-n61",
+   "claim_index_in_article": null,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/297g01-en.pdf",
+   "title": "FCI — standard nr 297, Border Collie (EN, 28.10.2009)",
+   "source_date": "2009-10-28",
+   "source_hash": "304e3ddcdce3a32e2e91f0ead1b3cc9a62cdec4f742ad6a39685282653461b22",
+   "claim_text": "Klasyfikacja FCI: grupa 1 — owczarki i psy do bydła (z wyłączeniem szwajcarskich psów do bydła), sekcja 1 — owczarki, z próbami pracy.",
+   "scope": "border collie — klasyfikacja (strona EN; polskie nazwy ZKwP niezweryfikowane)",
+   "verification_result": "confirmed",
+   "verification_note": "Zgodne z PDF dla części angielskiej; polskie brzmienie nazw grup (ZKwP) nadal bez odczytu.",
+   "source_quote_en": "Group 1 Sheepdogs and Cattle Dogs (except Swiss Cattle Dogs). Section 1 Sheepdogs. With working trial."
+  },
+  {
+   "publisher": "FCI",
+   "retrieved_at_utc": "2026-12-11T06:10:00Z",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-11",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "border-collie-n61@2026-11-22"
+   ],
+   "evidence_id": "ev-297-016",
+   "article": "border-collie-n61",
+   "claim_index_in_article": null,
+   "source_url": "https://www.fci.be/Nomenclature/Standards/297g01-en.pdf",
+   "title": "FCI — standard nr 297, Border Collie (EN, 28.10.2009)",
+   "source_date": "2009-10-28",
+   "source_hash": "304e3ddcdce3a32e2e91f0ead1b3cc9a62cdec4f742ad6a39685282653461b22",
+   "claim_text": "Wady dyskwalifikujące wg standardu: agresywność lub nadmierna lękliwość oraz wyraźne fizyczne lub behawioralne nieprawidłowości.",
+   "scope": "border collie — wzorzec; zdanie nie występuje w treści artykułu (karta uzupełniająca)",
+   "verification_result": "confirmed",
+   "verification_note": "Zgodne z PDF s. 5; sugestia dla redakcji: ewentualne uzupełnienie claims[].",
+   "source_quote_en": "Aggressive or overly shy. Any dog clearly showing physical or behavioural abnormalities."
+  }
+ ],
+ "refresh_of_earlier_cards": {
+  "note": "Odczyt PDF 297 z 11.12.2026: treść zgodna z kartami ev-297-008…013 (pochodzenie, publikacja 24.06.1987, grupa/sekcja, 53 cm i brak masy, temperament, szata, ruch); sha256 bieżącej wersji = 304e3ddcdce3a32e2e91f0ead1b3cc9a62cdec4f742ad6a39685282653461b22",
+  "status": "no_change_detected"
+ },
+ "gaps": [
+  "Claims 6,7,8 (RSPCA: nagradzanie, socjalizacja 3–14 tyg., ruch) — www.rspca.org.uk: proxy 403 (host poza dozwolonymi).",
+  "Claim 10 (ZKwP Systematyka_Ras.pdf — polskie nazwy grup) — www.zkwp.pl: proxy 403.",
+  "Główne twierdzenia zobowiązań w treści (PDSA: 2 h ruchu, samotność, dzieci; Royal Kennel Club: >2 h, badania rodziców, długość życia >12 lat; RSPCA: 4 h samotności) — pdsa.org.uk, royalkennelclub.com, rspca.org.uk niedostępne; niezweryfikowane. Zdania o zdrowiu/welfare wymagają człowieka (polityka).",
+  "Licencja cytowania FCI: unknown; tylko własne streszczenia."
+ ],
+ "sources_used": [
+  {
+   "url": "https://www.fci.be/Nomenclature/Standards/297g01-en.pdf",
+   "sha256": "304e3ddcdce3a32e2e91f0ead1b3cc9a62cdec4f742ad6a39685282653461b22"
+  },
+  {
+   "url": "https://www.fci.be/en/members/members.aspx?iso=PL",
+   "sha256": "30a4029949e1cbe3ebd3631deb138290bc018afdf69316c45aaf0b0f6963f906"
+  },
+  {
+   "url": "https://www.fci.be/en/nomenclature/BORDER-COLLIE-297.html",
+   "sha256": "114432fc9e9f3631979e1cf73ec17adbde8cab55df012468734700a18a3acbd5"
+  }
+ ],
+ "unfetched_blocked": [
+  "rspca.org.uk",
+  "zkwp.pl",
+  "pdsa.org.uk",
+  "royalkennelclub.com"
+ ]
+}
