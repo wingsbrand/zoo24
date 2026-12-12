@@ -1,0 +1,190 @@
+{
+ "schema": "zoo24.social.drafts-refresh.v3",
+ "mode": "shadow",
+ "generated": "2026-12-12",
+ "period": {
+  "start": "2026-12-12",
+  "end": "2026-12-25"
+ },
+ "source": "docs/social/paczka-01.json (p01-06..p01-11) + nowe warianty p01-13/14 (borzoj-n82) i p01-15/16 (owczarek-australijski-n102); komunikacja zgodna z relaunch-message.md (nowy serwis: poradniki, narzędzia, katalog; bez sprzedaży, bez wzmianek o dawnym sklepie)",
+ "note": "Odświeżenie okna 14 dni (12–25.12). Dodano p01-15/16 (owczarek australijski); p01-06 przeterminowany. Nic nie zaplanowano u dostawcy, API Meta nie wywoływano. Ostatnie wyniki: poprzedni plik 2026-12-10 zastąpiony tym.",
+ "gates_common": {
+  "A1_live_200": "N/A (brak sieci w runtime; nie zweryfikowano)",
+  "A2_human_review": "open (recenzja AI nie zastępuje człowieka; kategorie zdrowie/prawo/ceny poza zakresem postów)",
+  "A3_asset_rights": "open (asset-register: licenseType=unknown, demo=true)",
+  "A4_meta_access": "blocked (facebook_page_id/instagram_account_id=null; pause.global=true)"
+ },
+ "items": [
+  {
+   "id": "p01-07",
+   "date_time_warsaw": "2026-12-14 18:00 Europe/Warsaw",
+   "platform": "facebook",
+   "format": "karuzela",
+   "topic": "Checklista: pierwsza wizyta psa u groomera",
+   "cta": "Zobacz listę pytań",
+   "link": "https://zoo24.pl/poradniki/co-ustalic-przed-pierwsza-wizyta-u-groomera?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-07",
+   "utm_valid": true,
+   "copy": "Pierwsza wizyta psa u groomera? Pięć rzeczy do ustalenia wcześniej - na podstawie wskazówek RSPCA:\n\n1. Odwiedźcie salon przed rezerwacją i porozmawiajcie z groomerem. Zobaczcie, czy jest czysto i bezpiecznie i jak pies reaguje na tę osobę.\n2. Zapytajcie o metody pracy oparte na nagradzaniu, liczbę osób na jedno zwierzę i ubezpieczenie.\n3. Zapytajcie, czy salon wymaga szczepień.\n4. Powiedzcie o wrażliwej skórze, miejscach, w których pies nie lubi dotyku, i o oznakach niepokoju - i zapytajcie, jak groomer na nie zareaguje.\n5. Zapytajcie o suszenie. RSPCA zwraca uwagę na suszarki skrzyniowe, w których pies nie może odsunąć się od ciepła.\n\nRSPCA przypomina też, że bardzo tania usługa nie musi oznaczać dobrej opieki.\n\nPełna lista pytań: https://zoo24.pl/poradniki/co-ustalic-przed-pierwsza-wizyta-u-groomera?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-07",
+   "alt_text": "Seria pięciu grafik z checklistą przed wizytą u groomera: odwiedź salon; zapytaj o metody z nagradzaniem, personel i ubezpieczenie; zapytaj o wymóg szczepień; powiedz o wrażliwych miejscach psa; zapytaj o sposób suszenia.",
+   "asset_id": null,
+   "asset_brief": "5 grafik 1080x1080 px, typograficzne, własne, numerowane 1-5 z ikonami (drzwi salonu, dymek z pytaniem, karta szczepień jako ikona dokumentu, dłoń ze znakiem uwagi, suszarka). Teksty jak w punktach posta, skrócone. Stopka: 'Źródło: RSPCA'. Bez zdjęć psów w salonie, bez osób, bez logo salonów.",
+   "status": "draft",
+   "change": "daty i copy bez zmian względem 2026-12-10 (mieszczą się w oknie 12–25.12)"
+  },
+  {
+   "id": "p01-08",
+   "date_time_warsaw": "2026-12-16 18:30 Europe/Warsaw",
+   "platform": "instagram",
+   "format": "karuzela",
+   "topic": "Checklista: opieka nad ptakiem na czas wyjazdu",
+   "cta": "Link w bio",
+   "link": "https://zoo24.pl/poradniki/ptaki-opieka-na-czas-wyjazdu?utm_source=instagram&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-08",
+   "utm_valid": true,
+   "copy": "Ptak zostaje w domu, a Ty wyjeżdżasz? Zapisz, o czym pamiętać.\n\nNa planszach: kogo wybrać, jak często opiekun powinien przychodzić i co zostawić na wypadek nagłej sytuacji. Każdy punkt ma źródło - RSPCA albo artykuł lekarki weterynarii Laurie Hess (Vetstreet).\n\nGatunki ptaków mają różne potrzeby, więc szczegóły ustal pod swojego ptaka.\n\nPoradnik: link w bio.\n\n#ptaki #papuga #opiekanadptakiem #zoo24",
+   "alt_text": "Karuzela pięciu plansz typograficznych: opiekun w domu zwykle sprawdza się najlepiej; wizyty codziennie, także w weekendy, z karmieniem i sprzątaniem; dane lekarza weterynarii i całodobowej lecznicy oraz pisemne upoważnienie; ptak poza zasięgiem wzroku i słuchu psów i kotów; znajome przedmioty.",
+   "asset_id": null,
+   "asset_brief": "5 plansz 1080x1350 px, wyłącznie typograficzne z prostymi ikonami (dom, kalendarz, telefon/dokument, oko i ucho przekreślone przy ikonie psa i kota, ulubiona zabawka). Celowo bez wizerunku ptaka i klatki, żeby nie pokazywać nieodpowiednich warunków. Stopka: 'Źródła: RSPCA, L. Hess (Vetstreet)', ostatnia plansza 'Link w bio'. Bez osób.",
+   "status": "draft",
+   "change": "daty i copy bez zmian względem 2026-12-10 (mieszczą się w oknie 12–25.12)"
+  },
+  {
+   "id": "p01-09",
+   "date_time_warsaw": "2026-12-18 18:00 Europe/Warsaw",
+   "platform": "facebook",
+   "format": "post",
+   "topic": "Narzedzie: kalkulator objetosci akwarium",
+   "cta": "Policz objętość",
+   "link": "https://zoo24.pl/narzedzia/kalkulator-akwarium?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-09",
+   "utm_valid": true,
+   "copy": "„Akwarium 65 l” nie zawsze mieści 65 litrów wody.\n\nPrzykład z naszego poradnika: zbiornik o wymiarach zewnętrznych 60 × 30 × 36 cm to 64,8 l „brutto”. Po odjęciu szyb o grubości 6 mm i przy wodzie 3 cm poniżej krawędzi zostaje ok. 54,9 l. Podłoże i dekoracje zmniejszają tę ilość jeszcze bardziej.\n\nKalkulator ZOO24 liczy to za Was: prostopadłościan lub walec, centymetry lub cale, wymiary wewnętrzne albo zewnętrzne z grubością szkła, poziom wody i szacunek miejsca zajętego przez wystrój. Wymiary nie są wysyłane do ZOO24.\n\nWażne: objętość nie mówi, ile ryb zmieści się w zbiorniku. RSPCA podkreśla, że przeliczniki objętości na ryby są tylko orientacyjne.\n\nKalkulator: https://zoo24.pl/narzedzia/kalkulator-akwarium?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-09",
+   "alt_text": "Schemat akwarium z zaznaczonymi wymiarami zewnętrznymi 60 na 30 na 36 cm, grubością szyby i poziomem wody poniżej krawędzi. Napisy: 64,8 litra brutto, około 54,9 litra wody.",
+   "asset_id": null,
+   "asset_brief": "1200x1200 px, schemat techniczny (własny, wektorowy): prostopadłościenne akwarium w rzucie z zaznaczonymi wymiarami 60 × 30 × 36 cm, pogrubioną szybą z opisem '6 mm', linią lustra wody '3 cm poniżej krawędzi' i dwoma podpisami: '64,8 l brutto' i '≈ 54,9 l wody'. Bez ryb, bez osób, bez marek akwariów. Dopisek 'przykład liczbowy, nie konkretny model'.",
+   "status": "draft",
+   "change": "daty i copy bez zmian względem 2026-12-10 (mieszczą się w oknie 12–25.12)"
+  },
+  {
+   "id": "p01-10",
+   "date_time_warsaw": "2026-12-21 18:30 Europe/Warsaw",
+   "platform": "instagram",
+   "format": "reels-scenariusz",
+   "topic": "Reels: dlaczego akwarium ma mniej wody niz w opisie",
+   "cta": "Link w bio",
+   "link": "https://zoo24.pl/narzedzia/kalkulator-akwarium?utm_source=instagram&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-10",
+   "utm_valid": true,
+   "copy": "Trzy powody, dla których w akwarium jest mniej wody, niż mówi opis:\n\n1. Szyby mają grubość, więc wnętrze jest mniejsze niż wymiary zewnętrzne.\n2. Wody nie nalewa się do samej krawędzi.\n3. Podłoże, kamienie i korzenie zajmują część miejsca.\n\nW nagraniu liczymy to w kalkulatorze ZOO24. Wynik jest orientacyjny i nie mówi, ile ryb zmieści się w zbiorniku.\n\nKalkulator: link w bio.\n\n#akwarystyka #akwarium #zoo24",
+   "alt_text": "Nagranie ekranu telefonu z kalkulatorem akwarium na zoo24.pl: wybór wymiarów zewnętrznych, wpisanie grubości szkła i poziomu wody, wynik w litrach. Napisy wymieniają trzy powody mniejszej ilości wody.",
+   "asset_id": null,
+   "asset_brief": "Pionowe wideo 1080x1920: prosty animowany schemat akwarium (własny, wektorowy) + nagranie ekranu produkcyjnego kalkulatora. Bez ryb i bez osób, bez marek sprzętu. Muzyka tylko z licencją dla konta firmowego albo bez muzyki. Okładka: '3 powody: mniej wody w akwarium'. Przed nagraniem sprawdzić, że wynik w kalkulatorze dla tych danych zgadza się z poradnikiem (ok. 54,9 l); jeśli nie, poprawić napisy.",
+   "status": "draft",
+   "change": "daty i copy bez zmian względem 2026-12-10 (mieszczą się w oknie 12–25.12)"
+  },
+  {
+   "id": "p01-11",
+   "date_time_warsaw": "2026-12-23 12:00 Europe/Warsaw",
+   "platform": "facebook",
+   "format": "post",
+   "topic": "Dzial Koty: kot zostaje w domu czy idzie do hotelu",
+   "cta": "Zobacz dział Koty",
+   "link": "https://zoo24.pl/zwierzeta/koty?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-11",
+   "utm_valid": true,
+   "copy": "Kot na święta: zostaje w domu czy jedzie do hotelu?\n\nCats Protection wskazuje, że koty mocno przywiązane do domu albo nerwowe zwykle najlepiej czują się u siebie, z zaufanym opiekunem. Koty, które dobrze znoszą obcych, mogą skorzystać ze starannie wybranego hotelu.\n\nW dziale Koty na zoo24.pl zebraliśmy w jednym miejscu poradnik o tym, co przekazać opiekunowi, listę do wydruku na czas wyjazdu i opisy ras kotów.\n\nDział Koty: https://zoo24.pl/zwierzeta/koty?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-11",
+   "alt_text": "Grafika z dwiema kolumnami: Zostaje w domu - koty przywiązane do domu lub nerwowe; Hotel - koty dobrze znoszące obcych, po starannym wyborze miejsca. Źródło: Cats Protection.",
+   "asset_id": null,
+   "asset_brief": "1200x1200 px, grafika typograficzna własna z dwiema kolumnami i ikonami: dom ('Zostaje w domu: koty przywiązane do domu lub nerwowe') i budynek ('Hotel: koty dobrze znoszące obcych - po starannym wyborze'). Opcjonalnie wektorowa sylwetka kota. Stopka: 'Źródło: Cats Protection'. Bez zdjęć, bez osób.",
+   "status": "draft",
+   "change": "daty i copy bez zmian względem 2026-12-10 (mieszczą się w oknie 12–25.12)"
+  },
+  {
+   "id": "p01-13",
+   "date_time_warsaw": null,
+   "platform": "facebook",
+   "format": "post",
+   "topic": "Poradnik: borzoj — wzorzec FCI i pytania do hodowcy (NOWE, szkic)",
+   "cta": "Przeczytaj poradnik",
+   "link": "https://zoo24.pl/blog/borzoj-n82?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-13",
+   "utm_valid": true,
+   "copy": "Rozważasz borzoja? Zanim zdecydujesz, sprawdź, co o rasie mówią źródła.\n\nNowy poradnik na zoo24.pl opisuje borzoja (rosyjskiego charta długowłosego) na podstawie wzorca FCI nr 193 i karty rasy Royal Kennel Club: pochodzenie, wzrost, szatę, temperament i pytania, które warto zadać hodowcy przed decyzją o szczenięciu.\n\nTo opis rasy, nie gwarancja charakteru konkretnego psa. W sprawach zdrowia zwierzęcia zawsze kontaktuj się z lekarzem weterynarii.\n\nJaką rasę opisać w kolejnym poradniku? Napisz w komentarzu.",
+   "alt_text": "Grafika typograficzna ZOO24: Borzoj — wzorzec FCI i pytania do hodowcy. Bez zdjęcia psa.",
+   "asset_id": null,
+   "asset_brief": "Plansza typograficzna w barwach ZOO24 (bez zdjęć z sieci i bez wizerunku realnego psa); prawa do logo/czcionek do wpisu w asset-register.",
+   "status": "draft",
+   "change": "NOWY wariant; data do ustalenia po 200 na /blog/borzoj-n82 (artykuł w repo: status needs_review, publishedAt=null) i po decyzji o starcie",
+   "sourceRefs": [
+    "https://www.fci.be/Nomenclature/Standards/193g10-en.pdf",
+    "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/borzoi/"
+   ]
+  },
+  {
+   "id": "p01-14",
+   "date_time_warsaw": null,
+   "platform": "instagram",
+   "format": "karuzela/post",
+   "topic": "Poradnik: borzoj — wzorzec FCI i pytania do hodowcy (NOWE, szkic)",
+   "cta": "Link w bio",
+   "link": "https://zoo24.pl/blog/borzoj-n82?utm_source=instagram&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-14",
+   "utm_valid": true,
+   "copy": "Borzoj — duży, smukły chart. Czy pasuje do Twojego życia?\n\nPoradnik na zoo24.pl: pochodzenie, wzrost, szata i temperament wg wzorca FCI oraz lista pytań do hodowcy przed wzięciem szczenięcia.\n\nTo opis rasy wg źródeł, nie obietnica charakteru konkretnego psa. Pytania o zdrowie — do lekarza weterynarii.\n\nPoradnik: link w bio.\n\n#borzoj #chart #wyborrasy #zoo24",
+   "alt_text": "Grafika typograficzna ZOO24: Borzoj — wzorzec FCI i pytania do hodowcy. Bez zdjęcia psa.",
+   "asset_id": null,
+   "asset_brief": "Plansza typograficzna w barwach ZOO24 (bez zdjęć z sieci i bez wizerunku realnego psa); prawa do logo/czcionek do wpisu w asset-register.",
+   "status": "draft",
+   "change": "NOWY wariant; data do ustalenia po 200 na /blog/borzoj-n82 (artykuł w repo: status needs_review, publishedAt=null) i po decyzji o starcie",
+   "sourceRefs": [
+    "https://www.fci.be/Nomenclature/Standards/193g10-en.pdf",
+    "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/borzoi/"
+   ]
+  },
+  {
+   "date_time_warsaw": null,
+   "utm_valid": true,
+   "asset_id": null,
+   "status": "draft",
+   "sourceRefs": [
+    "https://www.fci.be/Nomenclature/Standards/342g01-en.pdf",
+    "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/australian-shepherd/"
+   ],
+   "alt_text": "Grafika typograficzna ZOO24: Owczarek australijski — wzorzec FCI i pytania do hodowcy. Bez zdjęcia psa.",
+   "asset_brief": "Plansza typograficzna w barwach ZOO24 (bez zdjęć z sieci i bez wizerunku realnego psa); prawa do logo/czcionek do wpisu w asset-register.",
+   "change": "NOWY wariant; data do ustalenia po 200 na /blog/owczarek-australijski-n102 (artykuł w repo: status needs_review, publishedAt=null; akceptacja redaktora-AI 11.12) i po decyzji o starcie",
+   "id": "p01-15",
+   "platform": "facebook",
+   "format": "post",
+   "topic": "Poradnik: owczarek australijski — wzorzec FCI i pytania do hodowcy (NOWE, szkic)",
+   "cta": "Przeczytaj poradnik",
+   "link": "https://zoo24.pl/blog/owczarek-australijski-n102?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-15",
+   "copy": "Owczarek australijski — pracowity pies z amerykańskich rancz. Czy pasuje do Twojego życia?\n\nNowy poradnik na zoo24.pl opisuje rasę na podstawie wzorca FCI nr 342 i karty Royal Kennel Club: pochodzenie, przeznaczenie, szatę, zapotrzebowanie na ruch i pielęgnację oraz pytania, które warto zadać hodowcy lub organizacji adopcyjnej.\n\nTo opis rasy wg źródeł, nie gwarancja charakteru konkretnego psa. W sprawach zdrowia zwierzęcia zawsze kontaktuj się z lekarzem weterynarii.\n\nJaką rasę opisać w kolejnym poradniku? Napisz w komentarzu."
+  },
+  {
+   "date_time_warsaw": null,
+   "utm_valid": true,
+   "asset_id": null,
+   "status": "draft",
+   "sourceRefs": [
+    "https://www.fci.be/Nomenclature/Standards/342g01-en.pdf",
+    "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/australian-shepherd/"
+   ],
+   "alt_text": "Grafika typograficzna ZOO24: Owczarek australijski — wzorzec FCI i pytania do hodowcy. Bez zdjęcia psa.",
+   "asset_brief": "Plansza typograficzna w barwach ZOO24 (bez zdjęć z sieci i bez wizerunku realnego psa); prawa do logo/czcionek do wpisu w asset-register.",
+   "change": "NOWY wariant; data do ustalenia po 200 na /blog/owczarek-australijski-n102 (artykuł w repo: status needs_review, publishedAt=null; akceptacja redaktora-AI 11.12) i po decyzji o starcie",
+   "id": "p01-16",
+   "platform": "instagram",
+   "format": "karuzela/post",
+   "topic": "Poradnik: owczarek australijski — wzorzec FCI i pytania do hodowcy (NOWE, szkic)",
+   "cta": "Link w bio",
+   "link": "https://zoo24.pl/blog/owczarek-australijski-n102?utm_source=instagram&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-16",
+   "copy": "Owczarek australijski — pies do pracy, nie tylko do kanapy. Czy to Twój typ?\n\nPoradnik na zoo24.pl: pochodzenie, szata, ruch i pielęgnacja wg wzorca FCI i Royal Kennel Club oraz lista pytań do hodowcy lub adopcji.\n\nTo opis rasy wg źródeł, nie obietnica charakteru konkretnego psa. Pytania o zdrowie — do lekarza weterynarii.\n\nPoradnik: link w bio.\n\n#owczarekaustralijski #aussie #wyborrasy #zoo24"
+  }
+ ],
+ "expired_not_in_window": [
+  "p01-01",
+  "p01-02",
+  "p01-03",
+  "p01-04",
+  "p01-05",
+  "p01-06 (IG, 2026-12-11 18:30 — przeterminowany, nie opublikowany)"
+ ],
+ "outside_window": [
+  "p01-12 (2026-12-28)"
+ ]
+}
