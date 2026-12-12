@@ -1,0 +1,41 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "kot-syberyjski-n67: standard FIFe SIB-NEM odczytany ponownie (hash bez zmian, twierdzenia 0–5 potwierdzone) i dodano 2 karty uzupełniające; CFA i Kitten Checklist niedostępne (DNS poza dozwolonymi domenami sesji).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-12.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "1 źródło (FIFe PDF) <=10; cfa.org, pdsa.org.uk: ENOTFOUND"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności z FIFe. Claims 6–12 (CFA, Kitten Checklist) pozostają niezweryfikowane."
+ ],
+ "next_tasks": [
+  "cane-corso-n63 lub kot-brytyjski-n66: uzupełnić luki z FCI/FIFe.",
+  "Pozostałe koty (bengalski, syjamski, maine coon, ragdoll): ponowne odświeżenie FIFe."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (tylko odczyt) na cfa.org, pdsa.org.uk, rspca.org.uk, zkwp.pl, royalkennelclub.com, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}

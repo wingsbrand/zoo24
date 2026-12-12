@@ -1,0 +1,103 @@
+{
+ "schema_version": "zoo24.ops.evidence.v1",
+ "mode": "shadow",
+ "generated": "2026-12-12T06:10:00Z",
+ "cards": [
+  {
+   "publisher": "FIFe",
+   "title": "FIFe — standard SIB/NEM, kat. II, stopka 01.07.2026",
+   "source_url": "https://fifeweb.org/dnld/std/SIB-NEM.pdf",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-12T06:10:00Z",
+   "source_hash": "sha256:7e38f7c981ce71a0c057d94e941b275c7ceeb61379c2d82fbe026ca398a5cabb",
+   "scope": "kot syberyjski, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-12",
+   "conflicts": [],
+   "article": "kot-syberyjski-n67",
+   "evidence_id": "ev-sib-007",
+   "claim_index_in_article": "0-5",
+   "used_by_artifact_versions": [
+    "kot-syberyjski-n67@2026-11-22"
+   ],
+   "claim_text": "Odświeżenie kart ev-sib-001…006: PDF FIFe SIB-NEM odczytany ponownie, hash identyczny jak 26.11 (dokument bez zmian); twierdzenia 0–5 nadal zgodne z kolumną EN.",
+   "verification_result": "confirmed",
+   "verification_note": "Własny odczyt pdftotext z pobranego pliku; hash zgodny z poprzednim. Sprawdzenie agenta, nie human review."
+  },
+  {
+   "publisher": "FIFe",
+   "title": "FIFe — standard SIB/NEM, kat. II, stopka 01.07.2026",
+   "source_url": "https://fifeweb.org/dnld/std/SIB-NEM.pdf",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-12T06:10:00Z",
+   "source_hash": "sha256:7e38f7c981ce71a0c057d94e941b275c7ceeb61379c2d82fbe026ca398a5cabb",
+   "scope": "SIB/NEM, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-12",
+   "conflicts": [],
+   "article": "kot-syberyjski-n67",
+   "evidence_id": "ev-sib-008",
+   "claim_index_in_article": null,
+   "used_by_artifact_versions": [],
+   "claim_text": "Neva Masquerade (NEM) to odmiana colourpoint (EMS 33) tego samego standardu; niedozwolone colourpointy: chocolate, lilac, fawn, cinnamon; dowolna ilość bieli dozwolona.",
+   "verification_result": "supplementary",
+   "verification_note": "Brak w claims[] artykułu; może posłużyć do doprecyzowania akapitu o umaszczeniu (SIB bez pointed)."
+  },
+  {
+   "publisher": "FIFe",
+   "title": "FIFe — standard SIB/NEM, kat. II, stopka 01.07.2026",
+   "source_url": "https://fifeweb.org/dnld/std/SIB-NEM.pdf",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-12T06:10:00Z",
+   "source_hash": "sha256:7e38f7c981ce71a0c057d94e941b275c7ceeb61379c2d82fbe026ca398a5cabb",
+   "scope": "kot syberyjski, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-12",
+   "conflicts": [],
+   "article": "kot-syberyjski-n67",
+   "evidence_id": "ev-sib-009",
+   "claim_index_in_article": null,
+   "used_by_artifact_versions": [],
+   "claim_text": "Kościec i mięśnie dobre, mocna szyja, szeroka pierś; nogi średnio wysokie, mocne; kości policzkowe dobrze rozwinięte; ogon bez zwisających włosów.",
+   "verification_result": "supplementary",
+   "verification_note": "Uzupełnienie do twierdzeń 1 i 3; zgodne z artykułem, brak sprzeczności."
+  }
+ ],
+ "gaps": [
+  "CFA (cfa.org) i The Kitten Checklist (pdsa.org.uk): DNS nie rozwiązuje się w sieci sesji (poza dozwolonymi domenami) — claims 6–12 artykułu (CFA 6–10, Kitten Checklist 10–12 wg indeksów 0-based: 6–12) NIEZWERYFIKOWANE.",
+  "Licencja cytowania standardów FIFe: unknown — wyłącznie własne streszczenia.",
+  "Dopuszczenie pełne do publikacji wymaga review; kategorie zdrowie/welfare/transport poza kompetencją redaktora-AI (ADR-013) — tu nie dotyczy, ale claims o odbiorze kociąt (wiek, socjalizacja) leżą blisko welfare → human review."
+ ],
+ "sources_used": [
+  {
+   "url": "https://fifeweb.org/dnld/std/SIB-NEM.pdf",
+   "fetched": true,
+   "note": "WebFetch nie wyciągnął treści z PDF; użyto zapisanego pliku + pdftotext"
+  },
+  {
+   "url": "https://cfa.org/breed/siberian/",
+   "fetched": false,
+   "note": "ENOTFOUND"
+  },
+  {
+   "url": "https://pdsa.org.uk/media/7513/the-kitten-checklist.pdf",
+   "fetched": false,
+   "note": "ENOTFOUND"
+  }
+ ]
+}
