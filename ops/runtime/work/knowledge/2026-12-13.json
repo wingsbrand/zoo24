@@ -1,0 +1,42 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "owczarek-australijski-n102 (jedyny needs_review bez kart): 8 kart potwierdzonych wobec FCI (PDF 342, nomenklatura, członkowie PL) dla claims 0–12 i 20; claims 13–19 (RKC, RSPCA) niezweryfikowane — domeny zablokowane przez proxy (403).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-13.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "3 źródła FCI <=10; royalkennelclub.com, rspca.org.uk: 403"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności z FIFe/FCI dla claims 0–12, 20. Artykuł ma już decyzję redaktora-AI 'approved' (11.12) opartą na claimach RKC/RSPCA, których ten przebieg nie mógł potwierdzić — karty candidate, bez human review.",
+  "Uwaga: claim 3 w artykule i oryginał FCI zgodne; claim 6 to wysokość 'preferowana'."
+ ],
+ "next_tasks": [
+  "cane-corso-n63 lub kot-brytyjski-n66: uzupełnić luki z FCI/FIFe.",
+  "Koty (bengalski, syjamski, maine coon, ragdoll): odświeżenie FIFe."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (tylko odczyt) na cfa.org, pdsa.org.uk, rspca.org.uk, zkwp.pl, royalkennelclub.com, wcf.de — blokuje weryfikację od 05.12 (dotyczy też claimów 13–19 owczarka australijskiego)."
+ ]
+}
