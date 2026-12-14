@@ -32,7 +32,7 @@
 
 ## Następne pozycje (kolejność)
 1. Publikacja 4 wzorców (zaakceptowane przez redaktora-AI) i domknięcie 24 READBACK_PENDING — czeka tylko na `CRON_SECRET` w Vercel (D-10); endpoint i cron wdrożone.
-3. LocalBusiness/ProfessionalService + indywidualne opisy meta dla 3 indeksowalnych profili firm (A08/A15).
-4. Pomiar: zdarzenia narzędzi (wynik kalkulatora, eksport listy — bez treści), wyszukiwania bez wyników (bez utrwalania fraz z danymi osobowymi), sprawdzenie /api/out bez dubli.
+3. ~~LocalBusiness + opisy meta profili firm (A08/A15)~~ — **wykonane** (369ab92): `lib/seo/business-seo.ts`, tylko profile opublikowane, nie-DEMO, z `checkedAt`; bez adresu/telefonu/ocen/godzin; test `tests/seo/business-seo.test.ts`.
+4. ~~Pomiar zdarzeń~~ — **wykonane** (b253fd2, e937c4d): wynik kalkulatora, eksport listy, wyszukiwania bez wyników (agregaty bez treści/fraz) oraz test `/api/out` bez dubli od prefetch/botów (`tests/analytics/`).
 5. Redirecty 301 — tylko po D-05; odtworzenia treści pod dawnymi adresami (kolejka w `docs/seo/HISTORICAL_URL_MAP.csv`).
 6. Pomiar wydajności — **narzędzie gotowe** (`node scripts/perf-check.mjs [url] [--psi]`: TTFB/rozmiar HTML/obrazy/cache; PSI rozdziela lab i field). Pierwszy pomiar prod 27.11: / 200, ~0,2 s TTFB, HTML 160 KB, 0 obrazów bez wymiarów (poza trybem fill). Brak danych CrUX/PSI (limit API) — nie deklarujemy wyniku Lighthouse.
