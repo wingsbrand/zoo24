@@ -1,0 +1,31 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-build-live-2026-12-14",
+  "role": "zoo24-ops-build",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "all_eligible_backlog_items_already_done; backlog_doc_corrected",
+  "summary": "Pozycje 3 (LocalBusiness/meta profili), 4 (pomiar zdarzeń, /api/out) i 6 (perf-check) z docs/BACKLOG_V4.md były już wdrożone wcześniejszymi commitami; backlog był nieaktualny. Brak kolejnej pozycji kodowej dla build: pozostałe czekają na właściciela (1: CRON_SECRET) lub należą do SEO (5: redirecty). Poprawiono wyłącznie docs/BACKLOG_V4.md.",
+  "artifacts": [
+    { "type": "commit", "sha": "23dea22", "branch": "main", "message": "[ops-build] BACKLOG_V4: pozycje 3 i 4 oznaczone jako wykonane", "files": ["docs/BACKLOG_V4.md"], "code_changed": false },
+    { "type": "evidence", "commits": ["369ab92", "b253fd2", "e937c4d", "01fbb38"], "note": "wcześniejsze wdrożenia pozycji 3, 4, 6" }
+  ],
+  "checks": [
+    { "name": "npm run check (typecheck+vitest+scan:secrets)", "result": "pass", "detail": "41 plików, 400 testów; scan sekretów PASS" },
+    { "name": "next build lokalnie", "result": "not_run", "detail": "Turbopack odrzucił worktree z junction node_modules; zmiana tylko w pliku .md. Preview Vercel NIE zweryfikowano." },
+    { "name": "HTTP prod po merge", "result": "pass", "detail": "https://zoo24.pl/ 200, /sitemap.xml 200, /robots.txt 200, /uslugi 200 (zmiana tylko dokumentacji, brak zmiany w HTML)" },
+    { "name": "limit dzienny wdrożeń", "result": "pass", "detail": "przed przebiegiem 0 commitów [ops-build]/[ops-seo] dziś; teraz 1 z 2" }
+  ],
+  "external_actions": [],
+  "metrics": [],
+  "cost": { "value": null, "currency": null, "status": "unknown" },
+  "next_tasks": [
+    "Naprawić next build w worktree (npm ci zamiast junction albo turbopack.root) — poza zakresem build",
+    "Nowe pozycje backlogu kodowego wymagają decyzji produktu"
+  ],
+  "human_decisions_required": [
+    "D-10: ustawić CRON_SECRET w Vercel (blokuje pozycję 1)",
+    "Wskazać kolejne priorytety dla zoo24-ops-build — backlog małego ryzyka wyczerpany"
+  ]
+}
