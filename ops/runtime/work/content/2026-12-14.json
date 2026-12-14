@@ -1,0 +1,60 @@
+﻿{
+    "schema_version":  "zoo24.ops.job-result.v1",
+    "job_id":  "content-2026-12-14",
+    "role":  "zoo24-ops-content",
+    "mode":  "live_scoped",
+    "policy_version":  "LIVE_SCOPED_OPS_V4",
+    "status":  "needs_human",
+    "reason":  "Artykuł nie został opublikowany: rasa krótkopyska — źródła (FCI 101, RSPCA) wprost dotykają oddychania i przesadzonych cech, a pominięcie tego wprowadzałoby w błąd; dopisanie wymaga przeglądu człowieka (kategoria health/welfare wyłączona z akceptacji redaktora-AI).",
+    "artifacts":  [
+                      {
+                          "path":  "ops/runtime/work/content/drafts/2026-12-14-buldog-francuski-n64.json",
+                          "url":  "https://zoo24.pl/blog/buldog-francuski-n64",
+                          "hash":  null,
+                          "type":  "draft_not_published",
+                          "note":  "Szkic NIE trafił na main; URL zwróci 404/brak do czasu decyzji."
+                      }
+                  ],
+    "checks":  [
+                   {
+                       "result":  "pass",
+                       "name":  "activation LIVE_SCOPED_OPS_V4, enabled"
+                   },
+                   {
+                       "result":  "pass",
+                       "name":  "limit nowych artykułów 7 dni",
+                       "note":  "3 z 4 (owczarek-australijski-n102, borzoj-n82, samojed-n111) — 1 slot wolny"
+                   },
+                   {
+                       "result":  "pass",
+                       "name":  "źródła pobrane i odczytane (FCI 101 PDF, nomenklatura, RKC, RSPCA x3, FCI PL)"
+                   },
+                   {
+                       "result":  "fail",
+                       "name":  "niezależny przegląd redaktora-AI",
+                       "note":  "Brak UNSUPPORTED krytycznych, ale 6 poprawek wysokiego priorytetu, w tym konieczność dodania treści o oddychaniu/przesadzonych cechach (zdrowie/dobrostan)."
+                   },
+                   {
+                       "result":  "skipped",
+                       "name":  "tsc/vitest/commit/push",
+                       "note":  "Nic nie wypchnięto na main."
+                   }
+               ],
+    "external_actions":  [
+
+                         ],
+    "metrics":  [
+
+                ],
+    "cost":  {
+                 "currency":  null,
+                 "status":  "unknown",
+                 "value":  null
+             },
+    "next_tasks":  [
+                       "Kolejny przebieg: wybrać rasę o niskim ryzyku zdrowotnym w opisie źródeł (np. golden-retriever-n80, polski-owczarek-nizinny-n84, akita-n105, rottweiler-n103, kot-szkocki-n125 wymaga oceny) — unikać ras krótkopyskich: buldog francuski, mops, kot perski, cavalier."
+                   ],
+    "human_decisions_required":  [
+                                     "buldog-francuski-n64 (#13 wg GA4, 5327 sesji): czy zatwierdzić artykuł z sekcją o oddychaniu/przesadzonych cechach po przeglądzie człowieka? Szkic i lista poprawek w drafts/. Domyślnie: pominięte."
+                                 ]
+}
