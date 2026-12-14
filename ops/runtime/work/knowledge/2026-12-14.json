@@ -1,0 +1,42 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "borzoj-n82 (jedyny needs_review bez kart): 9 kart candidate wobec FCI (PDF 193, lista członków) dla claims 0–8 i 13; claims 9–12, 14, 15 (RKC, RSPCA) niezweryfikowane — domeny zablokowane (403).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-14.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "3 źródła FCI (<=10); royalkennelclub.com, rspca.org.uk: 403"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności z FCI dla claims 0–8, 13. Wszystkie karty candidate, bez human review.",
+  "Pełne pokrycie wszystkich 24 artykułów needs_review kartami FCI/FIFe osiągnięte; claimy RKC/RSPCA/CFA/PDSA wciąż niezweryfikowane."
+ ],
+ "next_tasks": [
+  "Odświeżenie kart najstarszych (listopadowych: basenji, chihuahua, jack-russell, jamnik, shiba, shih-tzu, westie, koty) przed valid_until.",
+  "Po odblokowaniu domen: weryfikacja claimów RKC/RSPCA (borzoj 9–12,14,15; owczarek australijski 13–19)."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (tylko odczyt) na royalkennelclub.com, rspca.org.uk, cfa.org, pdsa.org.uk, zkwp.pl, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}
