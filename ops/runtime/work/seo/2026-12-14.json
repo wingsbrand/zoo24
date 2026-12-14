@@ -1,0 +1,39 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-seo-live-2026-12-14",
+  "role": "zoo24-ops-seo",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "Tylko audyt: limit caps.seo_changed_urls_per_week wyczerpany w chwili przebiegu (5/5: bokser-n75 i maltanczyk-n77 z commita 2026-12-07 16:18; gady, jak-wybrac-opieke, border-collie-n61 z 2026-12-08). Dwa wpisy z 12-07 wypadaja z okna 7 dni dopiero o 16:18 dzisiaj, wiec przebieg o 14:04 nie wprowadzal zmian. Brak zmian w kodzie i na produkcji.",
+  "artifacts": [
+    {"type": "audit_target", "url": "https://zoo24.pl", "commit_main_audited": "33b7058"}
+  ],
+  "checks": [
+    {"name": "gate activation.json (origin/main 33b7058)", "result": "pass", "detail": "LIVE_SCOPED_OPS_V4, live_scoped, enabled, apply_low_risk_seo_patch true; pause.global=true w pliku to opis polityki pauzy (nie stan) - traktowane jak w poprzednich przebiegach; stan pauzy w panelu /admin nieweryfikowany"},
+    {"name": "limity", "result": "exhausted", "detail": "URL SEO 7d: 5/5; wdrozenia [ops-build]+[ops-seo] dzisiaj: 0/2; cooldown 28d aktywny dla 5 URL"},
+    {"name": "GET /robots.txt", "http": 200, "detail": "Allow /, Disallow /admin i /api/, Sitemap: https://zoo24.pl/sitemap.xml"},
+    {"name": "GET /sitemap.xml", "http": 200, "detail": "52 <loc>, 41 <lastmod>; wszystkie 52 URL zwracaja 200, jeden canonical zgodny ze sciezka, brak noindex, 1 H1, poprawny JSON-LD (parsuje sie), brak zduplikowanych title i description"},
+    {"name": "audyt HTTP produkcji (title/meta/canonical/JSON-LD/H1)", "result": "pass_with_low_findings", "detail": "17 uwag niskiej wagi (dlugosc title/description)"},
+    {"name": "seo-meta-check / smoke-http / preflight:live", "result": "not_run", "detail": "seo-meta-check i smoke-http celuja domyslnie w localhost:3024 (wymagaja dev servera); preflight:live nie uruchamiany bez zmian do wdrozenia - zastapione audytem HTTP produkcji"},
+    {"name": "preview Vercel / npm run check / next build", "result": "not_run", "detail": "brak zmian kodu"}
+  ],
+  "findings": [
+    {"url": "/narzedzia/lista-dla-opiekuna (203), /poradniki/akwarium-objetosc-nominalna-a-rzeczywista (203), /blog/bokser-n75 (199), /blog/samojed-n111 (197), /narzedzia/kalkulator-akwarium (188), /narzedzia (172)", "issue": "meta description ponad ~170 zn. (moze byc ucinany w SERP)", "severity": "low"},
+    {"url": "/blog/kot-brytyjski-n66 (72), /blog/shih-tzu-n62 (71), /blog/doberman-n60 (70), /poradniki/gady-wymagania-gatunku-przed-zakupem-wyposazenia (70), /blog/border-collie-n61, /blog/jamnik-n112, /blog/west-highland-white-terrier-n79, /blog/owczarek-niemiecki-n96, /blog/ragdoll-n116, /blog/jack-russell-terrier-n95, /blog/owczarek-australijski-n102 (66-68)", "issue": "<title> powyzej 65 zn.; wzorzec powtarza sie w nowych artykulach - lepsza przyczyna u zrodla (generator tytulow/sufiks) niz poprawki per URL", "severity": "low"},
+    {"url": "/", "issue": "canonical bez ukosnika koncowego - poprawne, informacyjnie", "severity": "info"},
+    {"url": "/blog/bokser-n75", "issue": "description 199 zn. mimo korekty title 12-07; URL w cooldownie 28d do 2027-01-04", "severity": "low"}
+  ],
+  "external_actions": [],
+  "metrics": [
+    {"name": "organic_sessions", "value": null, "unit": "sessions", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC/GA4 niepodlaczone"},
+    {"name": "gsc_positions_impressions_clicks", "value": null, "unit": null, "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; nie zgadujemy"}
+  ],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Od 2026-12-14 ok. 16:18 (limit 7d zwolni 2 URL): jedna poprawka - skrocenie meta description (lista-dla-opiekuna, kalkulator-akwarium, akwarium-objetosc, samojed-n111) do ok. 160 zn., max 3 URL; pomijac URL w cooldownie 28d.",
+    "Rozwazyc jedna zmiane u zrodla: limit dlugosci title dla artykulow (lib/seo/article-title.ts) tak, by obejmowal tez tytuly 66-72 zn. - jedna zmiana kodu, ale dotyka wielu URL, wiec liczy sie do limitu URL.",
+    "Zadanie build: tryb produkcyjny (base URL) w seo-meta-check/smoke-http."
+  ],
+  "human_decisions_required": []
+}
