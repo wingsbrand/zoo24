@@ -1,0 +1,33 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "social",
+ "mode": "shadow",
+ "policy_version": "activation.json LIVE_SCOPED_OPS_V4 (zadanie w trybie SHADOW; zero zapisów zewnętrznych)",
+ "status": "done_shadow",
+ "reason": "Brak nowych commitów z treścią na main od 11.12 (ostatni: owczarek-australijski-n102) — brak nowych wariantów. Obowiązuje calendar-14d-refresh-2026-12-12.json (wszystkie pozycje draft). p01-07 (FB, 14.12 18:00) wypada dziś, a bramki A2/A3/A4 są nadal otwarte (brak recenzji człowieka, brak licencji grafik, brak ID Meta, pause.global=true) — nie zostanie opublikowany. p01-08 (16.12) wypadnie w tym samym stanie.",
+ "artifacts": [
+  "ops/runtime/work/social/drafts/calendar-14d-refresh-2026-12-12.json (obowiązujący; bez zmian)"
+ ],
+ "checks": [
+  {"name": "utm_valid", "status": "pass", "detail": "bez zmian względem 2026-12-13 (utm_medium=organic_social, campaign=paczka01)"},
+  {"name": "target_live_200", "status": "N/A", "detail": "brak odczytu sieci; poradnik co-ustalic-przed-pierwsza-wizyta-u-groomera: status=needs_review, publishedAt=null"},
+  {"name": "asset_rights", "status": "fail", "detail": "asset-register: licenseType=unknown, demo=true; brak plików grafik dla części pozycji"},
+  {"name": "meta_access", "status": "blocked", "detail": "facebook_page_id/instagram_account_id=null; pause.global=true; can_publish=false"},
+  {"name": "vercel_ops_disabled", "status": "pass", "detail": "vercel.json zawiera \"ops/**\": false"}
+ ],
+ "external_actions": [],
+ "metrics": [
+  {"name": "fb_ig_followers_engagement", "value": null, "unit": null, "source": null, "data_status": "unavailable", "note": "N/A; brak dostępu Meta"}
+ ],
+ "cost": {"value": null, "currency": null, "status": "unknown"},
+ "next_tasks": [
+  "Po decyzji o starcie: przeterminowane p01-07/08 przeplanować od dnia startu",
+  "Grafiki typograficzne + wpis praw w asset-register (A3)",
+  "Odczyt HTTP 200 poradników docelowych przed publikacją"
+ ],
+ "human_decisions_required": [
+  "ID strony FB i konta IG + uprawnienia Meta (D-03/D-11)",
+  "Data startu paczka01 / zdjęcie pauzy globalnej; zatwierdzenie copy i praw do grafik"
+ ]
+}
