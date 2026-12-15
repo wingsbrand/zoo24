@@ -1,0 +1,32 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-build-live-2026-12-15",
+  "role": "zoo24-ops-build",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "no_eligible_backlog_item; no_code_changes_deployed",
+  "summary": "Bramka OK (activation.json: LIVE_SCOPED_OPS_V4, live_scoped, enabled, auto_deploy_low_risk_code=true; dzis 0 z 2 wdrozen). Pozycje 3, 4 i 6 z docs/BACKLOG_V4.md sa juz wdrozone (369ab92, b253fd2, e937c4d, 01fbb38); 1 czeka na CRON_SECRET (wlasciciel), 5 to zadanie SEO. Nie wdrozono zadnej zmiany. Wykonano tylko odczyt wydajnosci produkcji (perf-check, laboratoryjny, nie CrUX).",
+  "artifacts": [
+    { "type": "measurement", "tool": "scripts/perf-check.mjs https://zoo24.pl", "measured_at": "2026-12-15T15:55:38Z", "note": "/ 200, 333 ms total, HTML 159764 B, 8 obrazow (0 bez wymiarow, 0 bez alt); /poradniki 200, 222 ms, HTML 229657 B, 26 obrazow lazy" }
+  ],
+  "checks": [
+    { "name": "limit dzienny wdrozen", "result": "pass", "detail": "0 commitow [ops-build]/[ops-seo] dzis na origin/main (23dea22 z 2026-12-14 jest wczorajszy)" },
+    { "name": "perf-check prod", "result": "pass", "detail": "/ 200, /poradniki 200; pomiar z jednej maszyny, bez PSI/CrUX" },
+    { "name": "npm run check / next build", "result": "not_run", "detail": "brak zmian kodu" }
+  ],
+  "external_actions": [],
+  "metrics": [
+    { "name": "html_bytes_home", "value": 159764, "unit": "bytes", "source": "perf-check lab", "data_status": "measured", "note": "pomiar laboratoryjny, nie CrUX" }
+  ],
+  "cost": { "value": null, "currency": null, "status": "unknown" },
+  "next_tasks": [
+    "Obserwacja: strony publiczne zwracaja Cache-Control: private, no-cache, no-store (renderowanie dynamiczne). Ewentualna zmiana cache to ryzyko wieksze niz 'male' (wplyw na swiezosc tresci, vercel.json zakazany dla build) - do decyzji produktu/architekta.",
+    "Naprawic next build w worktree (npm ci zamiast junction albo turbopack.root) - poza zakresem build"
+  ],
+  "human_decisions_required": [
+    "D-10: ustawic CRON_SECRET w Vercel (blokuje pozycje 1)",
+    "Wskazac kolejne priorytety dla zoo24-ops-build - backlog malego ryzyka wyczerpany",
+    "Czy dopuscic cache (ISR/s-maxage) na stronach publicznych? Obecnie no-store"
+  ]
+}
