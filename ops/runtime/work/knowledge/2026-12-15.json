@@ -1,0 +1,46 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "Odświeżenie kart chihuahua-n99 (najstarsze, z 24.11): 8 kart FCI 218 + 1 karta członkostwa ZKwP potwierdzone; claims 8–10 (RSPCA) i 12 (ZKwP) niezweryfikowane — domeny zablokowane.",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-15.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "3 źródła FCI (<=10)"
+  },
+  {
+   "name": "source_hash_unchanged",
+   "status": "pass",
+   "detail": "PDF 218 hash identyczny z 24.11"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności: claims 0–7 i 11 zgodne ze źródłem. Karty candidate, bez human review; licencja cytowania FCI nadal unknown."
+ ],
+ "next_tasks": [
+  "Odświeżenie kolejnych kart listopadowych: jack-russell, jamnik, shiba, shih-tzu, westie, basenji, koty (valid_until 2027-05).",
+  "Po odblokowaniu domen: RKC/RSPCA/ZKwP."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na royalkennelclub.com, rspca.org.uk, cfa.org, pdsa.org.uk, zkwp.pl, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}
