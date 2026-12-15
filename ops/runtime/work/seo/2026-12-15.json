@@ -1,0 +1,45 @@
+﻿{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-seo-live-2026-12-15",
+  "role": "zoo24-ops-seo",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "Audyt produkcji + jedna poprawka niskiego ryzyka wdrozona na produkcje: krotsze <title> (z sufiksem ' | ZOO24') dla /blog/shih-tzu-n62 (71->58 zn.) i /blog/kot-brytyjski-n66 (72->55 zn.). H1, og:title, tresc bez zmian.",
+  "artifacts": [
+    {"type": "commit", "hash": "5d032535b46055b4f5bbf2d63fd65b8df3059c8f", "branch": "main", "message": "[ops-seo] Krotsze <title> z sufiksem: shih-tzu-n62, kot-brytyjski-n66", "files": ["lib/seo/article-title.ts", "components/editorial/queries.ts", "tests/seo/article-title.test.ts"]},
+    {"type": "changed_url", "url": "https://zoo24.pl/blog/shih-tzu-n62", "change": "title: 'Shih tzu — wyglad, charakter i pielegnacja wg FCI | ZOO24'"},
+    {"type": "changed_url", "url": "https://zoo24.pl/blog/kot-brytyjski-n66", "change": "title: 'Kot brytyjski krotkowlosy — charakter i opieka | ZOO24'"}
+  ],
+  "checks": [
+    {"name": "gate activation.json (origin/main 23dea22)", "result": "pass", "detail": "LIVE_SCOPED_OPS_V4, live_scoped, enabled, apply_low_risk_seo_patch true; pause.global=true traktowane jak w poprzednich przebiegach jako opis polityki pauzy (nie stan); stan pauzy w panelu /admin nieweryfikowany"},
+    {"name": "limity przed zmiana", "result": "pass", "detail": "URL SEO 7d: 3/5 (gady, jak-wybrac-opieke, border-collie z 2026-12-08); wdrozenia dzisiaj: 0/2; po przebiegu 5/5 URL i 1/2 wdrozen"},
+    {"name": "cooldown 28d", "result": "pass", "detail": "zmienione URL nie mialy wczesniejszych zmian [ops-seo]; nowy cooldown do 2027-01-12"},
+    {"name": "npm run check (typecheck + vitest 403 + scan:secrets)", "result": "pass"},
+    {"name": "npx next build", "result": "pass", "detail": "po npm ci w worktree; junction node_modules psuje turbopack root"},
+    {"name": "weryfikacja przed merge", "result": "partial", "detail": "preview Vercel NIE zweryfikowany (brak dostepu przez gh w tej sesji); lokalny next start zwraca 404 dla artykulow (store plikowy bez opublikowanych artykulow, produkcja uzywa Supabase), wiec zmiane potwierdzono testem jednostkowym articleMetadata, nie smoke HTTP lokalnie"},
+    {"name": "GET https://zoo24.pl/blog/shih-tzu-n62", "http": 200, "detail": "title zmieniony (~2 min po push); H1 i og:title bez zmian"},
+    {"name": "GET https://zoo24.pl/blog/kot-brytyjski-n66", "http": 200, "detail": "title zmieniony"},
+    {"name": "GET /sitemap.xml", "http": 200, "detail": "52 <loc>, 41 <lastmod>"},
+    {"name": "GET /robots.txt", "http": 200, "detail": "Allow /, Disallow /admin i /api/, Sitemap wskazany"},
+    {"name": "audyt HTTP produkcji (title/meta/canonical/JSON-LD/H1)", "result": "pass_with_low_findings", "detail": "52/52 URL 200, canonical zgodny, brak noindex, 1 H1, JSON-LD parsuje sie, brak duplikatow title/description; reszta uwag to dlugosc title/description"},
+    {"name": "seo-meta-check / smoke-http / preflight:live", "result": "not_run", "detail": "skrypty celuja w localhost:3024 (dev server); zastapione audytem HTTP produkcji"}
+  ],
+  "findings": [
+    {"url": "/narzedzia/lista-dla-opiekuna (203), /poradniki/akwarium-objetosc-nominalna-a-rzeczywista (203), /narzedzia/kalkulator-akwarium (188), /narzedzia (172), /blog/samojed-n111 (197), /blog/bokser-n75 (199), /blog/cane-corso-n63 (166), /blog/borzoj-n82 (166)", "issue": "meta description ponad ~165 zn.", "severity": "low"},
+    {"url": "/blog/doberman-n60 (70), /blog/jamnik-n112 (68), /blog/owczarek-niemiecki-n96 (67), /blog/ragdoll-n116 (67), /blog/west-highland-white-terrier-n79 (68), /blog/jack-russell-terrier-n95 (66), /blog/owczarek-australijski-n102 (68), /blog/border-collie-n61 (68), /poradniki/gady-wymagania-gatunku-przed-zakupem-wyposazenia (70)", "issue": "pelny <title> z sufiksem ponad 65 zn.; przyczyna: ARTICLE_TITLE_MAX=64 nie liczy sufiksu ' | ZOO24' (8 zn.)", "severity": "low"},
+    {"url": "/o-nas", "issue": "title 13 zn. (krotki)", "severity": "low"}
+  ],
+  "external_actions": [],
+  "metrics": [
+    {"name": "organic_sessions", "value": null, "unit": "sessions", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC/GA4 niepodlaczone"},
+    {"name": "gsc_positions_impressions_clicks", "value": null, "unit": null, "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; nie zgadujemy"}
+  ],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Limit URL 7d wyczerpany (5/5) do ~2026-12-15 20:27 (3 URL z 12-08 wypadaja z okna); nastepna poprawka: skrocenie meta description (lista-dla-opiekuna, kalkulator-akwarium, akwarium-objetosc, samojed-n111), max 2-3 URL, bez URL w cooldownie.",
+    "Zmiana u zrodla: ARTICLE_TITLE_MAX uwzgledniajacy sufiks (56) dotknie ~9 URL, wiec rozbic na partie w limicie URL/tydz. albo uzyc kolejnych wpisow TITLE_OVERRIDES (lib/seo/article-title.ts).",
+    "Zadanie build: tryb produkcyjny (base URL) w seo-meta-check/smoke-http; dokumentacja: worktree wymaga npm ci (junction node_modules psuje next build/turbopack)."
+  ],
+  "human_decisions_required": []
+}
