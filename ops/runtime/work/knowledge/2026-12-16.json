@@ -1,0 +1,47 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "Odświeżenie kart jack-russell-terrier-n95: 10 z 13 twierdzeń (0–8, 12) potwierdzonych w FCI (standard 345, nomenklatura, członkowie PL); claims 9–11 (RSPCA) niezweryfikowane — domena zablokowana (403).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-16.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "3 źródła FCI (<=10); 3 próby RSPCA odrzucone 403"
+  },
+  {
+   "name": "source_hash_unchanged",
+   "status": "pass",
+   "detail": "PDF 345 hash identyczny z 24.11 (189825f2…)"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności merytorycznych. Drobna różnica terminologiczna: nomenklatura FCI 'Great Britain' vs standard 'England' (artykuł zgodny ze standardem).",
+  "Karty candidate, bez human review; licencja cytowania FCI nadal unknown. Artykuł w kategorii nieobjętej wyłączeniem AI-editor, ale to nadal tylko odczyt agenta."
+ ],
+ "next_tasks": [
+  "Odświeżenie kolejnych kart listopadowych: jamnik, shiba, shih-tzu, westie, basenji, koty (valid_until 2027-05).",
+  "Po odblokowaniu domen: RKC/RSPCA/ZKwP."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na royalkennelclub.com, rspca.org.uk, cfa.org, pdsa.org.uk, zkwp.pl, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}
