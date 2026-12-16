@@ -23,3 +23,31 @@ describe("seoTitle", () => {
     expect(t[r.length]).toBe(" ");
   });
 });
+
+import { articleSeoTitle, TITLE_OVERRIDES, TITLE_SUFFIX_LEN } from "@/lib/seo/article-title";
+
+describe("articleSeoTitle", () => {
+  it("używa jawnych wariantów, a pełny <title> z sufiksem mieści się w 65 znakach", () => {
+    for (const [slug, t] of Object.entries(TITLE_OVERRIDES)) {
+      expect(articleSeoTitle(slug, "dowolny")).toBe(t);
+      expect(t.length + TITLE_SUFFIX_LEN).toBeLessThanOrEqual(65);
+    }
+  });
+  it("dla innych slugów działa jak seoTitle", () => {
+    const t = "Bokser — pies o charakterze towarzysza i stróża: wzorzec, wymagania i pytania do hodowcy";
+    expect(articleSeoTitle("bokser-n75", t)).toBe(seoTitle(t));
+  });
+});
+
+import { articleMetadata } from "@/components/editorial/queries";
+import type { Article } from "@/lib/types";
+
+describe("articleMetadata <title>", () => {
+  it("stosuje krótszy wariant <title>, a OpenGraph zachowuje pełny tytuł", () => {
+    const full = "Shih tzu — wygląd, charakter i pielęgnacja według standardu FCI";
+    const a = { slug: "shih-tzu-n62", title: full, summary: "Opis.", basePath: "/blog", status: "published" } as unknown as Article;
+    const m = articleMetadata(a);
+    expect(m.title).toBe(TITLE_OVERRIDES["shih-tzu-n62"]);
+    expect((m.openGraph as { title?: string }).title).toBe(full);
+  });
+});
