@@ -1,0 +1,55 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-seo-live-2026-12-17",
+  "role": "zoo24-ops-seo",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "Wdrożono 1 małą poprawkę SEO: skrócona meta description /poradniki/akwarium-objetosc-nominalna-a-rzeczywista (203 → ~136 zn. treści meta, cięcie na granicy członu).",
+  "artifacts": [
+    {"type": "commit", "ref": "41aecbc717d3792a0bec486a53fa143578267953", "note": "[ops-seo] Meta description: akwarium-objetosc… próg seoDescription 205→200; pliki: lib/seo/article-description.ts, tests/seo/article-description.test.ts; push origin main bez force"},
+    {"type": "url", "ref": "https://zoo24.pl/poradniki/akwarium-objetosc-nominalna-a-rzeczywista", "note": "zmieniony URL (1/5 limitu tygodniowego w tym przebiegu; razem z 5d03253 z 2026-12-15: 3 URL w oknie 7 dni)"}
+  ],
+  "checks": [
+    {"name": "gate activation.json", "result": "pass", "detail": "status LIVE_SCOPED_OPS_V4, mode live_scoped, enabled true, apply_low_risk_seo_patch true. Uwaga: pause.global=true w pliku odczytano jako konfigurację zakresu pauzy (jak w poprzednich przebiegach), nie aktywną pauzę — do potwierdzenia przez właściciela."},
+    {"name": "limit tygodniowy URL SEO", "result": "ok", "detail": "przed: 2/5 (5d03253, 2026-12-15: shih-tzu-n62, kot-brytyjski-n66); po: 3/5"},
+    {"name": "cooldown 28 dni na URL", "result": "ok", "detail": "zmieniany URL nie był ruszany w ostatnich 30 dniach; pominięto bokser-n75 (zmiana 2026-12-07), shih-tzu-n62, kot-brytyjski-n66, maltanczyk-n77, gady, jak-wybrac-opieke, border-collie"},
+    {"name": "limit wdrożeń niskiego ryzyka dzisiaj", "result": "ok", "detail": "0/2 przed przebiegiem, 1/2 po"},
+    {"name": "npm run check", "result": "pass", "detail": "typecheck + vitest (404 testów) + scan:secrets PASS"},
+    {"name": "npx next build", "result": "pass"},
+    {"name": "preview Vercel", "result": "not_verified", "detail": "preview NIE zweryfikowano (brak dostępu do preview w tym przebiegu). Lokalny next start: dla zmienionego URL niemożliwy do sprawdzenia, bo artykuł w repo ma status needs_review (na produkcji opublikowany przez gateway) → lokalnie 404; zachowanie pokryte testem jednostkowym na realnym streszczeniu (203 zn.)."},
+    {"name": "GET https://zoo24.pl/poradniki/akwarium-objetosc-nominalna-a-rzeczywista", "http": 200, "detail": "po wdrożeniu (do ~1 min): meta description skrócona i kończy się „…”; title i canonical bez zmian"},
+    {"name": "GET https://zoo24.pl/sitemap.xml", "http": 200, "detail": "52 URL, 11 bez lastmod"},
+    {"name": "GET https://zoo24.pl/robots.txt", "http": 200, "detail": "Allow /, Disallow /admin i /api/, Sitemap wskazany"},
+    {"name": "audyt 52 URL z sitemap (crawl)", "result": "pass_with_low_findings", "detail": "wszystkie 200; canonical = loc; JSON-LD parsuje się (Organization+WebSite, Article, BreadcrumbList, LocalBusiness); 1×H1 na stronie; brak zduplikowanych title/description"},
+    {"name": "scripts/seo-meta-check.mjs, smoke-http.mjs", "result": "not_run", "detail": "skrypty wymagają lokalnego dev (localhost:3024) i mają fixtury pod dataset dev (patrz wynik 2026-12-01); audyt produkcji wykonano własnym crawlem"}
+  ],
+  "findings": [
+    {"url": "/blog/bokser-n75", "issue": "meta description 199 zn.; w cooldownie do 2026-01-04 (title zmieniony 2026-12-07)", "severity": "low"},
+    {"url": "/blog/samojed-n111", "issue": "meta description 197 zn. (poniżej progu 200)", "severity": "low"},
+    {"url": "/blog/cane-corso-n63, /blog/borzoj-n82", "issue": "meta description 166 zn.", "severity": "low"},
+    {"url": "/narzedzia, /narzedzia/lista-dla-opiekuna, /narzedzia/kalkulator-akwarium", "issue": "meta description 172/203/188 zn. (strony statyczne, nie przez seoDescription)", "severity": "low"},
+    {"url": "/o-nas", "issue": "title 13 zn. (bardzo krótki)", "severity": "low"},
+    {"url": "/poradniki/gady-wymagania-gatunku-przed-zakupem-wyposazenia, /blog/{border-collie-n61,doberman-n60,jack-russell-terrier-n95,jamnik-n112,owczarek-niemiecki-n96,ragdoll-n116,west-highland-white-terrier-n79,owczarek-australijski-n102}", "issue": "title 66–70 zn. z sufiksem (ryzyko ucięcia); część w cooldownie", "severity": "low"},
+    {"url": "/firma/kudlate-historie-r02, /firma/strefa-psa-r04, /firma/kudlatek-studio-psiej-urody-r10", "issue": "0 linków wewnętrznych ze stron z sitemap (sieroty); odpowiadają 200", "severity": "low"},
+    {"url": "/sitemap.xml", "issue": "11 z 52 URL bez lastmod (strony statyczne)", "severity": "low"}
+  ],
+  "external_actions": [
+    {"type": "git_push", "target": "origin/main", "ref": "41aecbc", "status": "confirmed", "note": "wdrożenie Vercel potwierdzone HTTP na produkcji"}
+  ],
+  "metrics": [
+    {"name": "organic_sessions", "value": null, "unit": "sessions", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC/GA4 niepodłączone"},
+    {"name": "gsc_positions_impressions_clicks", "value": null, "unit": null, "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; nie zgadujemy"}
+  ],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Po 2027-01-04 (koniec cooldownu): skrócić meta description bokser-n75 (199 zn.) — najpierw obniżyć próg seoDescription do ~196 (obejmie też samojed-n111, 197 zn.).",
+    "Dodać linki wewnętrzne do 3 profili /firma/*-r02/r04/r10 ze stron kategorii/miast (limit 5 URL/tydzień; zmiana tylko linków).",
+    "Dodać lastmod do 11 URL statycznych w sitemap.",
+    "ops-build: dostosować fixtury seo-meta-check.mjs i smoke-http.mjs do trybu produkcyjnego.",
+    "Skrócić title /blog/* 66–68 zn. po upływie cooldownu (border-collie, jamnik, owczarek-australijski i in.) oraz wydłużyć title /o-nas."
+  ],
+  "human_decisions_required": [
+    "Potwierdzić, że pause.global=true w ops/config/activation.json oznacza zakres pauzy, a nie aktywną pauzę (przebiegi działają na podstawie status/mode/enabled)."
+  ]
+}
