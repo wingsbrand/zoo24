@@ -5,7 +5,7 @@ import { getStore } from "@/lib/store/file-store";
 import { articleHref } from "@/lib/content/editorial";
 import { topicForArticle } from "@/lib/content/topics";
 import { articleDates, publicAuthor } from "@/lib/content/presentation";
-import { seoTitle } from "@/lib/seo/article-title";
+import { articleSeoTitle } from "@/lib/seo/article-title";
 import { seoDescription } from "@/lib/seo/article-description";
 
 export type ArticleBase = "/poradniki" | "/blog";
@@ -24,7 +24,7 @@ export function articleMetadata(a: Article): Metadata {
   const topic = topicForArticle(a);
   const d = articleDates(a);
   return {
-    title: seoTitle(a.title),
+    title: articleSeoTitle(a.slug, a.title),
     description: seoDescription(a.summary),
     alternates: { canonical: url },
     openGraph: {

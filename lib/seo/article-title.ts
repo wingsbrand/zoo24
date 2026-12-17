@@ -16,3 +16,16 @@ export function seoTitle(title: string, max: number = ARTICLE_TITLE_MAX): string
   const at = cut.lastIndexOf(" ");
   return cut.slice(0, at > 20 ? at : max).replace(/[\s,;:—-]+$/, "");
 }
+
+// Pełny <title> = tytuł + " | ZOO24" (8 zn.). Domyślny budżet (64) nie liczy sufiksu, więc część tytułów
+// przekracza ~65 zn. w SERP. Zmiany wprowadzamy partiami (limit URL/tydz. polityki SEO), dlatego
+// jawne, krótsze warianty <title> dla wskazanych slugów; H1, Open Graph i treść zostają bez zmian.
+export const TITLE_SUFFIX_LEN = 8;
+export const TITLE_OVERRIDES: Readonly<Record<string, string>> = {
+  "shih-tzu-n62": "Shih tzu — wygląd, charakter i pielęgnacja wg FCI",
+  "kot-brytyjski-n66": "Kot brytyjski krótkowłosy — charakter i opieka",
+};
+
+export function articleSeoTitle(slug: string, title: string): string {
+  return TITLE_OVERRIDES[slug] ?? seoTitle(title);
+}
