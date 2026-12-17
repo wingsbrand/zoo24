@@ -1,0 +1,48 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "Odświeżenie kart jamnik-n112: 10 twierdzeń z FCI 148 potwierdzonych (hash PDF bez zmian); twierdzenia RSPCA niezweryfikowane — domena zablokowana (403).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-17.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "1 źródło FCI (<=10); 1 próba RSPCA odrzucona 403"
+  },
+  {
+   "name": "source_hash_unchanged",
+   "status": "pass",
+   "detail": "PDF 148 sha256 6a97ac87… identyczny z 25.11"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności merytorycznych z FCI 148.",
+  "Nowa karta ev-148-010 (agresja/nadmierna lękliwość = wada dyskwalifikująca) — dotąd bez karty.",
+  "Brak kart dla twierdzeń RSPCA (ruch, szkolenie, socjalizacja 3–14 tyg.) — niezweryfikowane. Karty candidate, bez human review; licencja FCI unknown."
+ ],
+ "next_tasks": [
+  "Odświeżenie kolejnych kart listopadowych: shiba-inu, shih-tzu, westie, basenji, kot-bengalski, maine-coon, ragdoll.",
+  "Po odblokowaniu domen: RSPCA/RKC/ZKwP."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na rspca.org.uk, royalkennelclub.com, cfa.org, pdsa.org.uk, zkwp.pl, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}
