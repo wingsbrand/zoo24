@@ -25,7 +25,7 @@
     {"name": "scripts/seo-meta-check.mjs, smoke-http.mjs", "result": "not_run", "detail": "skrypty wymagają lokalnego dev (localhost:3024) i mają fixtury pod dataset dev (patrz wynik 2026-12-01); audyt produkcji wykonano własnym crawlem"}
   ],
   "findings": [
-    {"url": "/blog/bokser-n75", "issue": "meta description 199 zn.; w cooldownie do 2026-01-04 (title zmieniony 2026-12-07)", "severity": "low"},
+    {"url": "/blog/bokser-n75", "issue": "meta description 199 zn.; w cooldownie do 2027-01-04 (title zmieniony 2026-12-07)", "severity": "low"},
     {"url": "/blog/samojed-n111", "issue": "meta description 197 zn. (poniżej progu 200)", "severity": "low"},
     {"url": "/blog/cane-corso-n63, /blog/borzoj-n82", "issue": "meta description 166 zn.", "severity": "low"},
     {"url": "/narzedzia, /narzedzia/lista-dla-opiekuna, /narzedzia/kalkulator-akwarium", "issue": "meta description 172/203/188 zn. (strony statyczne, nie przez seoDescription)", "severity": "low"},
