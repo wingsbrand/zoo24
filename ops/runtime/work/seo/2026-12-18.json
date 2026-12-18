@@ -1,0 +1,40 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "zoo24-ops-seo-live-2026-12-18",
+  "role": "zoo24-ops-seo",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "applied_low_risk_seo_patch",
+  "artifacts": [
+    {"type": "commit", "ref": "1f0787f", "branch": "main", "note": "[ops-seo] <title> golden-retriever-n80 (70->59 zn.), meta description /narzedzia/lista-dla-opiekuna (203->156 zn.)"},
+    {"type": "url", "ref": "https://zoo24.pl/blog/golden-retriever-n80", "note": "title: Golden retriever — wzorzec FCI i pytania do hodowcy | ZOO24; og:title pełny, bez zmian"},
+    {"type": "url", "ref": "https://zoo24.pl/narzedzia/lista-dla-opiekuna", "note": "description 156 zn."}
+  ],
+  "checks": [
+    {"name": "gate activation.json", "result": "pass", "detail": "LIVE_SCOPED_OPS_V4 / live_scoped / enabled / apply_low_risk_seo_patch=true"},
+    {"name": "limity", "result": "pass", "detail": "URL zmienione w 7 dni: 3 przed + 2 teraz = 5/5; wdrożenia dziś: 1/2; cooldown 28 dni: brak kolizji"},
+    {"name": "npm run check", "result": "pass", "detail": "typecheck, 406 testów (41 plików), scan:secrets PASS"},
+    {"name": "npx next build", "result": "pass"},
+    {"name": "lokalny next start + smoke-http", "result": "pass", "detail": "preview Vercel NIE zweryfikowano (brak dostępu GitHub connector); /blog/golden-retriever-n80 lokalnie 404 (needs_review w repo, produkcja publikuje po publishAfter) — pokryte testem jednostkowym"},
+    {"name": "prod GET /blog/golden-retriever-n80", "result": "pass", "http": 200},
+    {"name": "prod GET /narzedzia/lista-dla-opiekuna", "result": "pass", "http": 200},
+    {"name": "prod GET /sitemap.xml", "result": "pass", "http": 200, "detail": "53 URL, 42 z lastmod"},
+    {"name": "prod GET /robots.txt", "result": "pass", "http": 200},
+    {"name": "audyt 53 URL z sitemap", "result": "pass", "detail": "wszystkie 200, canonical i JSON-LD poprawne, 1 H1, brak duplikatów title/description, brak noindex"}
+  ],
+  "external_actions": [
+    {"type": "git_push", "target": "origin/main", "ref": "1f0787f"}
+  ],
+  "metrics": [
+    {"name": "organic_sessions", "value": null, "unit": "sessions", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC/GA4 niepodłączone"},
+    {"name": "avg_position", "value": null, "unit": "position", "source": null, "period_start": null, "period_end": null, "data_status": "unavailable", "note": "N/A; GSC niepodłączone"}
+  ],
+  "cost": {"value": null, "currency": null, "status": "unknown"},
+  "next_tasks": [
+    "Title 70 zn. z sufiksem: doberman-n60, poradniki/gady-wymagania-gatunku-przed-zakupem-wyposazenia — po resecie limitu tygodniowego (od 2026-12-22)",
+    "Meta description: bokser-n75 (199 zn.) po cooldownie od 2027-01-04; samojed-n111 (197 zn.) wymaga obniżenia progu ARTICLE_DESCRIPTION_TRIM_ABOVE razem z bokserem",
+    "Title 66-68 zn.: border-collie-n61, jack-russell-terrier-n95, jamnik-n112, owczarek-niemiecki-n96, ragdoll-n116, west-highland-white-terrier-n79, owczarek-australijski-n102"
+  ],
+  "human_decisions_required": []
+}
