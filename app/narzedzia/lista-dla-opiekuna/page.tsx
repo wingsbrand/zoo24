@@ -5,7 +5,7 @@ import { CaretakerSheetTool } from "@/components/tools/caretaker-sheet";
 
 export const metadata: Metadata = {
   title: "Lista informacji dla opiekuna zwierzęcia podczas wyjazdu",
-  description: "Przygotuj listę dla osoby, która zaopiekuje się Twoim zwierzęciem: karmienie, leki z zaleceń lekarza weterynarii, zwyczaje, kontakty i plan dnia. Druk, PDF lub plik tekstowy. Dane zostają w przeglądarce.",
+  description: "Przygotuj listę dla opiekuna zwierzęcia na czas wyjazdu: karmienie, leki z zaleceń weterynarza, zwyczaje, kontakty i plan dnia. Druk, PDF lub plik tekstowy.",
   alternates: { canonical: "/narzedzia/lista-dla-opiekuna" },
 };
 

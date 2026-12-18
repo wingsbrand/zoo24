@@ -24,6 +24,7 @@ export const TITLE_SUFFIX_LEN = 8;
 export const TITLE_OVERRIDES: Readonly<Record<string, string>> = {
   "shih-tzu-n62": "Shih tzu — wygląd, charakter i pielęgnacja wg FCI",
   "kot-brytyjski-n66": "Kot brytyjski krótkowłosy — charakter i opieka",
+  "golden-retriever-n80": "Golden retriever — wzorzec FCI i pytania do hodowcy",
 };
 
 export function articleSeoTitle(slug: string, title: string): string {
