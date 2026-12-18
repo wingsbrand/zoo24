@@ -1,0 +1,29 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "content-live-2026-12-18",
+  "role": "zoo24-ops-content",
+  "mode": "live_scoped",
+  "policy_version": "LIVE_SCOPED_OPS_V4",
+  "status": "completed",
+  "reason": "artykul_zatwierdzony_oczekuje_na_cron_publikacji",
+  "artifacts": [
+    { "type": "article", "url": "https://zoo24.pl/blog/sznaucer-n114", "path": "content/blog/sznaucer-n114.json", "commit": "514a036", "content_hash": "4d5d36243125c19328263334c4d95c3a6908f5c6d9bf4a7d3866ac80a92eb863", "state": "needs_review + editorialDecision approved (AI), publikacja przez cron /api/ops/publish; 404 tuż po pushu (18.12 ok. 09:50) = oczekuje na cron" }
+  ],
+  "checks": [
+    { "name": "gate_activation", "result": "ok", "note": "LIVE_SCOPED_OPS_V4, live_scoped, enabled=true; pause.global to ustawienie zakresu, zignorowane" },
+    { "name": "limit_new_articles_per_week", "result": "ok", "note": "2 w ostatnich 7 dniach + 1 = 3 z 4" },
+    { "name": "independent_ai_review", "result": "ok_after_fixes", "note": "FCI nr 182 (PDF + nomenklatura), ZKwP systematyka, FCI PL, RSPCA x4 odczytane. Subagent: fakty rasy SUPPORTED; poprawiono zdanie błędnie przypisane (hodowla/temperament), tytuł doprecyzowany do sznaucera średniego, RSPCA oznaczone jako brytyjskie, złagodzony próg 4 godzin, usunięte domysły o pielęgnacji szaty i rejestracji hodowli, dodano 4 claimy. Pominięto zdrowie; zdanie wzorca o odporności na choroby celowo pominięte." },
+    { "name": "tsc", "result": "pass" },
+    { "name": "vitest", "result": "pass", "note": "406/406 po rebase" }
+  ],
+  "external_actions": [
+    { "action": "git push origin HEAD:main", "result": "done", "note": "wdrożenie produkcyjne (1 retry: pull --rebase); dodatkowo 1 linia w lib/content/topics.ts (wymagana testem)" }
+  ],
+  "metrics": [],
+  "cost": { "value": null, "currency": null, "status": "unknown" },
+  "next_tasks": [
+    "Sprawdzić https://zoo24.pl/blog/sznaucer-n114 po przebiegu crona (oczekiwane 200); wcześniej golden-retriever-n80 też",
+    "Kolejne rasy: polski-owczarek-nizinny-n84, rottweiler-n103, akita-n105, dog-niemiecki-n101 (unikać brachycefalicznych i cavaliera/buldoga — wątki zdrowotne)"
+  ],
+  "human_decisions_required": []
+}
