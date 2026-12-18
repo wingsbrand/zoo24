@@ -1,0 +1,48 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "Odświeżenie kart shiba-inu--n100: 8 twierdzeń z FCI 257 potwierdzonych (hash PDF bez zmian), dodano 2 nowe karty; twierdzenia RSPCA niezweryfikowane (domena zablokowana).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-18.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "1 źródło FCI 257 (<=10)"
+  },
+  {
+   "name": "source_hash_unchanged",
+   "status": "pass",
+   "detail": "sha256 194dd805… identyczny z 25.11"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności merytorycznych z FCI 257.",
+  "Nowe karty: ev-257-009 (agresja/nadmierna lękliwość = dyskwalifikacja), ev-257-010 (oczy).",
+  "Twierdzenia RSPCA (ruch, szkolenie, socjalizacja) bez kart. Karty candidate, bez human review; licencja FCI unknown."
+ ],
+ "next_tasks": [
+  "Odświeżenie kart: shih-tzu, westie, basenji, kot-bengalski, maine-coon, ragdoll.",
+  "Po odblokowaniu domen: RSPCA/RKC/ZKwP."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na rspca.org.uk, royalkennelclub.com, cfa.org, pdsa.org.uk, zkwp.pl, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}
