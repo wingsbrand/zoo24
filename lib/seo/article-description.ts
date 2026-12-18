@@ -6,7 +6,7 @@
 // ARTICLE_DESCRIPTION_TRIM_ABOVE. Próg obniżać stopniowo w kolejnych przebiegach, z poszanowaniem
 // cooldownu 28 dni na URL.
 export const ARTICLE_DESCRIPTION_MAX = 160;
-export const ARTICLE_DESCRIPTION_TRIM_ABOVE = 205;
+export const ARTICLE_DESCRIPTION_TRIM_ABOVE = 200;
 const MIN_CUT = 90;
 
 export function seoDescription(
