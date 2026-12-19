@@ -1,0 +1,49 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "Nowe karty dla golden-retriever-n80: 12 twierdzeń z FCI (standard 111, nomenklatura, członkowie PL) potwierdzonych; 4 twierdzeń RSPCA niezweryfikowanych (domena zablokowana).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-19.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "3 źródła FCI (<=10)"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  },
+  {
+   "name": "rspca_access",
+   "status": "fail",
+   "detail": "403 z proxy sesji"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności merytorycznych z FCI 111.",
+  "Karty candidate, bez human review; licencja FCI unknown.",
+  "Dotąd brakowało kart dla golden-retriever; sznaucer-n114 (nowy w main) nadal bez kart."
+ ],
+ "next_tasks": [
+  "Karty dla sznaucer-n114 (FCI).",
+  "Odświeżenie kart: shih-tzu, westie, basenji, kot-bengalski, maine-coon, ragdoll.",
+  "Po odblokowaniu domen: RSPCA/RKC/ZKwP."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na rspca.org.uk, royalkennelclub.com, cfa.org, pdsa.org.uk, zkwp.pl, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}
