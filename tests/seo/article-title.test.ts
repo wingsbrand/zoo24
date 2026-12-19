@@ -51,3 +51,19 @@ describe("articleMetadata <title>", () => {
     expect((m.openGraph as { title?: string }).title).toBe(full);
   });
 });
+
+describe("golden-retriever-n80 <title>", () => {
+  it("ma jawny, krótszy wariant mieszczący się w 65 znakach z sufiksem", () => {
+    const t = articleSeoTitle("golden-retriever-n80", "Golden retriever — wzorzec FCI, charakter i pytania do hodowcy");
+    expect(t).toBe("Golden retriever — wzorzec FCI i pytania do hodowcy");
+    expect(t.length + TITLE_SUFFIX_LEN).toBeLessThanOrEqual(65);
+  });
+});
+
+describe("metadata /narzedzia/lista-dla-opiekuna", () => {
+  it("opis nie przekracza 160 znaków", async () => {
+    const { metadata } = await import("@/app/narzedzia/lista-dla-opiekuna/page");
+    expect(String(metadata.description).length).toBeLessThanOrEqual(160);
+    expect(String(metadata.description).length).toBeGreaterThanOrEqual(70);
+  });
+});
