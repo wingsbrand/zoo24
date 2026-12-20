@@ -1,0 +1,49 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "Karty dla sznaucer-n114: 13 z 25 twierdzeń potwierdzonych w FCI (standard 182, nomenklatura, członkowie PL); 12 niezweryfikowanych (ZKwP 1, RSPCA 11 — domeny zablokowane).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-20.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "3 źródła FCI (<=10)"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  },
+  {
+   "name": "zkwp_rspca_access",
+   "status": "fail",
+   "detail": "403 z proxy sesji (www.zkwp.pl; rspca.org.uk blokowane od 05.12)"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności merytorycznych z FCI 182 w twierdzeniach 0–11 i 13.",
+  "Akapit temperamentu we wzorcu zawiera zdanie o odporności na pogodę i choroby — artykuł celowo je pomija (OK).",
+  "Karty candidate, bez human review; licencja FCI unknown.",
+  "Anomalia: ops/config/activation.json na main ma status LIVE_SCOPED_OPS_V4, a zadanie działa w trybie SHADOW — przebieg zgodnie z poleceniem zadania (zero zapisów zewnętrznych)."
+ ],
+ "next_tasks": [
+  "Pokrycie kart: wszystkie 26 artykułów mają teraz karty; odświeżenie najstarszych (shih-tzu, westie, basenji, kot-bengalski, maine-coon, ragdoll, corgi, bokser, ... wg daty).",
+  "Po odblokowaniu domen: RSPCA/ZKwP/RKC/CFA — weryfikacja twierdzeń 12, 14–24 sznaucera i RSPCA w pozostałych artykułach."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na rspca.org.uk, zkwp.pl, royalkennelclub.com, cfa.org, pdsa.org.uk, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}
