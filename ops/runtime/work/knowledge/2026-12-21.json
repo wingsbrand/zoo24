@@ -1,0 +1,54 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "Odświeżone karty dla west-highland-white-terrier-n79 (wersja 30.11): 8 twierdzeń potwierdzonych w FCI (standard 85, nomenklatura, członkowie PL), 3 (RSPCA) niezweryfikowane — domena zablokowana.",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-21.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "3 źródła FCI (<=10) + RSPCA (nieudane)"
+  },
+  {
+   "name": "pdf_hash_unchanged",
+   "status": "pass",
+   "detail": "sha256 PDF FCI 85 = 0e2e64dc… jak 25.11"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  },
+  {
+   "name": "rspca_access",
+   "status": "fail",
+   "detail": "ENOTFOUND www.rspca.org.uk (poza siecią sesji)"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności z FCI 85 w twierdzeniach 0–6, 10; poprawka 'kupirować' zgodna ze standardem.",
+  "Twierdzenie o dyskwalifikacji agresji/lękliwości jest w treści, ale nie w claims[] — rekomendacja dodania.",
+  "Karty candidate, bez human review; licencja FCI unknown.",
+  "Anomalia: activation.json na main = LIVE_SCOPED_OPS_V4, zadanie działa w SHADOW zgodnie z poleceniem."
+ ],
+ "next_tasks": [
+  "Odświeżenie kart dla artykułów zmienionych po ostatnich kartach: border-collie (karty 11-12 vs. artykuł 11-23 — OK), kolejne najstarsze: basenji-n78 (24.11), shih-tzu-n62 (25.11), kot-bengalski/maine-coon/ragdoll (26.11).",
+  "Po odblokowaniu domen: weryfikacja twierdzeń RSPCA/ZKwP/CFA/RKC w artykułach."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na rspca.org.uk, zkwp.pl, royalkennelclub.com, cfa.org, pdsa.org.uk, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}
