@@ -1,0 +1,69 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "social",
+ "mode": "shadow",
+ "policy_version": "activation.json LIVE_SCOPED_OPS_V4 (zadanie w trybie SHADOW; zero zapisów zewnętrznych)",
+ "status": "done_shadow",
+ "reason": "Brak nowych treści na main od 21.12; przeterminowane p01-13 (FB) i p01-10 (IG) przesunięte na 31.12 i 03.01 (limity tygodniowe). Żaden post nie zostanie opublikowany: bramki A2/A3/A4 otwarte, pause.global=true, brak ID Meta. Wszystkie pozycje draft.",
+ "artifacts": [
+  "ops/runtime/work/social/drafts/calendar-14d-refresh-2026-12-22.json (obowiązujący; zastępuje 2026-12-21)"
+ ],
+ "checks": [
+  {
+   "name": "utm_valid",
+   "status": "pass",
+   "detail": "utm_medium=organic_social, campaign=paczka01"
+  },
+  {
+   "name": "target_live_200",
+   "status": "N/A",
+   "detail": "zoo24.pl niedostępny z runtime (proxy 403)"
+  },
+  {
+   "name": "asset_rights",
+   "status": "fail",
+   "detail": "asset-register: licenseType=unknown, demo=true"
+  },
+  {
+   "name": "meta_access",
+   "status": "blocked",
+   "detail": "facebook_page_id/instagram_account_id=null; pause.global=true; can_publish=false"
+  },
+  {
+   "name": "caps",
+   "status": "pass",
+   "detail": "<=3 FB i <=3 IG/tydz., odstęp >=24h"
+  },
+  {
+   "name": "vercel_ops_disabled",
+   "status": "pass",
+   "detail": "vercel.json zawiera \"ops/**\": false"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [
+  {
+   "name": "fb_ig_followers_engagement",
+   "value": null,
+   "unit": null,
+   "source": null,
+   "data_status": "unavailable",
+   "note": "N/A; brak dostępu Meta"
+  }
+ ],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "next_tasks": [
+  "Po decyzji o starcie: przeplanować przeterminowane pozycje od dnia startu",
+  "Grafiki typograficzne + wpis praw w asset-register (A3)",
+  "Odczyt HTTP 200 poradników docelowych przed publikacją"
+ ],
+ "human_decisions_required": [
+  "ID strony FB i konta IG + uprawnienia Meta (D-03/D-11)",
+  "Data startu paczka01 / zdjęcie pauzy globalnej; zatwierdzenie copy i praw do grafik"
+ ]
+}
