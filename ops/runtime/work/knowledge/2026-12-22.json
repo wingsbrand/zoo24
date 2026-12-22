@@ -1,0 +1,55 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "Odświeżone karty dla basenji-n78: 8 twierdzeń + nomenklatura potwierdzone w FCI 43 (hash PDF niezmieniony), 3 (RSPCA) niezweryfikowane — domena zablokowana.",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-22.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "3 źródła FCI (<=10)"
+  },
+  {
+   "name": "pdf_hash_unchanged",
+   "status": "pass",
+   "detail": "sha256 PDF FCI 43 = 97c5f1d3… jak 24.11"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  },
+  {
+   "name": "rspca_access",
+   "status": "fail",
+   "detail": "nie ponawiano; zablokowane od 05.12"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności z FCI 43 w twierdzeniach 0–6, 11.",
+  "Dyskwalifikacja agresji/lękliwości jest w treści, ale nie w claims[] — dodano kartę ev-043-r2-007.",
+  "Tłumaczenie 'melon pips' → 'znaczenia nad oczami' (reviewNotes) niedosłowne wobec standardu — do redaktora.",
+  "Karty candidate, bez human review; licencja FCI unknown.",
+  "Anomalia: activation.json = LIVE_SCOPED_OPS_V4, zadanie działa w SHADOW zgodnie z poleceniem."
+ ],
+ "next_tasks": [
+  "Kolejne najstarsze karty: shih-tzu-n62, potem kot-bengalski-n65 / maine-coon--n124 / ragdoll-n116.",
+  "Po odblokowaniu domen: weryfikacja twierdzeń RSPCA/ZKwP/CFA/RKC."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na rspca.org.uk, zkwp.pl, royalkennelclub.com, cfa.org, pdsa.org.uk, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}
