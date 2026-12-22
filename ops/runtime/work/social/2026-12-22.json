@@ -5,7 +5,7 @@
  "mode": "shadow",
  "policy_version": "activation.json LIVE_SCOPED_OPS_V4 (zadanie w trybie SHADOW; zero zapisów zewnętrznych)",
  "status": "done_shadow",
- "reason": "Brak nowych treści na main od 21.12; przeterminowane p01-13 (FB) i p01-10 (IG) przesunięte na 31.12 i 03.01 (limity tygodniowe). Żaden post nie zostanie opublikowany: bramki A2/A3/A4 otwarte, pause.global=true, brak ID Meta. Wszystkie pozycje draft.",
+ "reason": "Brak nowych treści na main od 21.12; przeterminowane p01-13 (FB) i p01-10 (IG) przesunięte na 27.12 (limity tygodniowe). Żaden post nie zostanie opublikowany: bramki A2/A3/A4 otwarte, pause.global=true, brak ID Meta. Wszystkie pozycje draft.",
  "artifacts": [
   "ops/runtime/work/social/drafts/calendar-14d-refresh-2026-12-22.json (obowiązujący; zastępuje 2026-12-21)"
  ],

@@ -7,7 +7,7 @@
   "end": "2027-01-04"
  },
  "source": "docs/social/paczka-01.json (p01-06..p01-11) + nowe warianty p01-13/14 (borzoj-n82) i p01-15/16 (owczarek-australijski-n102); komunikacja zgodna z relaunch-message.md (nowy serwis: poradniki, narzędzia, katalog; bez sprzedaży, bez wzmianek o dawnym sklepie); nowe warianty p01-17/18 (golden-retriever-n80, commit 76689cb na main) + nowe warianty p01-19/20 (sznaucer-n114)",
- "note": "Odświeżenie okna 14 dni (22.12–04.01). Brak nowych treści na main (HEAD 514a036, bez zmian od 21.12). Przeterminowane p01-13 (FB 21.12) i p01-10 (IG 21.12) przesunięte na 31.12 i 03.01 z zachowaniem limitu 3 FB + 3 IG na tydzień (pon–niedz) i odstępu >=24h. Pozostałe pozycje bez zmian. Nic nie zaplanowano u dostawcy, API Meta nie wywoływano. Zastępuje plik 2026-12-21.",
+ "note": "Odświeżenie okna 14 dni (22.12–04.01). Brak nowych treści na main (HEAD 514a036, bez zmian od 21.12). Przeterminowane p01-13 (FB 21.12) i p01-10 (IG 21.12) przesunięte na 27.12 z zachowaniem limitu 3 FB + 3 IG na tydzień (pon–niedz) i odstępu >=24h. Pozostałe pozycje bez zmian. Nic nie zaplanowano u dostawcy, API Meta nie wywoływano. Zastępuje plik 2026-12-21.",
  "gates_common": {
   "A1_live_200": "N/A (zoo24.pl niedostępny z runtime: proxy 403; nie zweryfikowano)",
   "A2_human_review": "open (recenzja AI nie zastępuje człowieka; kategorie zdrowie/prawo/ceny poza zakresem postów)",
@@ -82,6 +82,42 @@
    "asset_brief": "5 plansz 1080x1350 px, wyłącznie typograficzne z prostymi ikonami (dom, kalendarz, telefon/dokument, oko i ucho przekreślone przy ikonie psa i kota, ulubiona zabawka). Celowo bez wizerunku ptaka i klatki, żeby nie pokazywać nieodpowiednich warunków. Stopka: 'Źródła: RSPCA, L. Hess (Vetstreet)', ostatnia plansza 'Link w bio'. Bez osób.",
    "status": "draft",
    "change": "termin 2026-12-20 18:30 minął/kolizja limitu tygodniowego -> propozycja 2026-12-23 18:30; bramki otwarte — nie zostanie opublikowane"
+  },
+  {
+   "id": "p01-13",
+   "date_time_warsaw": "2026-12-27 11:00 Europe/Warsaw",
+   "platform": "facebook",
+   "format": "post",
+   "topic": "Poradnik: borzoj — wzorzec FCI i pytania do hodowcy (NOWE, szkic)",
+   "cta": "Przeczytaj poradnik",
+   "link": "https://zoo24.pl/blog/borzoj-n82?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-13",
+   "utm_valid": true,
+   "copy": "Rozważasz borzoja? Zanim zdecydujesz, sprawdź, co o rasie mówią źródła.\n\nNowy poradnik na zoo24.pl opisuje borzoja (rosyjskiego charta długowłosego) na podstawie wzorca FCI nr 193 i karty rasy Royal Kennel Club: pochodzenie, wzrost, szatę, temperament i pytania, które warto zadać hodowcy przed decyzją o szczenięciu.\n\nTo opis rasy, nie gwarancja charakteru konkretnego psa. W sprawach zdrowia zwierzęcia zawsze kontaktuj się z lekarzem weterynarii.\n\nJaką rasę opisać w kolejnym poradniku? Napisz w komentarzu.",
+   "alt_text": "Grafika typograficzna ZOO24: Borzoj — wzorzec FCI i pytania do hodowcy. Bez zdjęcia psa.",
+   "asset_id": null,
+   "asset_brief": "Plansza typograficzna w barwach ZOO24 (bez zdjęć z sieci i bez wizerunku realnego psa); prawa do logo/czcionek do wpisu w asset-register.",
+   "status": "draft",
+   "change": "termin 2026-12-21 11:00 minął -> 2026-12-27 11:00 (limit 3 FB/tydz.); bramki otwarte — nie zostanie opublikowane",
+   "sourceRefs": [
+    "https://www.fci.be/Nomenclature/Standards/193g10-en.pdf",
+    "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/borzoi/"
+   ]
+  },
+  {
+   "id": "p01-10",
+   "date_time_warsaw": "2026-12-27 18:30 Europe/Warsaw",
+   "platform": "instagram",
+   "format": "reels-scenariusz",
+   "topic": "Reels: dlaczego akwarium ma mniej wody niz w opisie",
+   "cta": "Link w bio",
+   "link": "https://zoo24.pl/narzedzia/kalkulator-akwarium?utm_source=instagram&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-10",
+   "utm_valid": true,
+   "copy": "Trzy powody, dla których w akwarium jest mniej wody, niż mówi opis:\n\n1. Szyby mają grubość, więc wnętrze jest mniejsze niż wymiary zewnętrzne.\n2. Wody nie nalewa się do samej krawędzi.\n3. Podłoże, kamienie i korzenie zajmują część miejsca.\n\nW nagraniu liczymy to w kalkulatorze ZOO24. Wynik jest orientacyjny i nie mówi, ile ryb zmieści się w zbiorniku.\n\nKalkulator: link w bio.\n\n#akwarystyka #akwarium #zoo24",
+   "alt_text": "Nagranie ekranu telefonu z kalkulatorem akwarium na zoo24.pl: wybór wymiarów zewnętrznych, wpisanie grubości szkła i poziomu wody, wynik w litrach. Napisy wymieniają trzy powody mniejszej ilości wody.",
+   "asset_id": null,
+   "asset_brief": "Pionowe wideo 1080x1920: prosty animowany schemat akwarium (własny, wektorowy) + nagranie ekranu produkcyjnego kalkulatora. Bez ryb i bez osób, bez marek sprzętu. Muzyka tylko z licencją dla konta firmowego albo bez muzyki. Okładka: '3 powody: mniej wody w akwarium'. Przed nagraniem sprawdzić, że wynik w kalkulatorze dla tych danych zgadza się z poradnikiem (ok. 54,9 l); jeśli nie, poprawić napisy.",
+   "status": "draft",
+   "change": "termin 2026-12-21 18:30 minął -> 2026-12-27 18:30 (limit 3 IG/tydz.); bramki otwarte — nie zostanie opublikowane"
   },
   {
    "date_time_warsaw": "2026-12-28 11:00 Europe/Warsaw",
@@ -166,26 +202,6 @@
    ]
   },
   {
-   "id": "p01-13",
-   "date_time_warsaw": "2026-12-31 12:00 Europe/Warsaw",
-   "platform": "facebook",
-   "format": "post",
-   "topic": "Poradnik: borzoj — wzorzec FCI i pytania do hodowcy (NOWE, szkic)",
-   "cta": "Przeczytaj poradnik",
-   "link": "https://zoo24.pl/blog/borzoj-n82?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-13",
-   "utm_valid": true,
-   "copy": "Rozważasz borzoja? Zanim zdecydujesz, sprawdź, co o rasie mówią źródła.\n\nNowy poradnik na zoo24.pl opisuje borzoja (rosyjskiego charta długowłosego) na podstawie wzorca FCI nr 193 i karty rasy Royal Kennel Club: pochodzenie, wzrost, szatę, temperament i pytania, które warto zadać hodowcy przed decyzją o szczenięciu.\n\nTo opis rasy, nie gwarancja charakteru konkretnego psa. W sprawach zdrowia zwierzęcia zawsze kontaktuj się z lekarzem weterynarii.\n\nJaką rasę opisać w kolejnym poradniku? Napisz w komentarzu.",
-   "alt_text": "Grafika typograficzna ZOO24: Borzoj — wzorzec FCI i pytania do hodowcy. Bez zdjęcia psa.",
-   "asset_id": null,
-   "asset_brief": "Plansza typograficzna w barwach ZOO24 (bez zdjęć z sieci i bez wizerunku realnego psa); prawa do logo/czcionek do wpisu w asset-register.",
-   "status": "draft",
-   "change": "termin 2026-12-21 11:00 minął -> 2026-12-31 12:00 (limit 3 FB/tydz.: bieżący tydzień pełny); bramki otwarte — nie zostanie opublikowane",
-   "sourceRefs": [
-    "https://www.fci.be/Nomenclature/Standards/193g10-en.pdf",
-    "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/borzoi/"
-   ]
-  },
-  {
    "id": "p01-19",
    "date_time_warsaw": "2027-01-02 12:00 Europe/Warsaw",
    "platform": "facebook",
@@ -224,22 +240,6 @@
     "https://www.fci.be/Nomenclature/Standards/111g08-en.pdf",
     "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/puppies"
    ]
-  },
-  {
-   "id": "p01-10",
-   "date_time_warsaw": "2027-01-03 18:30 Europe/Warsaw",
-   "platform": "instagram",
-   "format": "reels-scenariusz",
-   "topic": "Reels: dlaczego akwarium ma mniej wody niz w opisie",
-   "cta": "Link w bio",
-   "link": "https://zoo24.pl/narzedzia/kalkulator-akwarium?utm_source=instagram&utm_medium=organic_social&utm_campaign=paczka01&utm_content=p01-10",
-   "utm_valid": true,
-   "copy": "Trzy powody, dla których w akwarium jest mniej wody, niż mówi opis:\n\n1. Szyby mają grubość, więc wnętrze jest mniejsze niż wymiary zewnętrzne.\n2. Wody nie nalewa się do samej krawędzi.\n3. Podłoże, kamienie i korzenie zajmują część miejsca.\n\nW nagraniu liczymy to w kalkulatorze ZOO24. Wynik jest orientacyjny i nie mówi, ile ryb zmieści się w zbiorniku.\n\nKalkulator: link w bio.\n\n#akwarystyka #akwarium #zoo24",
-   "alt_text": "Nagranie ekranu telefonu z kalkulatorem akwarium na zoo24.pl: wybór wymiarów zewnętrznych, wpisanie grubości szkła i poziomu wody, wynik w litrach. Napisy wymieniają trzy powody mniejszej ilości wody.",
-   "asset_id": null,
-   "asset_brief": "Pionowe wideo 1080x1920: prosty animowany schemat akwarium (własny, wektorowy) + nagranie ekranu produkcyjnego kalkulatora. Bez ryb i bez osób, bez marek sprzętu. Muzyka tylko z licencją dla konta firmowego albo bez muzyki. Okładka: '3 powody: mniej wody w akwarium'. Przed nagraniem sprawdzić, że wynik w kalkulatorze dla tych danych zgadza się z poradnikiem (ok. 54,9 l); jeśli nie, poprawić napisy.",
-   "status": "draft",
-   "change": "termin 2026-12-21 18:30 minął -> 2027-01-03 18:30 (limit 3 IG/tydz.); bramki otwarte — nie zostanie opublikowane"
   },
   {
    "id": "p01-20",
