@@ -1,0 +1,56 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "Odświeżone karty dla maine-coon--n124: 7 twierdzeń FIFe (MCO) potwierdzone, ale stopka wersji standardu to już 01.01.2027 (artykuł: 01.01.2026) i hash PDF się zmienił; 5 twierdzeń CFA/Kitten Checklist niezweryfikowanych — domeny cfa.org i pdsa.org.uk zablokowane (HTTP 403).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-25.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "1 źródło (FIFe MCO PDF) + 2 nieudane (cfa.org, pdsa.org.uk) <=10"
+  },
+  {
+   "name": "pdf_hash_unchanged",
+   "status": "fail",
+   "detail": "sha256 039b41df… vs 1b5a719b… (26.11); stopka 01.01.2027; merytoryka 7 twierdzeń zgodna"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  },
+  {
+   "name": "cfa_pdsa_access",
+   "status": "fail",
+   "detail": "HTTP 403 z proxy sesji"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Korekta dla content: 'wersja 01.01.2026' -> 01.01.2027 oraz URL PDF (301 na wp-content/uploads/2023/10/MCO.pdf) w maine-coon--n124 (sources[0].label/url, body) — nowa wersja przez review.",
+  "Brak sprzeczności merytorycznych z FIFe w twierdzeniach 0–6.",
+  "Karty candidate, bez human review; licencja FIFe unknown.",
+  "Ten sam wzorzec (stopka 01.01.2027) prawdopodobnie dotyczy wszystkich artykułów o kotach z FIFe (BEN potwierdzone 24.12, MCO 25.12).",
+  "Anomalia: activation.json = LIVE_SCOPED_OPS_V4, zadanie działa w SHADOW zgodnie z poleceniem."
+ ],
+ "next_tasks": [
+  "Zadanie dla content: zbiorcza aktualizacja daty wersji FIFe i URL w artykułach o kotach (kot-bengalski-n65, maine-coon--n124, + sprawdzić ragdoll, syberyjski, syjamski, brytyjski).",
+  "Kolejne karty: ragdoll-n116 (ostatnio 26.11), potem kot-brytyjski-n66.",
+  "Odświeżyć karty psów (FCI) — najstarsze: golden-retriever-n80 (19.12)."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na cfa.org, pdsa.org.uk, rspca.org.uk, zkwp.pl, royalkennelclub.com, wcf.de — blokuje weryfikację od 05.12."
+ ]
+}
