@@ -1,0 +1,55 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "kot-syberyjski-n67: 6 twierdzeń FIFe SIB/NEM potwierdzonych; hash PDF zmieniony (stopka 01.01.2027). CFA i Kitten Checklist niedostępne.",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-28.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "1 źródło FIFe (+1 nieudane cfa.org) <=10"
+  },
+  {
+   "name": "pdf_hash_unchanged",
+   "status": "fail",
+   "detail": "4894a07c… vs 7e38f7c9…; stopka 01.07.2026 -> 01.01.2027; merytoryka zgodna"
+  },
+  {
+   "name": "cfa_access",
+   "status": "fail",
+   "detail": "cfa.org niedostępne z sesji"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności z FIFe w claims 0–5.",
+  "Content: zmienić datę wersji standardu w treści (01.07.2026 -> 01.01.2027) i URL źródła.",
+  "Luka: claims CFA/Kitten Checklist bez weryfikacji; kwestie wieku odbioru kociąt blisko welfare -> human review.",
+  "Anomalia: activation.json = LIVE_SCOPED_OPS_V4, zadanie działa w SHADOW zgodnie z poleceniem."
+ ],
+ "next_tasks": [
+  "Karta: kot-syjamski-n69.",
+  "Odświeżyć karty psów (FCI) — najstarsze: golden-retriever-n80.",
+  "Content: zbiorcza aktualizacja dat/URL FIFe w artykułach o kotach."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na cfa.org, pdsa.org.uk, rspca.org.uk, zkwp.pl, royalkennelclub.com, wcf.de."
+ ]
+}
