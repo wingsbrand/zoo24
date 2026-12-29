@@ -1,0 +1,254 @@
+{
+ "schema_version": "zoo24.ops.evidence-bundle.v1",
+ "mode": "shadow",
+ "generated": "2026-12-29T06:15:00Z",
+ "refresh_of_earlier_cards": "ev-sia-001..008 (26.11.2026, hash 4cae0bf2…, stopka 01.01.2026); nowy hash 63aabdf4…, stopka 01.01.2027; merytoryka claims 0–7 bez zmian",
+ "cards": [
+  {
+   "evidence_id": "ev-sia-r2-001",
+   "article": "kot-syjamski-n69",
+   "claim_index_in_article": 0,
+   "source_url": "https://fifeweb.org/wp-content/uploads/2023/10/BAL-SIA-OLH-OSH.pdf",
+   "requested_url": "https://fifeweb.org/dnld/std/BAL-SIA-OLH-OSH.pdf (redirect)",
+   "publisher": "FIFe",
+   "title": "FIFe — wspólny standard BAL/OLH/OSH/SIA, kat. IV; stopka wersji 01.01.2027 (EN/DE/FR)",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-29T06:14:00Z",
+   "source_hash": "sha256:63aabdf49fe4da911a234836b70702727f6e1e26f9e7271407ee7b0f0f4e9c40",
+   "claim_text": "FIFe uznała rasę Siamese w 1949 r.; wspólny standard z Balinese, Oriental LH i SH; kategoria IV.",
+   "scope": "kot syjamski, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-29",
+   "conflicts": [],
+   "verification_result": "confirmed",
+   "verification_note": "Nagłówek: SIA Rec. 1949; wspólny standard BAL/OLH/OSH/SIA; Category 4; stopka 01.01.2027. Sprawdzenie agenta, nie human review.",
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-r2-002",
+   "article": "kot-syjamski-n69",
+   "claim_index_in_article": 1,
+   "source_url": "https://fifeweb.org/wp-content/uploads/2023/10/BAL-SIA-OLH-OSH.pdf",
+   "requested_url": "https://fifeweb.org/dnld/std/BAL-SIA-OLH-OSH.pdf (redirect)",
+   "publisher": "FIFe",
+   "title": "FIFe — wspólny standard BAL/OLH/OSH/SIA, kat. IV; stopka wersji 01.01.2027 (EN/DE/FR)",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-29T06:14:00Z",
+   "source_hash": "sha256:63aabdf49fe4da911a234836b70702727f6e1e26f9e7271407ee7b0f0f4e9c40",
+   "claim_text": "Kot smukły, elegancki, długie zwężające się linie, gibki, umięśniony, średniej wielkości; głowa klin o prostych liniach od nosa do uszu bez załamania.",
+   "scope": "kot syjamski, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-29",
+   "conflicts": [],
+   "verification_result": "confirmed",
+   "verification_note": "Appearance: svelte, elegant, long tapering lines, supple, well-muscled; Size Medium; wedge z prostymi liniami bez załamania (whisker break). Sprawdzenie agenta, nie human review.",
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-r2-003",
+   "article": "kot-syjamski-n69",
+   "claim_index_in_article": 2,
+   "source_url": "https://fifeweb.org/wp-content/uploads/2023/10/BAL-SIA-OLH-OSH.pdf",
+   "requested_url": "https://fifeweb.org/dnld/std/BAL-SIA-OLH-OSH.pdf (redirect)",
+   "publisher": "FIFe",
+   "title": "FIFe — wspólny standard BAL/OLH/OSH/SIA, kat. IV; stopka wersji 01.01.2027 (EN/DE/FR)",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-29T06:14:00Z",
+   "source_hash": "sha256:63aabdf49fe4da911a234836b70702727f6e1e26f9e7271407ee7b0f0f4e9c40",
+   "claim_text": "Czaszka lekko wypukła; nos długi, prosty bez przełamania; kufa wąska; podbródek w pionie z nosem; uszy duże, spiczaste, przedłużają klin.",
+   "scope": "kot syjamski, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-29",
+   "conflicts": [],
+   "verification_result": "confirmed",
+   "verification_note": "Skull slightly convex (profil); nos długi, prosty bez przełamania; kufa wąska; podbródek w pionie z czubkiem nosa; uszy duże, spiczaste, szerokie u nasady, przedłużają klin. Sprawdzenie agenta, nie human review.",
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-r2-004",
+   "article": "kot-syjamski-n69",
+   "claim_index_in_article": 3,
+   "source_url": "https://fifeweb.org/wp-content/uploads/2023/10/BAL-SIA-OLH-OSH.pdf",
+   "requested_url": "https://fifeweb.org/dnld/std/BAL-SIA-OLH-OSH.pdf (redirect)",
+   "publisher": "FIFe",
+   "title": "FIFe — wspólny standard BAL/OLH/OSH/SIA, kat. IV; stopka wersji 01.01.2027 (EN/DE/FR)",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-29T06:14:00Z",
+   "source_hash": "sha256:63aabdf49fe4da911a234836b70702727f6e1e26f9e7271407ee7b0f0f4e9c40",
+   "claim_text": "Oczy średnie, migdałowate, skośne ku nosowi, u SIA intensywnie głęboko niebieskie; u kotów orientalnych żywo zielone.",
+   "scope": "kot syjamski i orientalny, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-29",
+   "conflicts": [],
+   "verification_result": "confirmed",
+   "verification_note": "Oczy średnie, migdałowate, skośne ku nosowi; BAL/SIA intensive deep blue; OLH/OSH vivid luminous green. Pominięto wyjątek: białe OLH/OSH mogą mieć zielone/niebieskie/odd-eyed (nie dotyczy SIA). Sprawdzenie agenta, nie human review.",
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-r2-005",
+   "article": "kot-syjamski-n69",
+   "claim_index_in_article": 4,
+   "source_url": "https://fifeweb.org/wp-content/uploads/2023/10/BAL-SIA-OLH-OSH.pdf",
+   "requested_url": "https://fifeweb.org/dnld/std/BAL-SIA-OLH-OSH.pdf (redirect)",
+   "publisher": "FIFe",
+   "title": "FIFe — wspólny standard BAL/OLH/OSH/SIA, kat. IV; stopka wersji 01.01.2027 (EN/DE/FR)",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-29T06:14:00Z",
+   "source_hash": "sha256:63aabdf49fe4da911a234836b70702727f6e1e26f9e7271407ee7b0f0f4e9c40",
+   "claim_text": "Szyja i tułów długie, smukłe; barki nie szersze od bioder; łapy długie, cienkie; stopy małe, owalne; ogon bardzo długi, cienki, zwężający się.",
+   "scope": "kot syjamski, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-29",
+   "conflicts": [],
+   "verification_result": "confirmed",
+   "verification_note": "Szyja długa, smukła; tułów długi, smukły; barki nie szersze od bioder; łapy długie, cienkie; stopy małe, owalne; ogon bardzo długi, cienki też u nasady, zwęża się do końca. Sprawdzenie agenta, nie human review.",
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-r2-006",
+   "article": "kot-syjamski-n69",
+   "claim_index_in_article": 5,
+   "source_url": "https://fifeweb.org/wp-content/uploads/2023/10/BAL-SIA-OLH-OSH.pdf",
+   "requested_url": "https://fifeweb.org/dnld/std/BAL-SIA-OLH-OSH.pdf (redirect)",
+   "publisher": "FIFe",
+   "title": "FIFe — wspólny standard BAL/OLH/OSH/SIA, kat. IV; stopka wersji 01.01.2027 (EN/DE/FR)",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-29T06:14:00Z",
+   "source_hash": "sha256:63aabdf49fe4da911a234836b70702727f6e1e26f9e7271407ee7b0f0f4e9c40",
+   "claim_text": "Sierść bardzo krótka, cienka, lśniąca, jedwabista, przylegająca, prawie bez podszerstka.",
+   "scope": "kot syjamski, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-29",
+   "conflicts": [],
+   "verification_result": "confirmed",
+   "verification_note": "OSH/SIA: very short, fine, glossy, silky, close-lying; almost no undercoat. Sprawdzenie agenta, nie human review.",
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-r2-007",
+   "article": "kot-syjamski-n69",
+   "claim_index_in_article": 6,
+   "source_url": "https://fifeweb.org/wp-content/uploads/2023/10/BAL-SIA-OLH-OSH.pdf",
+   "requested_url": "https://fifeweb.org/dnld/std/BAL-SIA-OLH-OSH.pdf (redirect)",
+   "publisher": "FIFe",
+   "title": "FIFe — wspólny standard BAL/OLH/OSH/SIA, kat. IV; stopka wersji 01.01.2027 (EN/DE/FR)",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-29T06:14:00Z",
+   "source_hash": "sha256:63aabdf49fe4da911a234836b70702727f6e1e26f9e7271407ee7b0f0f4e9c40",
+   "claim_text": "Znaczenia: maska, uszy, łapy, ogon, jednolite; maska nie na całą głowę, połączona z uszami smugami; ciało równe, wyraźny kontrast; odmiany z bielą.",
+   "scope": "kot syjamski, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-29",
+   "conflicts": [],
+   "verification_result": "confirmed",
+   "verification_note": "BAL/SIA points: maska, uszy, nogi, ogon, możliwie równy kolor; maska nie na całą głowę, połączona z uszami smugami; ciało równe, lekkie cieniowanie boków dopuszczalne, wyraźny kontrast; pointed with white wg wariantów 01/02/03. Sprawdzenie agenta, nie human review.",
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  },
+  {
+   "evidence_id": "ev-sia-r2-008",
+   "article": "kot-syjamski-n69",
+   "claim_index_in_article": 7,
+   "source_url": "https://fifeweb.org/wp-content/uploads/2023/10/BAL-SIA-OLH-OSH.pdf",
+   "requested_url": "https://fifeweb.org/dnld/std/BAL-SIA-OLH-OSH.pdf (redirect)",
+   "publisher": "FIFe",
+   "title": "FIFe — wspólny standard BAL/OLH/OSH/SIA, kat. IV; stopka wersji 01.01.2027 (EN/DE/FR)",
+   "source_date": null,
+   "retrieved_at_utc": "2026-12-29T06:14:00Z",
+   "source_hash": "sha256:63aabdf49fe4da911a234836b70702727f6e1e26f9e7271407ee7b0f0f4e9c40",
+   "claim_text": "Niewystarczający kontrast oraz odbarwienia nosa, opuszek lub warg wykluczają certyfikat.",
+   "scope": "kot syjamski, FIFe",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-29",
+   "conflicts": [],
+   "verification_result": "confirmed",
+   "verification_note": "Faults precluding certificate (BAL/SIA): niewystarczający kontrast; wady pigmentacji/tendencja do utraty koloru na nosie, opuszkach, wargach. Dodatkowo: inny kolor oczu niż niebieski = dyskwalifikacja; biały palec/plamy w odmianach bez bieli = no excellent. Sprawdzenie agenta, nie human review.",
+   "used_by_artifact_versions": [
+    "kot-syjamski-n69@2026-11-22T19:53:42.411Z"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "claim_index": 8,
+   "source": "https://cfa.org/breed/siamese/",
+   "reason": "cfa.org / pdsa.org.uk: HTTP 403 z proxy sesji (domena niedozwolona)"
+  },
+  {
+   "claim_index": 9,
+   "source": "https://cfa.org/breed/siamese/",
+   "reason": "cfa.org / pdsa.org.uk: HTTP 403 z proxy sesji (domena niedozwolona)"
+  },
+  {
+   "claim_index": 10,
+   "source": "https://cfa.org/breed/siamese/",
+   "reason": "cfa.org / pdsa.org.uk: HTTP 403 z proxy sesji (domena niedozwolona)"
+  },
+  {
+   "claim_index": 11,
+   "source": "https://pdsa.org.uk/media/7513/the-kitten-checklist.pdf",
+   "reason": "cfa.org / pdsa.org.uk: HTTP 403 z proxy sesji (domena niedozwolona)"
+  },
+  {
+   "claim_index": 12,
+   "source": "https://pdsa.org.uk/media/7513/the-kitten-checklist.pdf",
+   "reason": "cfa.org / pdsa.org.uk: HTTP 403 z proxy sesji (domena niedozwolona)"
+  }
+ ],
+ "sources_used": [
+  "https://fifeweb.org/wp-content/uploads/2023/10/BAL-SIA-OLH-OSH.pdf"
+ ]
+}
