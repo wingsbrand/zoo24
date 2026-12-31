@@ -1,0 +1,184 @@
+{
+ "schema_version": "zoo24.ops.evidence-bundle.v1",
+ "mode": "shadow",
+ "generated": "2026-12-31T06:20:00Z",
+ "refresh_of_earlier_cards": "ev-cc-001s..006s (2026-12-04)",
+ "cards": [
+  {
+   "evidence_id": "ev-cc-r3-001",
+   "article": "cane-corso-n63",
+   "source_url": "https://www.fci.be/Nomenclature/Standards/343g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 343 Cane Corso Italiano (EN, 13.10.2023)",
+   "source_date": "2023-09-25",
+   "retrieved_at_utc": "2026-12-31T06:15:00Z",
+   "source_hash": "sha256:3ee85186ac7985fdb83ecfa8d863383f6eecf7dc334d9fce477ed596481a950f",
+   "claim_text": "Standard FCI nr 343; pochodzenie Włochy; data publikacji obowiązującego standardu 25.09.2023 (dokument z 13.10.2023); klasyfikacja: grupa 2, sekcja 2.1 molosowate typu mastifowatego, z próbą pracy; użytkowość: pies użytkowy, wszechstronny.",
+   "scope": "cane corso, FCI 343",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Ponowny odczyt 2026-12-31 (pdftotext): FCI-Standard 343, Origin Italy, publikacja 25.09.2023 (dok. 13.10.2023), Group 2, Section 2.1 Molossian Mastiff type, With working trial, Utility dog polyvalent. Strona nomenklatury fci.be potwierdza (Molossian type / Mastiff type, Italy). Artykuł pisze „sekcja 2 — molosy” — ogólniej niż 2.1; nieścisłość nazewnicza, nie rzeczowa. Sprawdzenie agenta, nie human review. Hash PDF identyczny jak 2026-12-04.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-30",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "cane-corso-n63@2026-11-22T20:04:17.544Z"
+   ],
+   "refresh_of": "ev-cc-001s"
+  },
+  {
+   "evidence_id": "ev-cc-r3-002",
+   "article": "cane-corso-n63",
+   "source_url": "https://www.fci.be/Nomenclature/Standards/343g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 343 Cane Corso Italiano (EN, 13.10.2023)",
+   "source_date": "2023-09-25",
+   "retrieved_at_utc": "2026-12-31T06:15:00Z",
+   "source_hash": "sha256:3ee85186ac7985fdb83ecfa8d863383f6eecf7dc334d9fce477ed596481a950f",
+   "claim_text": "Pochodzenie historyczne: bezpośredni przodek to dawny rzymski molos; dawniej rozpowszechniony we Włoszech, niedawno głównie Apulia i południe; nazwa od łac. „cohors” (strażnik podwórza).",
+   "scope": "cane corso, FCI 343",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Potwierdzone: Roman Molossian, Apulia/południe Włoch, łac. cohors. Zgodne z artykułem. Sprawdzenie agenta, nie human review. Hash PDF identyczny jak 2026-12-04.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-30",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "cane-corso-n63@2026-11-22T20:04:17.544Z"
+   ],
+   "refresh_of": "ev-cc-002s"
+  },
+  {
+   "evidence_id": "ev-cc-r3-003",
+   "article": "cane-corso-n63",
+   "source_url": "https://www.fci.be/Nomenclature/Standards/343g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 343 Cane Corso Italiano (EN, 13.10.2023)",
+   "source_date": "2023-09-25",
+   "retrieved_at_utc": "2026-12-31T06:15:00Z",
+   "source_hash": "sha256:3ee85186ac7985fdb83ecfa8d863383f6eecf7dc334d9fce477ed596481a950f",
+   "claim_text": "Wygląd: średni do dużego, krzepki, solidny, z pewną elegancją; mocna muskulatura; głowa duża, typowo molosowata; kufa wyraźnie krótsza od czaszki (ok. 1:2); sierść krótka, błyszcząca, bardzo gęsta z lekkim podszerstkiem.",
+   "scope": "cane corso, FCI 343",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Potwierdzone: medium to large, robust, sturdy, some elegance, lean powerful muscles; muzzle:skull ~1:2; coat short, shiny, very dense, slight undercoat. Artykuł „czaszka szeroka” zgodne (broad at zygomatic arches). Sprawdzenie agenta, nie human review. Hash PDF identyczny jak 2026-12-04.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-30",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "cane-corso-n63@2026-11-22T20:04:17.544Z"
+   ],
+   "refresh_of": "ev-cc-003s"
+  },
+  {
+   "evidence_id": "ev-cc-r3-004",
+   "article": "cane-corso-n63",
+   "source_url": "https://www.fci.be/Nomenclature/Standards/343g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 343 Cane Corso Italiano (EN, 13.10.2023)",
+   "source_date": "2023-09-25",
+   "retrieved_at_utc": "2026-12-31T06:15:00Z",
+   "source_hash": "sha256:3ee85186ac7985fdb83ecfa8d863383f6eecf7dc334d9fce477ed596481a950f",
+   "claim_text": "Temperament wg standardu: strażnik mienia, rodziny i żywego inwentarza; wyjątkowo zwinny i reaktywny; dawniej do pędzenia bydła i polowania na grubą zwierzynę. Wady dyskwalifikujące: psy agresywne lub nadmiernie lękliwe.",
+   "scope": "cane corso, FCI 343",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Potwierdzone: Guardian of property, family and livestock; extremely agile and responsive; dawniej bydło i grube zwierzę. Dyskwalifikacja: aggressive or overly shy. Porady o socjalizacji/trenerze to wskazówki redakcyjne poza standardem (behawior/welfare -> review człowieka). Sprawdzenie agenta, nie human review. Hash PDF identyczny jak 2026-12-04.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-30",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "cane-corso-n63@2026-11-22T20:04:17.544Z"
+   ],
+   "refresh_of": "ev-cc-004s"
+  },
+  {
+   "evidence_id": "ev-cc-r3-005",
+   "article": "cane-corso-n63",
+   "source_url": "https://www.fci.be/Nomenclature/Standards/343g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 343 Cane Corso Italiano (EN, 13.10.2023)",
+   "source_date": "2023-09-25",
+   "retrieved_at_utc": "2026-12-31T06:15:00Z",
+   "source_hash": "sha256:3ee85186ac7985fdb83ecfa8d863383f6eecf7dc334d9fce477ed596481a950f",
+   "claim_text": "Wysokość w kłębie: psy 64–68 cm, suki 60–64 cm (tolerancja ±2 cm); masa: psy 45–50 kg, suki 40–45 kg.",
+   "scope": "cane corso, FCI 343",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Potwierdzone: samce 64–68 cm, suki 60–64 cm, tolerancja 2 cm; masa 45–50 / 40–45 kg. Sprawdzenie agenta, nie human review. Hash PDF identyczny jak 2026-12-04.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-30",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "cane-corso-n63@2026-11-22T20:04:17.544Z"
+   ],
+   "refresh_of": "ev-cc-005s"
+  },
+  {
+   "evidence_id": "ev-cc-r3-006",
+   "article": "cane-corso-n63",
+   "source_url": "https://www.fci.be/Nomenclature/Standards/343g02-en.pdf",
+   "publisher": "FCI",
+   "title": "FCI — standard nr 343 Cane Corso Italiano (EN, 13.10.2023)",
+   "source_date": "2023-09-25",
+   "retrieved_at_utc": "2026-12-31T06:15:00Z",
+   "source_hash": "sha256:3ee85186ac7985fdb83ecfa8d863383f6eecf7dc334d9fce477ed596481a950f",
+   "claim_text": "Umaszczenie: czarne; szare (ołowiane, łupkowe, jasnoszare); płowe jasne, ciemne i jelenie czerwone; ciemna pszenica; pręgowane czarne i szare; maska nie wychodzi poza linię oczu; mała biała plama na piersi, końcach palców i grzbiecie nosa dopuszczalna.",
+   "scope": "cane corso, FCI 343",
+   "license_basis": "unknown",
+   "allowed_use": "quote_summary_own_words",
+   "status": "candidate",
+   "source_verified_by_agent": true,
+   "verification_result": "confirmed",
+   "verification_note": "Potwierdzone: wszystkie umaszczenia z artykułu; maska nie poza linię oczu; mała biała plama na piersi, końcach palców, grzbiecie nosa. Sprawdzenie agenta, nie human review. Hash PDF identyczny jak 2026-12-04.",
+   "reviewer_id": null,
+   "reviewed_at": null,
+   "valid_until": "2027-06-30",
+   "conflicts": [],
+   "used_by_artifact_versions": [
+    "cane-corso-n63@2026-11-22T20:04:17.544Z"
+   ],
+   "refresh_of": "ev-cc-006s"
+  }
+ ],
+ "gaps": [
+  "cane-corso-n63: ZKwP Systematyka_Ras.pdf (źródło 3 artykułu) niedostępne — www.zkwp.pl ENOTFOUND (poza dozwolonymi domenami sesji); claim o polskich nazwach grup/sekcji niezweryfikowany w tym przebiegu.",
+  "cane-corso-n63: sekcje Wychowanie/Aktywność/Pielęgnacja/Zdrowie to porady ogólne bez źródła pierwotnego; zdrowie/welfare -> wyłącznie człowiek (ADR-013); artykuł ma akceptację tylko AI.",
+  "Licencja cytowania standardów FCI: unknown; tylko własne streszczenia."
+ ],
+ "sources_used": [
+  {
+   "url": "https://www.fci.be/Nomenclature/Standards/343g02-en.pdf",
+   "status": "read",
+   "hash": "sha256:3ee85186ac7985fdb83ecfa8d863383f6eecf7dc334d9fce477ed596481a950f"
+  },
+  {
+   "url": "https://fci.be/en/nomenclature/CANE-CORSO-343.html",
+   "status": "read"
+  },
+  {
+   "url": "https://www.zkwp.pl/regulaminy/Systematyka_Ras.pdf",
+   "status": "unreachable_ENOTFOUND"
+  }
+ ]
+}

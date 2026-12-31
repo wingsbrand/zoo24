@@ -1,0 +1,54 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "cane-corso-n63: 6 z 6 twierdzeń FCI potwierdzonych (PDF hash bez zmian); ZKwP niedostępne (ENOTFOUND), więc polskie nazwy grup/sekcji niezweryfikowane.",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2026-12-31.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "2 odczytane + 1 niedostępne (<=10)"
+  },
+  {
+   "name": "pdf_hash_unchanged",
+   "status": "pass",
+   "detail": "3ee85186… bez zmian względem 2026-12-04"
+  },
+  {
+   "name": "zkwp_access",
+   "status": "fail",
+   "detail": "ENOTFOUND (domena poza allowlistą)"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności FCI 343 z claims artykułu.",
+  "Drobna nieścisłość: artykuł „sekcja 2 — molosy”, standard: sekcja 2.1 Molossian, Mastiff type.",
+  "Sekcje wychowanie/zdrowie bez źródeł pierwotnych; wymaga człowieka (welfare/zdrowie).",
+  "Anomalia: activation.json = LIVE_SCOPED_OPS_V4; zadanie wykonane w SHADOW zgodnie z poleceniem."
+ ],
+ "next_tasks": [
+  "Odświeżyć kolejny najstarszy artykuł wg kolejności kart (np. chihuahua-n99 / następny po cane-corso).",
+  "Po odblokowaniu domen: claims ZKwP/RKC/RSPCA/CFA/PDSA."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na zkwp.pl, royalkennelclub.com, rspca.org.uk, cfa.org, pdsa.org.uk, wcf.de."
+ ]
+}
