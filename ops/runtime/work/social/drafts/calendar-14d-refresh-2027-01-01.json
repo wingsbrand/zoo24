@@ -1,0 +1,662 @@
+{
+ "meta": {
+  "role": "social",
+  "mode": "shadow",
+  "okres": "2027-01-01..2027-01-14",
+  "przygotowano": "2027-01-01",
+  "utm_campaign": "paczka02",
+  "zrodlo": "odświeżenie z 2026-12-31 bez zmian copy; slot p02-03 (FB 31.12 12:00, wygasły) przesunięty na 2027-01-13 12:00 (FB ≤3/tydz., odstęp ≥24h). Zastępuje 2026-12-31.",
+  "status_wszystkich": "draft",
+  "external_writes": 0
+ },
+ "items": [
+  {
+   "id": "p02-02",
+   "platform": "facebook",
+   "pillar": "B",
+   "topic": "Narzedzie: lista informacji dla opiekuna przed wyjazdem",
+   "copy": "Wyjeżdżacie na ferie lub dłużej, a zwierzę zostaje pod opieką kogoś innego?\n\nNa zoo24.pl jest bezpłatna lista informacji dla opiekuna. Wpisujecie tylko to, co potrzebne: imię i gatunek zwierzęcia, karmienie, leki (przepisane z zaleceń lekarza weterynarii), zachowanie i to, czego unikać, kontakty do Was i do lekarza weterynarii, plan wizyt i uwagi na nagłą sytuację.\n\nPuste pola nie trafiają na wydruk. Listę drukujecie, zapisujecie jako PDF albo pobieracie jako plik tekstowy.\n\nNic z formularza nie jest wysyłane do ZOO24 - lista zostaje w Waszej przeglądarce. Na wspólnym komputerze użyjcie przycisku „Wyczyść”.\n\nRSPCA radzi zostawić opiekunowi m.in. dane lekarza weterynarii, także do pomocy całodobowej, oraz leki na cały wyjazd z pisemną instrukcją.\n\nLista: https://zoo24.pl/narzedzia/lista-dla-opiekuna?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-02",
+   "cta": "Wypełnij listę",
+   "targetPath": "/narzedzia/lista-dla-opiekuna",
+   "utm": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "campaign": "paczka02",
+    "content": "p02-02"
+   },
+   "assetId": null,
+   "altText": "Grafika: kartka z nagłówkiem Lista dla opiekuna i rubrykami Zwierzę, Karmienie, Leki, Kontakty, Plan wizyt, Uwagi awaryjne. Obok napis: bezpłatnie na zoo24.pl.",
+   "sourceRefs": [
+    "https://zoo24.pl/narzedzia/lista-dla-opiekuna",
+    "https://www.rspca.org.uk/adviceandwelfare/pets/general/holiday/leavingyourpet"
+   ],
+   "disclosure": null,
+   "sponsored": false,
+   "status": "draft",
+   "version": 1,
+   "contentHash": "",
+   "approvedVersion": null,
+   "approvedHash": null,
+   "approvedBy": null,
+   "approvedAt": null,
+   "leaseOwner": null,
+   "leaseUntil": null,
+   "externalPostId": null,
+   "publishedAt": null,
+   "lastError": null,
+   "demo": false,
+   "paczka": {
+    "kanal": "facebook",
+    "data_planowana": "2027-01-01T18:00",
+    "odbiorca": "Opiekunowie psów, kotów i innych zwierząt planujący wyjazd świąteczny",
+    "korzysc": "Wszystkie informacje dla zastępczego opiekuna na jednej kartce, bez wysyłania danych",
+    "format": "post",
+    "opis_grafiki_do_przygotowania": "1200x630 px, grafika typograficzna własna: stylizowana kartka z nagłówkiem 'Lista dla opiekuna' i rubrykami (Zwierzę, Karmienie, Leki, Kontakty, Plan wizyt, Uwagi awaryjne) wypełnionymi szarymi liniami - bez żadnych danych osobowych, telefonów ani adresów. Napis 'bezpłatnie na zoo24.pl'. Bez osób i zdjęć.",
+    "link_docelowy": "https://zoo24.pl/narzedzia/lista-dla-opiekuna?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-02",
+    "instrukcja_linku": "FB: link klikalny w treści posta.",
+    "fakty_i_zrodla": [
+     {
+      "twierdzenie": "Sekcje listy: zwierzę (imię, gatunek, karmienie, leki, zachowanie, czego unikać), kontakty, wizyty i plan dnia, uwagi awaryjne",
+      "url": "https://zoo24.pl/narzedzia/lista-dla-opiekuna"
+     },
+     {
+      "twierdzenie": "Nic z formularza nie jest wysyłane do ZOO24; lista zapisuje się w przeglądarce; druk/PDF, plik tekstowy, przycisk Wyczyść; puste pola nie trafiają na wydruk",
+      "url": "https://zoo24.pl/narzedzia/lista-dla-opiekuna"
+     },
+     {
+      "twierdzenie": "RSPCA: zostaw dane lekarza weterynarii, w tym pomocy całodobowej, oraz leki z instrukcją",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/general/holiday/leavingyourpet"
+     }
+    ],
+    "zgody_wymagane": [
+     "A1",
+     "A2",
+     "A3",
+     "A4"
+    ],
+    "uwagi_redakcyjne": "Silnik polityki: /narzedzia/* nie jest w isTargetLive -> TARGET_NOT_PUBLISHED do czasu poprawki. [2026-12-30: slot 29.12 wygasł; przesunięto na 01.01.2027; wciąż draft]"
+   },
+   "refreshed_from": "p01-03",
+   "scheduledAtLocal": "2027-01-01T18:00 Europe/Warsaw",
+   "assetStatus": "ASSET_MISSING: brak pliku i licencji w docs/social/asset-register.json (wpisy ast-* licenseType=unknown, demo=true)",
+   "blockers": [
+    "A1: HTTP 200 strony docelowej do odczytu w dniu publikacji (z tej sesji zoo24.pl niedostępne - proxy 403)",
+    "A2: redaktor-człowiek",
+    "A3: licencja assetu",
+    "A4: Mode 1 / uprawnienia Meta (activation.json nie zawiera ID FB/IG)"
+   ]
+  },
+  {
+   "id": "p02-04",
+   "platform": "instagram",
+   "pillar": "B",
+   "topic": "Checklista: opieka dla psa na czas wyjazdu",
+   "copy": "Pies zostaje na czas wyjazdu z petsitterem, u opiekuna albo w hotelu? Zapisz tę checklistę.\n\nNa planszach: co sprawdzić przed rezerwacją, o co zapytać i co spakować. Punkty oparliśmy na zaleceniach brytyjskich organizacji RSPCA i PDSA.\n\nPDSA zwraca uwagę, że dobre miejsca szybko się zapełniają w okresie świątecznym - warto rezerwować wcześniej i mieć plan awaryjny.\n\nPełny poradnik z porównaniem form opieki: link w bio.\n\n#pies #opiekanadpsem #petsitter #zoo24",
+   "cta": "Link w bio",
+   "targetPath": "/poradniki/jak-wybrac-opieke-dla-psa-na-czas-wyjazdu",
+   "utm": {
+    "source": "instagram",
+    "medium": "organic_social",
+    "campaign": "paczka02",
+    "content": "p02-04"
+   },
+   "assetId": null,
+   "altText": "Karuzela sześciu plansz z checklistą: rezerwuj wcześnie i miej plan awaryjny; poznaj opiekuna lub odwiedź hotel; zapytaj o spacery, liczbę opiekunów, obserwację, leki i ubezpieczenie; zorganizuj próbny pobyt; sprawdź szczepienia z lekarzem weterynarii; spakuj rzecz pachnącą domem.",
+   "sourceRefs": [
+    "https://zoo24.pl/poradniki/jak-wybrac-opieke-dla-psa-na-czas-wyjazdu",
+    "https://pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/pet-boarding-kennels-and-holiday-care",
+    "https://www.rspca.org.uk/adviceandwelfare/pets/general/holiday/leavingyourpet"
+   ],
+   "disclosure": null,
+   "sponsored": false,
+   "status": "draft",
+   "version": 1,
+   "contentHash": "",
+   "approvedVersion": null,
+   "approvedHash": null,
+   "approvedBy": null,
+   "approvedAt": null,
+   "leaseOwner": null,
+   "leaseUntil": null,
+   "externalPostId": null,
+   "publishedAt": null,
+   "lastError": null,
+   "demo": false,
+   "paczka": {
+    "kanal": "instagram",
+    "data_planowana": "2027-01-03T18:30",
+    "odbiorca": "Opiekunowie psów planujący wyjazd świąteczny",
+    "korzysc": "Gotowa checklista do zapisania przed wyborem opieki",
+    "format": "karuzela",
+    "opis_grafiki_do_przygotowania": "6 plansz 1080x1350 px, grafika typograficzna własna z checkboxami. 1: 'Pies zostaje na czas wyjazdu? Checklista'. 2: 'Rezerwuj wcześnie, miej plan B'. 3: 'Poznaj opiekuna / odwiedź hotel przed rezerwacją'. 4: 'Zapytaj: spacery, ilu opiekunów, codzienna obserwacja, leki, ubezpieczenie'. 5: 'Spotkanie lub próbny pobyt przed wyjazdem; szczepienia - sprawdź z lekarzem weterynarii'. 6: 'Spakuj: smycz, obroża, zabawki, rzecz pachnąca domem' + 'Źródła: RSPCA, PDSA' + 'Link w bio'. Opcjonalnie prosta ilustracja sylwetki psa (wektor własny) - bez zdjęć, bez osób.",
+    "link_docelowy": "https://zoo24.pl/poradniki/jak-wybrac-opieke-dla-psa-na-czas-wyjazdu?utm_source=instagram&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-04",
+    "instrukcja_linku": "IG: link w bio ustawia operator w dniu publikacji; opcjonalnie relacja z naklejką linku (ręcznie).",
+    "fakty_i_zrodla": [
+     {
+      "twierdzenie": "Dobre miejsca zapełniają się w wakacje i okresie świątecznym; odwiedź obiekt, nie polegaj tylko na stronie www",
+      "url": "https://pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/pet-boarding-kennels-and-holiday-care"
+     },
+     {
+      "twierdzenie": "Poznaj opiekuna, zorganizuj sesje wprowadzające; pytaj o ruch, personel, obserwację, potrzeby medyczne i ubezpieczenie",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/general/holiday/leavingyourpet"
+     },
+     {
+      "twierdzenie": "Hotele wymagają aktualnych szczepień - zapytaj lekarza weterynarii z wyprzedzeniem",
+      "url": "https://pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/pet-boarding-kennels-and-holiday-care"
+     },
+     {
+      "twierdzenie": "Zostaw rzecz o znajomym zapachu, akcesoria",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/general/holiday/leavingyourpet"
+     }
+    ],
+    "zgody_wymagane": [
+     "A1",
+     "A2",
+     "A3",
+     "A4"
+    ],
+    "uwagi_redakcyjne": "Bez wymieniania konkretnych szczepień (treść zdrowotna - odesłanie do lekarza, jak w poradniku)."
+   },
+   "refreshed_from": "p01-04",
+   "scheduledAtLocal": "2027-01-03T18:30 Europe/Warsaw",
+   "assetStatus": "ASSET_MISSING: brak pliku i licencji w docs/social/asset-register.json (wpisy ast-* licenseType=unknown, demo=true)",
+   "blockers": [
+    "A1: HTTP 200 strony docelowej do odczytu w dniu publikacji (z tej sesji zoo24.pl niedostępne - proxy 403)",
+    "A2: redaktor-człowiek",
+    "A3: licencja assetu",
+    "A4: Mode 1 / uprawnienia Meta (activation.json nie zawiera ID FB/IG)"
+   ]
+  },
+  {
+   "id": "p02-05",
+   "platform": "facebook",
+   "pillar": "B",
+   "topic": "Checklista: pierwsza wizyta psa u groomera",
+   "copy": "Pierwsza wizyta psa u groomera? Pięć rzeczy do ustalenia wcześniej - na podstawie wskazówek RSPCA:\n\n1. Odwiedźcie salon przed rezerwacją i porozmawiajcie z groomerem. Zobaczcie, czy jest czysto i bezpiecznie i jak pies reaguje na tę osobę.\n2. Zapytajcie o metody pracy oparte na nagradzaniu, liczbę osób na jedno zwierzę i ubezpieczenie.\n3. Zapytajcie, czy salon wymaga szczepień.\n4. Powiedzcie o wrażliwej skórze, miejscach, w których pies nie lubi dotyku, i o oznakach niepokoju - i zapytajcie, jak groomer na nie zareaguje.\n5. Zapytajcie o suszenie. RSPCA zwraca uwagę na suszarki skrzyniowe, w których pies nie może odsunąć się od ciepła.\n\nRSPCA przypomina też, że bardzo tania usługa nie musi oznaczać dobrej opieki.\n\nPełna lista pytań: https://zoo24.pl/poradniki/co-ustalic-przed-pierwsza-wizyta-u-groomera?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-05",
+   "cta": "Zobacz listę pytań",
+   "targetPath": "/poradniki/co-ustalic-przed-pierwsza-wizyta-u-groomera",
+   "utm": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "campaign": "paczka02",
+    "content": "p02-05"
+   },
+   "assetId": null,
+   "altText": "Seria pięciu grafik z checklistą przed wizytą u groomera: odwiedź salon; zapytaj o metody z nagradzaniem, personel i ubezpieczenie; zapytaj o wymóg szczepień; powiedz o wrażliwych miejscach psa; zapytaj o sposób suszenia.",
+   "sourceRefs": [
+    "https://zoo24.pl/poradniki/co-ustalic-przed-pierwsza-wizyta-u-groomera",
+    "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/grooming"
+   ],
+   "disclosure": null,
+   "sponsored": false,
+   "status": "draft",
+   "version": 1,
+   "contentHash": "",
+   "approvedVersion": null,
+   "approvedHash": null,
+   "approvedBy": null,
+   "approvedAt": null,
+   "leaseOwner": null,
+   "leaseUntil": null,
+   "externalPostId": null,
+   "publishedAt": null,
+   "lastError": null,
+   "demo": false,
+   "paczka": {
+    "kanal": "facebook",
+    "data_planowana": "2027-01-05T18:00",
+    "odbiorca": "Opiekunowie psów przed pierwszą wizytą u groomera",
+    "korzysc": "Pięć pytań, które pomagają ocenić salon przed rezerwacją",
+    "format": "karuzela",
+    "uwaga_formatu": "Na FB realizować jako post z kilkoma zdjęciami (5 grafik); karuzela linków FB to inny format - nie używać bez decyzji redaktora.",
+    "opis_grafiki_do_przygotowania": "5 grafik 1080x1080 px, typograficzne, własne, numerowane 1-5 z ikonami (drzwi salonu, dymek z pytaniem, karta szczepień jako ikona dokumentu, dłoń ze znakiem uwagi, suszarka). Teksty jak w punktach posta, skrócone. Stopka: 'Źródło: RSPCA'. Bez zdjęć psów w salonie, bez osób, bez logo salonów.",
+    "link_docelowy": "https://zoo24.pl/poradniki/co-ustalic-przed-pierwsza-wizyta-u-groomera?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-05",
+    "instrukcja_linku": "FB: link klikalny w treści posta.",
+    "fakty_i_zrodla": [
+     {
+      "twierdzenie": "Odwiedź salon przed rezerwacją, sprawdź czystość i bezpieczeństwo oraz reakcję psa",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/grooming"
+     },
+     {
+      "twierdzenie": "Pytaj o metody oparte na nagradzaniu, liczbę personelu na zwierzę, ubezpieczenie, wymóg szczepień",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/grooming"
+     },
+     {
+      "twierdzenie": "Powiedz o wrażliwej skórze, niechęci do dotyku i oznakach niepokoju; zapytaj, jak groomer zareaguje",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/grooming"
+     },
+     {
+      "twierdzenie": "Suszarki skrzyniowe budzą obawy, bo pies nie może odsunąć się od ciepła",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/grooming"
+     },
+     {
+      "twierdzenie": "Bardzo tania usługa nie musi oznaczać dobrej opieki",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/grooming"
+     }
+    ],
+    "zgody_wymagane": [
+     "A1",
+     "A2",
+     "A3",
+     "A4"
+    ],
+    "uwagi_redakcyjne": "Celowo bez wzmianki o obrażeniach i zgonach (jest w poradniku) - post ma pomagać, nie straszyć; redaktor może dodać."
+   },
+   "refreshed_from": "p01-07",
+   "scheduledAtLocal": "2027-01-05T18:00 Europe/Warsaw",
+   "assetStatus": "ASSET_MISSING: brak pliku i licencji w docs/social/asset-register.json (wpisy ast-* licenseType=unknown, demo=true)",
+   "blockers": [
+    "A1: HTTP 200 strony docelowej do odczytu w dniu publikacji (z tej sesji zoo24.pl niedostępne - proxy 403)",
+    "A2: redaktor-człowiek",
+    "A3: licencja assetu",
+    "A4: Mode 1 / uprawnienia Meta (activation.json nie zawiera ID FB/IG)"
+   ]
+  },
+  {
+   "id": "p02-06",
+   "platform": "instagram",
+   "pillar": "A",
+   "topic": "Checklista: opieka nad ptakiem na czas wyjazdu",
+   "copy": "Ptak zostaje w domu, a Ty wyjeżdżasz? Zapisz, o czym pamiętać.\n\nNa planszach: kogo wybrać, jak często opiekun powinien przychodzić i co zostawić na wypadek nagłej sytuacji. Każdy punkt ma źródło - RSPCA albo artykuł lekarki weterynarii Laurie Hess (Vetstreet).\n\nGatunki ptaków mają różne potrzeby, więc szczegóły ustal pod swojego ptaka.\n\nPoradnik: link w bio.\n\n#ptaki #papuga #opiekanadptakiem #zoo24",
+   "cta": "Link w bio",
+   "targetPath": "/poradniki/ptaki-opieka-na-czas-wyjazdu",
+   "utm": {
+    "source": "instagram",
+    "medium": "organic_social",
+    "campaign": "paczka02",
+    "content": "p02-06"
+   },
+   "assetId": null,
+   "altText": "Karuzela pięciu plansz typograficznych: opiekun w domu zwykle sprawdza się najlepiej; wizyty codziennie, także w weekendy, z karmieniem i sprzątaniem; dane lekarza weterynarii i całodobowej lecznicy oraz pisemne upoważnienie; ptak poza zasięgiem wzroku i słuchu psów i kotów; znajome przedmioty.",
+   "sourceRefs": [
+    "https://zoo24.pl/poradniki/ptaki-opieka-na-czas-wyjazdu",
+    "https://www.rspca.org.uk/adviceandwelfare/pets/general/holiday/leavingyourpet",
+    "https://www.rspca.org.uk/adviceandwelfare/pets/birds",
+    "https://www.vetstreet.com/our-pet-experts/bird-boarding-or-babysitting-what-every-pet-owner-should-ask"
+   ],
+   "disclosure": null,
+   "sponsored": false,
+   "status": "draft",
+   "version": 1,
+   "contentHash": "",
+   "approvedVersion": null,
+   "approvedHash": null,
+   "approvedBy": null,
+   "approvedAt": null,
+   "leaseOwner": null,
+   "leaseUntil": null,
+   "externalPostId": null,
+   "publishedAt": null,
+   "lastError": null,
+   "demo": false,
+   "paczka": {
+    "kanal": "instagram",
+    "data_planowana": "2027-01-07T18:30",
+    "odbiorca": "Opiekunowie ptaków domowych planujący wyjazd",
+    "korzysc": "Krótka lista minimum opieki i informacji dla opiekuna ptaka",
+    "format": "karuzela",
+    "opis_grafiki_do_przygotowania": "5 plansz 1080x1350 px, wyłącznie typograficzne z prostymi ikonami (dom, kalendarz, telefon/dokument, oko i ucho przekreślone przy ikonie psa i kota, ulubiona zabawka). Celowo bez wizerunku ptaka i klatki, żeby nie pokazywać nieodpowiednich warunków. Stopka: 'Źródła: RSPCA, L. Hess (Vetstreet)', ostatnia plansza 'Link w bio'. Bez osób.",
+    "link_docelowy": "https://zoo24.pl/poradniki/ptaki-opieka-na-czas-wyjazdu?utm_source=instagram&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-06",
+    "instrukcja_linku": "IG: link w bio ustawia operator; opcjonalnie relacja z naklejką linku (ręcznie).",
+    "fakty_i_zrodla": [
+     {
+      "twierdzenie": "Różne gatunki ptaków mają różne potrzeby",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/birds"
+     },
+     {
+      "twierdzenie": "Opiekun zostający w domu zwierzęcia zwykle sprawdza się najlepiej",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/general/holiday/leavingyourpet"
+     },
+     {
+      "twierdzenie": "Minimum to codzienne wizyty z karmieniem i sprzątaniem, także w weekendy",
+      "url": "https://www.vetstreet.com/our-pet-experts/bird-boarding-or-babysitting-what-every-pet-owner-should-ask"
+     },
+     {
+      "twierdzenie": "Zostaw dane lekarza i całodobowej lecznicy, daj pisemne upoważnienie i ustal płatność",
+      "url": "https://www.vetstreet.com/our-pet-experts/bird-boarding-or-babysitting-what-every-pet-owner-should-ask"
+     },
+     {
+      "twierdzenie": "Znajome przedmioty pomagają; ptaka trzymaj poza wzrokiem i słuchem psów i kotów",
+      "url": "https://www.vetstreet.com/our-pet-experts/bird-boarding-or-babysitting-what-every-pet-owner-should-ask"
+     }
+    ],
+    "zgody_wymagane": [
+     "A1",
+     "A2",
+     "A3",
+     "A4"
+    ],
+    "uwagi_redakcyjne": "Redaktor potwierdza, że Laurie Hess jest lekarką weterynarii (autorka wskazana w źródle poradnika) - jeśli nie, usunąć określenie zawodu."
+   },
+   "refreshed_from": "p01-08",
+   "scheduledAtLocal": "2027-01-07T18:30 Europe/Warsaw",
+   "assetStatus": "ASSET_MISSING: brak pliku i licencji w docs/social/asset-register.json (wpisy ast-* licenseType=unknown, demo=true)",
+   "blockers": [
+    "A1: HTTP 200 strony docelowej do odczytu w dniu publikacji (z tej sesji zoo24.pl niedostępne - proxy 403)",
+    "A2: redaktor-człowiek",
+    "A3: licencja assetu",
+    "A4: Mode 1 / uprawnienia Meta (activation.json nie zawiera ID FB/IG)"
+   ]
+  },
+  {
+   "id": "p02-07",
+   "platform": "facebook",
+   "pillar": "A",
+   "topic": "Narzedzie: kalkulator objetosci akwarium",
+   "copy": "„Akwarium 65 l” nie zawsze mieści 65 litrów wody.\n\nPrzykład z naszego poradnika: zbiornik o wymiarach zewnętrznych 60 × 30 × 36 cm to 64,8 l „brutto”. Po odjęciu szyb o grubości 6 mm i przy wodzie 3 cm poniżej krawędzi zostaje ok. 54,9 l. Podłoże i dekoracje zmniejszają tę ilość jeszcze bardziej.\n\nKalkulator ZOO24 liczy to za Was: prostopadłościan lub walec, centymetry lub cale, wymiary wewnętrzne albo zewnętrzne z grubością szkła, poziom wody i szacunek miejsca zajętego przez wystrój. Wymiary nie są wysyłane do ZOO24.\n\nWażne: objętość nie mówi, ile ryb zmieści się w zbiorniku. RSPCA podkreśla, że przeliczniki objętości na ryby są tylko orientacyjne.\n\nKalkulator: https://zoo24.pl/narzedzia/kalkulator-akwarium?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-07",
+   "cta": "Policz objętość",
+   "targetPath": "/narzedzia/kalkulator-akwarium",
+   "utm": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "campaign": "paczka02",
+    "content": "p02-07"
+   },
+   "assetId": null,
+   "altText": "Schemat akwarium z zaznaczonymi wymiarami zewnętrznymi 60 na 30 na 36 cm, grubością szyby i poziomem wody poniżej krawędzi. Napisy: 64,8 litra brutto, około 54,9 litra wody.",
+   "sourceRefs": [
+    "https://zoo24.pl/poradniki/akwarium-objetosc-nominalna-a-rzeczywista",
+    "https://zoo24.pl/narzedzia/kalkulator-akwarium",
+    "https://www.msdvetmanual.com/multimedia/table/formulae-to-calculate-tank-volumes",
+    "https://www.rspca.org.uk/adviceandwelfare/pets/fish/environment"
+   ],
+   "disclosure": null,
+   "sponsored": false,
+   "status": "draft",
+   "version": 1,
+   "contentHash": "",
+   "approvedVersion": null,
+   "approvedHash": null,
+   "approvedBy": null,
+   "approvedAt": null,
+   "leaseOwner": null,
+   "leaseUntil": null,
+   "externalPostId": null,
+   "publishedAt": null,
+   "lastError": null,
+   "demo": false,
+   "paczka": {
+    "kanal": "facebook",
+    "data_planowana": "2027-01-09T18:00",
+    "odbiorca": "Akwaryści i osoby planujące pierwsze akwarium",
+    "korzysc": "Zrozumienie różnicy między objętością z opisu a rzeczywistą ilością wody i szybkie policzenie własnego zbiornika",
+    "format": "post",
+    "opis_grafiki_do_przygotowania": "1200x1200 px, schemat techniczny (własny, wektorowy): prostopadłościenne akwarium w rzucie z zaznaczonymi wymiarami 60 × 30 × 36 cm, pogrubioną szybą z opisem '6 mm', linią lustra wody '3 cm poniżej krawędzi' i dwoma podpisami: '64,8 l brutto' i '≈ 54,9 l wody'. Bez ryb, bez osób, bez marek akwariów. Dopisek 'przykład liczbowy, nie konkretny model'.",
+    "link_docelowy": "https://zoo24.pl/narzedzia/kalkulator-akwarium?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-07",
+    "instrukcja_linku": "FB: link klikalny w treści posta.",
+    "fakty_i_zrodla": [
+     {
+      "twierdzenie": "Przykład: 60 × 30 × 36 cm = 64,8 l brutto; przy szybach 6 mm i wodzie 3 cm niżej ok. 54,9 l (przykład liczbowy z poradnika)",
+      "url": "https://zoo24.pl/poradniki/akwarium-objetosc-nominalna-a-rzeczywista"
+     },
+     {
+      "twierdzenie": "Wzór objętości prostopadłościanu: długość × szerokość × wysokość (w przykładzie MSD wysokość = głębokość wody)",
+      "url": "https://www.msdvetmanual.com/multimedia/table/formulae-to-calculate-tank-volumes"
+     },
+     {
+      "twierdzenie": "Funkcje kalkulatora: kształty, jednostki, wymiary wewnętrzne/zewnętrzne, grubość szkła, poziom wody, procent wystroju; wymiary nie są wysyłane do ZOO24; nie określa obsady",
+      "url": "https://zoo24.pl/narzedzia/kalkulator-akwarium"
+     },
+     {
+      "twierdzenie": "Przeliczniki objętości na długość ryb są tylko orientacyjne; zbyt wiele ryb zanieczyszcza wodę",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/fish/environment"
+     }
+    ],
+    "zgody_wymagane": [
+     "A1",
+     "A2",
+     "A3",
+     "A4"
+    ],
+    "uwagi_redakcyjne": "Liczby to arytmetyka przykładu, nie zalecenia hodowlane/żywieniowe. Silnik polityki: /narzedzia/* -> TARGET_NOT_PUBLISHED do czasu poprawki."
+   },
+   "refreshed_from": "p01-09",
+   "scheduledAtLocal": "2027-01-09T18:00 Europe/Warsaw",
+   "assetStatus": "ASSET_MISSING: brak pliku i licencji w docs/social/asset-register.json (wpisy ast-* licenseType=unknown, demo=true)",
+   "blockers": [
+    "A1: HTTP 200 strony docelowej do odczytu w dniu publikacji (z tej sesji zoo24.pl niedostępne - proxy 403)",
+    "A2: redaktor-człowiek",
+    "A3: licencja assetu",
+    "A4: Mode 1 / uprawnienia Meta (activation.json nie zawiera ID FB/IG)"
+   ]
+  },
+  {
+   "id": "p02-08",
+   "platform": "instagram",
+   "pillar": "B",
+   "topic": "Reels: lista dla opiekuna w 30 sekund",
+   "copy": "Wyjazd i zastępczy opiekun? Zamiast karteczek na lodówce - jedna lista.\n\nW nagraniu pokazujemy, jak w kilka chwil wypełnić listę dla opiekuna na zoo24.pl i zapisać ją jako PDF. Dane w filmie są przykładowe.\n\nWażne: nic z formularza nie trafia do ZOO24 - lista zostaje w Twojej przeglądarce.\n\nNarzędzie: link w bio i w dzisiejszej relacji.\n\n#zoo24 #petsitter #wyjazdzezwierzeciem",
+   "cta": "Link w bio",
+   "targetPath": "/narzedzia/lista-dla-opiekuna",
+   "utm": {
+    "source": "instagram",
+    "medium": "organic_social",
+    "campaign": "paczka02",
+    "content": "p02-08"
+   },
+   "assetId": null,
+   "altText": "Nagranie ekranu telefonu: wypełnianie formularza Lista dla opiekuna na zoo24.pl przykładowymi danymi, a następnie przycisk Drukuj lub zapisz jako PDF. Napisy na ekranie streszczają kroki.",
+   "sourceRefs": [
+    "https://zoo24.pl/narzedzia/lista-dla-opiekuna"
+   ],
+   "disclosure": null,
+   "sponsored": false,
+   "status": "draft",
+   "version": 1,
+   "contentHash": "",
+   "approvedVersion": null,
+   "approvedHash": null,
+   "approvedBy": null,
+   "approvedAt": null,
+   "leaseOwner": null,
+   "leaseUntil": null,
+   "externalPostId": null,
+   "publishedAt": null,
+   "lastError": null,
+   "demo": false,
+   "paczka": {
+    "kanal": "instagram",
+    "data_planowana": "2027-01-10T18:30",
+    "odbiorca": "Opiekunowie zwierząt na Instagramie, którzy wolą zobaczyć narzędzie niż o nim czytać",
+    "korzysc": "Widać w praktyce, że listę wypełnia się szybko i bez wysyłania danych",
+    "format": "reels-scenariusz",
+    "scenariusz": [
+     "0-3 s: napis 'Wyjazd? Zostaw opiekunowi wszystko na jednej liście' na tle ekranu narzędzia.",
+     "3-12 s: nagranie ekranu - wpisanie fikcyjnego imienia zwierzęcia, gatunku i krótkiej notatki o karmieniu (bez ilości/porcji); napis 'Wpisujesz tylko to, co potrzebne'.",
+     "12-18 s: sekcja Kontakty z wyraźnie fikcyjnymi danymi (np. 'Lekarz weterynarii: [przykład]'); napis 'Kontakty i plan wizyt'.",
+     "18-25 s: przycisk 'Drukuj / zapisz jako PDF'; napis 'Puste pola nie trafiają na wydruk'.",
+     "25-30 s: napis 'Nic nie jest wysyłane do ZOO24' + 'Link w bio'."
+    ],
+    "opis_grafiki_do_przygotowania": "Pionowe wideo 1080x1920, nagranie ekranu produkcyjnej wersji narzędzia z wyłącznie fikcyjnymi danymi (żadnych prawdziwych imion, telefonów, adresów). Bez twarzy i głosu osób. Muzyka tylko z licencją dopuszczającą użycie przez konto firmowe albo bez muzyki. Okładka: 'Lista dla opiekuna w 30 s'.",
+    "link_docelowy": "https://zoo24.pl/narzedzia/lista-dla-opiekuna?utm_source=instagram&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-08",
+    "instrukcja_linku": "IG: link w bio + relacja z naklejką linku tego samego dnia - obie czynności ręcznie przez operatora (naklejki nie da się dodać przez API).",
+    "fakty_i_zrodla": [
+     {
+      "twierdzenie": "Nic z formularza nie jest wysyłane do ZOO24; lista w pamięci przeglądarki; druk/PDF; puste pola pomijane",
+      "url": "https://zoo24.pl/narzedzia/lista-dla-opiekuna"
+     }
+    ],
+    "zgody_wymagane": [
+     "A1",
+     "A2",
+     "A3",
+     "A4"
+    ],
+    "uwagi_redakcyjne": "Silnik polityki: /narzedzia/* -> TARGET_NOT_PUBLISHED do czasu poprawki isTargetLive."
+   },
+   "refreshed_from": "p01-06",
+   "scheduledAtLocal": "2027-01-10T18:30 Europe/Warsaw",
+   "assetStatus": "ASSET_MISSING: brak pliku i licencji w docs/social/asset-register.json (wpisy ast-* licenseType=unknown, demo=true)",
+   "blockers": [
+    "A1: HTTP 200 strony docelowej do odczytu w dniu publikacji (z tej sesji zoo24.pl niedostępne - proxy 403)",
+    "A2: redaktor-człowiek",
+    "A3: licencja assetu",
+    "A4: Mode 1 / uprawnienia Meta (activation.json nie zawiera ID FB/IG)"
+   ]
+  },
+  {
+   "id": "p02-01",
+   "platform": "instagram",
+   "pillar": "A",
+   "topic": "Checklista: co sprawdzic przed zakupem wyposazenia dla gada",
+   "copy": "Myślisz o gadzie? Zanim kupisz terrarium i lampy, sprawdź te punkty.\n\nNa planszach: wymagania konkretnego gatunku, miejsce na terrarium dorosłego zwierzęcia, długość życia, dostęp do lekarza weterynarii znającego gady i ewentualne zezwolenia.\n\nPrzykład z RSPCA: gekon lamparci może żyć do 20 lat.\n\nRSPCA ostrzega też, że rzetelne informacje bywają trudne do znalezienia, a dane od sprzedawców mogą być niedokładne - dlatego w poradniku podajemy źródła.\n\nPoradnik: link w bio.\n\n#gady #terrarystyka #gekonlamparci #zoo24",
+   "cta": "Link w bio",
+   "targetPath": "/poradniki/gady-wymagania-gatunku-przed-zakupem-wyposazenia",
+   "utm": {
+    "source": "instagram",
+    "medium": "organic_social",
+    "campaign": "paczka02",
+    "content": "p02-01"
+   },
+   "assetId": null,
+   "altText": "Karuzela pięciu plansz typograficznych: poznaj wymagania gatunku; zmierz miejsce na terrarium dorosłego gada; policz lata opieki - gekon lamparci może żyć do 20 lat; znajdź lekarza weterynarii znającego gady; sprawdź, czy gatunek wymaga zezwolenia.",
+   "sourceRefs": [
+    "https://zoo24.pl/poradniki/gady-wymagania-gatunku-przed-zakupem-wyposazenia",
+    "https://www.rspca.org.uk/adviceandwelfare/pets/other",
+    "https://www.rspca.org.uk/adviceandwelfare/pets/other/concerns",
+    "https://www.rspca.org.uk/adviceandwelfare/pets/other/leopardgecko",
+    "https://www.msdvetmanual.com/all-other-pets/reptiles/selecting-a-reptile"
+   ],
+   "disclosure": null,
+   "sponsored": false,
+   "status": "draft",
+   "version": 2,
+   "contentHash": "",
+   "approvedVersion": null,
+   "approvedHash": null,
+   "approvedBy": null,
+   "approvedAt": null,
+   "leaseOwner": null,
+   "leaseUntil": null,
+   "externalPostId": null,
+   "publishedAt": null,
+   "lastError": null,
+   "demo": false,
+   "paczka": {
+    "kanal": "instagram",
+    "data_planowana": "2027-01-12T18:30",
+    "odbiorca": "Osoby rozważające gada jako pierwsze zwierzę egzotyczne",
+    "korzysc": "Lista pytań do sprawdzenia przed wydaniem pieniędzy na wyposażenie",
+    "format": "karuzela",
+    "opis_grafiki_do_przygotowania": "5 plansz 1080x1350 px, wyłącznie typograficzne z ikonami (lupa, miarka, kalendarz, ikona lekarza jako symbol stetoskopu, dokument). Celowo bez wizerunku gada i terrarium, żeby nie sugerować konkretnych warunków (ogrzewanie/oświetlenie zależą od gatunku). Bez liczb temperatur, wilgotności i oświetlenia. Stopka: 'Źródła: RSPCA, MSD Veterinary Manual', ostatnia plansza 'Link w bio'. Bez osób.",
+    "link_docelowy": "https://zoo24.pl/poradniki/gady-wymagania-gatunku-przed-zakupem-wyposazenia?utm_source=instagram&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-01",
+    "instrukcja_linku": "IG: link w bio ustawia operator; opcjonalnie relacja z naklejką linku (ręcznie).",
+    "fakty_i_zrodla": [
+     {
+      "twierdzenie": "Gady potrzebują specjalistycznego ogrzewania i oświetlenia; niektóre dorastają do dużych rozmiarów, żyją długo, niektóre gatunki wymagają zezwolenia",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/other"
+     },
+     {
+      "twierdzenie": "Sprawdź przed decyzją, czy w pobliżu jest lekarz weterynarii zajmujący się danym gatunkiem",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/other"
+     },
+     {
+      "twierdzenie": "Rzetelne informacje trudno znaleźć; sprzedawcy mogą podawać niedokładne dane",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/other/concerns"
+     },
+     {
+      "twierdzenie": "Gekon lamparci może żyć do 20 lat",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/pets/other/leopardgecko"
+     },
+     {
+      "twierdzenie": "Upewnij się, że zmieścisz terrarium dorosłego gada, i zastanów się nad latami opieki",
+      "url": "https://www.msdvetmanual.com/all-other-pets/reptiles/selecting-a-reptile"
+     }
+    ],
+    "zgody_wymagane": [
+     "A1",
+     "A2",
+     "A3",
+     "A4"
+    ],
+    "uwagi_redakcyjne": "Termin po świętach celowo - bez motywu 'zwierzę na prezent'. Poradnik ma risk=standard; bez parametrów środowiskowych w social. [2026-12-28: przesunięto z 28.12 na 30.12; wciąż draft, brak grafik i zgód] [2026-12-31: slot 30.12 wygasł; przesunięto na 12.01.2027; wciąż draft]"
+   },
+   "refreshed_from": "p01-12",
+   "scheduledAtLocal": "2027-01-12T18:30 Europe/Warsaw",
+   "assetStatus": "ASSET_MISSING: brak pliku i licencji w docs/social/asset-register.json (wpisy ast-* licenseType=unknown, demo=true)",
+   "blockers": [
+    "A1: HTTP 200 strony docelowej do odczytu w dniu publikacji (z tej sesji zoo24.pl niedostępne - proxy 403)",
+    "A2: redaktor-człowiek",
+    "A3: licencja assetu",
+    "A4: Mode 1 / uprawnienia Meta (activation.json nie zawiera ID FB/IG)"
+   ]
+  },
+  {
+   "id": "p02-03",
+   "platform": "facebook",
+   "pillar": "C",
+   "topic": "Pytanie i odpowiedz: jak czesto opiekun powinien zagladac do kota",
+   "copy": "Pytanie przed wyjazdem: jak często ktoś powinien zaglądać do kota, który zostaje w domu?\n\nCats Protection zaleca wizyty co najmniej dwa razy dziennie, a częściej, jeśli kot jest bardzo młody, starszy albo wymaga opieki medycznej.\n\nPrzy pierwszym spotkaniu pokażcie opiekunowi, gdzie są karma, miski, kuweta i transporter - transporter przyda się w nagłej sytuacji. Sprawdźcie razem klucz, a zapasowy zostawcie zaufanej osobie.\n\nCo jeszcze przekazać (kuweta, rutyna, kontakty, dane lekarza weterynarii) - w poradniku:\nhttps://zoo24.pl/poradniki/informacje-dla-opiekuna-kota?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-03",
+   "cta": "Przeczytaj poradnik",
+   "targetPath": "/poradniki/informacje-dla-opiekuna-kota",
+   "utm": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "campaign": "paczka02",
+    "content": "p02-03"
+   },
+   "assetId": null,
+   "altText": "Grafika typograficzna: pytanie Jak często zaglądać do kota podczas wyjazdu? i odpowiedź: co najmniej dwa razy dziennie, częściej przy kotach bardzo młodych, starszych lub wymagających opieki medycznej. Źródło: Cats Protection.",
+   "sourceRefs": [
+    "https://zoo24.pl/poradniki/informacje-dla-opiekuna-kota",
+    "https://www.cats.org.uk/help-and-advice/home-and-environment/going-on-holiday"
+   ],
+   "disclosure": null,
+   "sponsored": false,
+   "status": "draft",
+   "version": 1,
+   "contentHash": "",
+   "approvedVersion": null,
+   "approvedHash": null,
+   "approvedBy": null,
+   "approvedAt": null,
+   "leaseOwner": null,
+   "leaseUntil": null,
+   "externalPostId": null,
+   "publishedAt": null,
+   "lastError": null,
+   "demo": false,
+   "paczka": {
+    "kanal": "facebook",
+    "data_planowana": "2026-12-31T12:00",
+    "odbiorca": "Opiekunowie kotów zostawiający kota w domu na czas wyjazdu",
+    "korzysc": "Konkretna, źródłowa odpowiedź na typowe pytanie i lista rzeczy do pokazania opiekunowi",
+    "format": "post",
+    "opis_grafiki_do_przygotowania": "1200x1200 px, grafika typograficzna własna w formie 'Pytanie / Odpowiedź'. Góra: 'Jak często zaglądać do kota podczas wyjazdu?'. Dół: 'Co najmniej 2 razy dziennie - częściej przy kotach bardzo młodych, starszych lub wymagających opieki medycznej.' Stopka: 'Źródło: Cats Protection'. Opcjonalnie ikona kuwety i miski. Bez zdjęć, bez osób.",
+    "link_docelowy": "https://zoo24.pl/poradniki/informacje-dla-opiekuna-kota?utm_source=facebook&utm_medium=organic_social&utm_campaign=paczka02&utm_content=p02-03",
+    "instrukcja_linku": "FB: link klikalny w treści posta.",
+    "fakty_i_zrodla": [
+     {
+      "twierdzenie": "Opiekun powinien odwiedzać kota co najmniej dwa razy dziennie, częściej przy kotach bardzo młodych, starych lub wymagających opieki medycznej",
+      "url": "https://www.cats.org.uk/help-and-advice/home-and-environment/going-on-holiday"
+     },
+     {
+      "twierdzenie": "Pokaż miejsce karmy, misek, kuwety i transportera; sprawdź klucz; zapasowy klucz zaufanej osobie",
+      "url": "https://www.cats.org.uk/help-and-advice/home-and-environment/going-on-holiday"
+     },
+     {
+      "twierdzenie": "Opiekun powinien wiedzieć, gdzie jest transporter, na wypadek nagłej sytuacji",
+      "url": "https://www.cats.org.uk/help-and-advice/home-and-environment/going-on-holiday"
+     }
+    ],
+    "zgody_wymagane": [
+     "A1",
+     "A2",
+     "A3",
+     "A4"
+    ],
+    "uwagi_redakcyjne": "Pytanie sformułowane jako typowe pytanie przed wyjazdem - nie twierdzimy, że zadali je konkretni obserwujący (brak danych z Insights/komentarzy)."
+   },
+   "refreshed_from": "p01-05",
+   "scheduledAtLocal": "2027-01-13T12:00 Europe/Warsaw",
+   "assetStatus": "ASSET_MISSING: brak pliku i licencji w docs/social/asset-register.json (wpisy ast-* licenseType=unknown, demo=true)",
+   "blockers": [
+    "A1: HTTP 200 strony docelowej do odczytu w dniu publikacji (z tej sesji zoo24.pl niedostępne - proxy 403)",
+    "A2: redaktor-człowiek",
+    "A3: licencja assetu",
+    "A4: Mode 1 / uprawnienia Meta (activation.json nie zawiera ID FB/IG)"
+   ],
+   "rescheduled_from": "2026-12-31T12:00 Europe/Warsaw"
+  }
+ ]
+}
