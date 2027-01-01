@@ -1,0 +1,53 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "chihuahua-n99: 9 kart (8 FCI 218 + członkostwo ZKwP w FCI) potwierdzone; claims RSPCA (3) i ZKwP Systematyka (1) niezweryfikowane — rspca.org.uk i zkwp.pl zablokowane przez proxy (403).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2027-01-01.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "3 źródła fci.be odczytane (<=10); 2 domeny zablokowane"
+  },
+  {
+   "name": "pdf_hash_unchanged",
+   "status": "pass",
+   "detail": "95e2dd7a… bez zmian względem 2026-12-15"
+  },
+  {
+   "name": "rspca_zkwp_access",
+   "status": "fail",
+   "detail": "HTTP 403 z proxy sesji"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności FCI 218 z claims artykułu (waga 1–3 kg, ideał 1,5–2,5; merle wyłączone; dwie odmiany szaty).",
+  "Sekcje o wychowaniu/ruchu/zdrowiu bez źródeł pierwotnych w tym przebiegu; kategorie welfare/zdrowie wymagają człowieka.",
+  "Anomalia: activation.json = LIVE_SCOPED_OPS_V4, przebieg wykonany w SHADOW zgodnie z poleceniem."
+ ],
+ "next_tasks": [
+  "Odświeżyć następny artykuł w rotacji (corgi-n107 lub kolejny po chihuahua).",
+  "Po odblokowaniu domen: claims RSPCA/ZKwP."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na rspca.org.uk, zkwp.pl, royalkennelclub.com, cfa.org, pdsa.org.uk, wcf.de."
+ ]
+}
