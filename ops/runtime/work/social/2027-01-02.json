@@ -1,0 +1,68 @@
+{
+  "schema_version": "zoo24.ops.job-result.v1",
+  "job_id": "social:shadow:2027-01-02",
+  "role": "social",
+  "mode": "shadow",
+  "policy_version": "unsigned",
+  "status": "produced",
+  "reason": null,
+  "artifacts": [
+    {
+      "id": "calendar-14d-refresh-2027-01-02",
+      "path": "ops/runtime/work/social/drafts/calendar-14d-refresh-2027-01-02.json (okno 02.01–15.01; zastępuje 2027-01-01)",
+      "version": "1",
+      "note": "8 pozycji draft; copy bez zmian; p02-02 -> 03.01 12:00, p02-03 -> 13.01 12:00 (poprzedni plik miał nadal datę 31.12)"
+    }
+  ],
+  "checks": [
+    {
+      "name": "utm_valid",
+      "status": "pass",
+      "detail": "source facebook|instagram, medium organic_social"
+    },
+    {
+      "name": "assets_licensed",
+      "status": "fail",
+      "detail": "0/8 — assetId=null, asset-register: licenseType unknown, demo=true → ASSET_MISSING"
+    },
+    {
+      "name": "target_live_200",
+      "status": "unknown",
+      "detail": "zoo24.pl niedostępny z sandboxa (proxy 403); nie zweryfikowano 200 — nieznane"
+    },
+    {
+      "name": "conflict_calendars",
+      "status": "warn",
+      "detail": "V3 i drafts-14d oraz paczka-01 mają wygasłe daty; nie publikować równolegle z paczka02"
+    }
+  ],
+  "external_actions": [],
+  "metrics": [
+    {
+      "name": "followers_insights",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "period_start": null,
+      "period_end": null,
+      "data_status": "unavailable",
+      "note": "N/A; brak dostępu Meta (facebook_page_id/instagram_account_id = null)"
+    }
+  ],
+  "cost": {
+    "value": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "next_tasks": [
+    "Po licencjach: pliki grafik + wpisy asset-register -> needs_review",
+    "Odczyt HTTP 200 stron docelowych w dniu slotu",
+    "Zdecydować: paczka02 zastępuje V3/drafts-14d/paczka-01",
+    "Najbliższy slot p02-02 (FB 03.01 12:00) nie zostanie opublikowany: brak A1–A4"
+  ],
+  "human_decisions_required": [
+    "Redaktor-człowiek (A2) dla 8 postów",
+    "Licencje grafik i logo (A3)",
+    "Podłączenie Meta: ID FB/IG i uprawnienia (A4)"
+  ]
+}
