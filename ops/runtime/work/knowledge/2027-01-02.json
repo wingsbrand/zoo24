@@ -1,0 +1,53 @@
+{
+ "schema_version": "zoo24.ops.job-result.v1",
+ "job_id": null,
+ "role": "knowledge",
+ "mode": "shadow",
+ "policy_version": "unsigned (shadow)",
+ "status": "partial",
+ "reason": "corgi-n107: 12 kart (FCI 38/39 standardy + nomenklatura + członkostwo ZKwP w FCI) potwierdzone; 3 claimy RSPCA (11–13) i claim ZKwP Systematyka (16) niezweryfikowane — rspca.org.uk i zkwp.pl zablokowane przez proxy (403).",
+ "artifacts": [
+  "ops/runtime/work/knowledge/evidence/evidence-2027-01-02.json"
+ ],
+ "checks": [
+  {
+   "name": "sources_fetched",
+   "status": "pass",
+   "detail": "5 źródeł fci.be odczytanych (<=10); 2 domeny zablokowane"
+  },
+  {
+   "name": "pdf_hash_unchanged",
+   "status": "pass",
+   "detail": "038: 6104c397… i 039: 6036d129… bez zmian względem 2026-11-27"
+  },
+  {
+   "name": "rspca_zkwp_access",
+   "status": "fail",
+   "detail": "HTTP 403 z proxy sesji"
+  },
+  {
+   "name": "no_external_writes",
+   "status": "pass",
+   "detail": "tylko odczyt"
+  }
+ ],
+ "external_actions": [],
+ "metrics": [],
+ "cost": {
+  "value": null,
+  "currency": null,
+  "status": "unknown"
+ },
+ "findings": [
+  "Brak sprzeczności standardów FCI 38/39 z claimami artykułu o wyglądzie, ogonie, temperamencie, szacie i klasyfikacji.",
+  "Sekcje szkolenie/socjalizacja/ruch bez źródeł pierwotnych w tym przebiegu; welfare wymaga człowieka.",
+  "Anomalia: activation.json = LIVE_SCOPED_OPS_V4, przebieg wykonany w SHADOW zgodnie z poleceniem."
+ ],
+ "next_tasks": [
+  "Następny artykuł w rotacji: dalmatynczyk-n76 lub inny bez świeżych kart (po corgi).",
+  "Po odblokowaniu domen: claimy RSPCA/ZKwP."
+ ],
+ "human_decisions_required": [
+  "Zezwolić sieci sesji (odczyt) na rspca.org.uk, zkwp.pl, royalkennelclub.com, cfa.org, pdsa.org.uk, wcf.de."
+ ]
+}
